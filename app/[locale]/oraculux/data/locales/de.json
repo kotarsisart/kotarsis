@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "title": "Oraculux — Orakel jenseits der Logik",
+    "description": "Stell eine Frage und erhalte eine symbolische Antwort, inspiriert von Intuition, Archetypen und verborgenen Bedeutungen jenseits der Logik.",
+    "keywords": "oraculux, Orakel, Weissagung, vieldeutige Antworten, mystisches Orakel, kosmische Antworten, Intuition, spirituelle Hinweise",
+    "siteName": "Oraculux",
+    "imgAlt": "Vorschaubild von Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-Logo",
+    "projectAlt": "Logo des Projekts Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "Oraculux-Logo",
+      "kotarsisAlt": "kotarsis-Logo",
+      "langSelect": "Sprache wählen"
+    }
+  },
+  "hero": {
+    "title": "Oraculux weiß, woran du nie gedacht hast",
+    "subline": "Klick. Oder lass es sein...",
+    "button": "Kontakt aufnehmen",
+    "modal": {
+      "text": "Ich dachte nicht, dass du klickst... Viele scrollen einfach weiter.\nDoch du hast etwas gespürt.\nReden wir?",
+      "button": "Dem Orakel schreiben"
+    }
+  },
+  "benefits": {
+    "title": "Warum Oraculux unvermeidlich ist",
+    "description": "Wir versprechen nichts – wir sagen voraus. Darum vertraut man uns:",
+    "cards": [
+      {
+        "title": "Von Geistern zertifiziert",
+        "description": "„Von Schamanen genehmigt. Durch Blinzeln geprüft.“"
+      },
+      {
+        "title": "Uralte Weisheit",
+        "description": "„Jahrhunderte Wissen. Geprüft. Oraculuxiert.“"
+      },
+      {
+        "title": "Unsinn ergibt Sinn",
+        "description": "„Vorhersagen ohne Logik sind die wahrsten.“"
+      },
+      {
+        "title": "Selbst KI versteht es nicht",
+        "description": "„KI hilft nicht immer, doch Oraculux kann es...“"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Der Energiepfad deiner Frage",
+    "quote": "„Energie lügt nicht. Deutung ist unvermeidlich.“",
+    "arrow": "Pfeil zum nächsten Schritt",
+    "steps": [
+      {
+        "title": "Nutzer sendet Impuls",
+        "hover": "„Hirnwellen bei 3,3 Hz. Absicht ist alles.“"
+      },
+      {
+        "title": "Quanten-Vorübersetzung",
+        "hover": "„Absicht schwingt durch die astrale Sprachschicht.“"
+      },
+      {
+        "title": "Spirituelles Routing",
+        "hover": "„Umgeleitet über Ursprungsknoten. Pfad gewählt.“"
+      },
+      {
+        "title": "Vorentschlüsselung",
+        "hover": "„Paradox gelöst. Sinn verbindet sich.“"
+      },
+      {
+        "title": "Antwort des Orakels",
+        "hover": "„Klarheit erreicht. Antwort zieht den Suchenden an.“"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Frag das Orakel",
+    "description": "Finde die Antwort auf die Frage, die dich bewegt.",
+    "hover": "Antwort beschwören",
+    "scanning": "Astralfeld wird gescannt..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Wann finde ich meine große Liebe?",
+      "answers": [
+        "Wenn du aufhörst zu suchen",
+        "Bald. Sehr bald",
+        "Bereit?",
+        "Sie – das bist du"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Wann weiß ich, was ich wirklich will?",
+      "answers": [
+        "Wenn du nicht mehr so tust",
+        "Die Antwort kommt in der Stille",
+        "Willst du es wirklich wissen?",
+        "Zu spät, Wahrheit abzulehnen"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Warum schiebe ich alles auf?",
+      "answers": [
+        "Weil du Angst vor echtem Tun hast",
+        "Die Zeit ist noch nicht bereit",
+        "Du liest das – du schiebst nichts auf",
+        "Du bist ein Mensch, kein Wecker"
+      ]
+    },
+    "whatAhead": {
+      "question": "Was erwartet mich in Zukunft?",
+      "answers": [
+        "Das, was du selbst erschaffst",
+        "Ein endloses Vielleicht",
+        "Kaffee und seltsame Zufälle",
+        "Willst du einen Spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Warum mache ich das alles?",
+      "answers": [
+        "Weil du nicht anders kannst",
+        "Um es eines Tages zu verstehen",
+        "Du liebst einfach das Drama",
+        "Irgendwer muss es ja tun"
+      ]
+    },
+    "rightTrack": {
+      "question": "Bin ich auf dem richtigen Weg?",
+      "answers": [
+        "Wenn es dich sorgt, dann ja",
+        "Kein Weg, solange du nicht gehst",
+        "Und wenn es ein Kreis ist?",
+        "Du hast ihn gemacht – er ist dein"
+      ]
+    },
+    "whenBetter": {
+      "question": "Wann wird alles wieder besser?",
+      "answers": [
+        "Wenn du aufhörst zu warten",
+        "Nach Chaos kommt die Klarheit",
+        "Es wird, doch du merkst es nicht",
+        "Gestern. Schau in deine Mails"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Was soll ich mit meinem Leben tun?",
+      "answers": [
+        "Fang klein an – und hör nicht auf",
+        "Folge dem Lärm in dir",
+        "Denk nach dem Essen drüber nach",
+        "Streichle die nächste Katze"
+      ]
+    }
+  },
+  "form": {
+    "title": "Sprich – und man wird dich hören",
+    "description": "„Das Orakel hört erst, wenn die Stille zerreißt.“",
+    "inputs": {
+      "name": "man kennt dich als…",
+      "email": "weg@email.com",
+      "question": "hier zittert deine Frage..."
+    },
+    "button": {
+      "default": "Frag das Orakel",
+      "sending": "Zu den Sternen"
+    },
+    "response": "Deine Nachricht ist gesendet. Warte auf Antwort",
+    "error": {
+      "invalidEmail": "Selbst Sterne verwechseln Punkt und @ nicht...",
+      "shortName": "Das Orakel braucht einen Namen...",
+      "emptyQuestion": "Das Orakel sagt voraus, hört keine Stille.",
+      "server": "Etwas ist schiefgelaufen.",
+      "network": "Keine Verbindung zum Orakel."
+    },
+    "alt": {
+      "eye": "Auge von Oraculux",
+      "portalSvg": "Astralportal",
+      "successIcon": "Erfolg",
+      "warningIcon": "Fehler"
+    }
+  },
+  "constellationMap": {
+    "title": "Botschaften, in Sternen geschrieben",
+    "subline": "Jedes Sternbild flüstert seine Wahrheit.",
+    "signs": {
+      "aquarius": "Wassermann",
+      "capricorn": "Steinbock",
+      "gemini": "Zwillinge",
+      "leo": "Löwe",
+      "virgo": "Jungfrau",
+      "scorpio": "Skorpion",
+      "taurus": "Stier",
+      "libra": "Waage",
+      "sagittarius": "Schütze",
+      "pisces": "Fische",
+      "cancer": "Krebs",
+      "aries": "Widder"
+    },
+    "alt": {
+      "aquarius": "Sternbild Wassermann",
+      "capricorn": "Sternbild Steinbock",
+      "gemini": "Sternbild Zwillinge",
+      "leo": "Sternbild Löwe",
+      "virgo": "Sternbild Jungfrau",
+      "scorpio": "Sternbild Skorpion",
+      "taurus": "Sternbild Stier",
+      "libra": "Sternbild Waage",
+      "sagittarius": "Sternbild Schütze",
+      "pisces": "Sternbild Fische",
+      "cancer": "Sternbild Krebs",
+      "aries": "Sternbild Widder"
+    },
+    "desc": {
+      "aquarius": [
+        "Wassermann",
+        "Ideen, Zukunft, Klarheit"
+      ],
+      "capricorn": [
+        "Steinbock",
+        "Erfolg, Glück, Philosophie"
+      ],
+      "gemini": [
+        "Zwillinge",
+        "Wahl, Verstand, Dualität"
+      ],
+      "leo": [
+        "Löwe",
+        "Stolz, Leidenschaft, Ruhm"
+      ],
+      "virgo": [
+        "Jungfrau",
+        "Ordnung, Fokus, Logik"
+      ],
+      "scorpio": [
+        "Skorpion",
+        "Tiefe, Wandel, Verlangen"
+      ],
+      "taurus": [
+        "Stier",
+        "Komfort, Wohlstand, Wurzeln"
+      ],
+      "libra": [
+        "Waage",
+        "Balance, Schönheit, Wahrheit"
+      ],
+      "sagittarius": [
+        "Schütze",
+        "Weg, Bewegung, Weitblick"
+      ],
+      "pisces": [
+        "Fische",
+        "Träume, Gefühle, Seele"
+      ],
+      "cancer": [
+        "Krebs",
+        "Heimat, Fürsorge, Herz"
+      ],
+      "aries": [
+        "Widder",
+        "Kraft, Energie, Risiko"
+      ]
+    }
+  },
+  "graffiti": {
+    "1": "„Versuch es aus- und einzuschalten.“",
+    "2": "„Sie waren nicht ehrlich zu dir.“",
+    "3": "„Es hängt vom dritten Stein ab.“",
+    "4": "„Noch ist es nicht so weit… bald aber.“",
+    "5": "„Sie waren stolz auf dich.“",
+    "6": "„Es wird schwer… doch es lohnt sich.“",
+    "7": "„Du verstehst es, wenn du ankommst.“",
+    "8": "„Du hast richtig entschieden.“",
+    "9": "„Du hättest zuhören sollen.“",
+    "10": "„Mutig. Fragwürdig, aber mutig.“",
+    "11": "„Nicht mal ich weiß, was das bedeutet.“",
+    "12": "„Er hat es bemerkt.“",
+    "13": "„Du hättest das nicht sehen dürfen.“",
+    "14": "„Hüte dich vor Stille, die zu schnell zustimmt.“",
+    "15": "„Du kennst die Antwort bereits.“",
+    "16": "„Der Spiegel hat gelogen.“",
+    "17": "„Sie denken noch immer an dich.“",
+    "18": "„Ja. Nein. Vielleicht. Frag ohne Merkur.“",
+    "19": "„Es ist schon viel zu spät.“",
+    "20": "„Nicht, seit der Fluss sich verändert hat.“",
+    "21": "„Jemand wartet noch immer.“",
+    "22": "„Du fragst die falsche Dimension.“",
+    "23": "„Du hättest es nicht wissen dürfen.“",
+    "errorDefault": "Fehler 404: Klarheit nicht gefunden.",
+    "errorHover": "System startet Bewusstsein neu"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Frag das Orakel",
+      "commonQuestion": "Die häufigste Frage",
+      "sources": "Quellen der Antworten"
+    },
+    "links": {
+      "support": "Spendier dem Orakel Kaffee"
+    },
+    "about": {
+      "handcrafted": "🔮 Im Schatten der Sterne erschaffen",
+      "noAiHarmed": "✨ Keine KI wurde bei der Prophezeiung verletzt"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Sieht immer zu",
+      "alt": "© Oraculux — Vertraue dem Unsichtbaren"
+    },
+    "easterEgg": "Das Portal ist noch offen.",
+    "alt": {
+      "coffee": "Kaffeetasse"
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — L'Oracle au-delà de la logique",
+    "description": "Posez une question et recevez une réponse symbolique inspirée par l'intuition, les archétypes et les sens cachés au-delà de la logique.",
+    "keywords": "oraculux, oracle, prédiction, réponses ambiguës, oracle mystique, réponses cosmiques, intuition, conseils spirituels",
+    "siteName": "Oraculux",
+    "imgAlt": "Image d'aperçu d'Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo de kotarsis",
+    "projectAlt": "logo du projet Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "logo d'Oraculux",
+      "kotarsisAlt": "logo de kotarsis",
+      "langSelect": "Choisir la langue"
+    }
+  },
+  "hero": {
+    "title": "Oraculux sait ce que tu n'as jamais imaginé",
+    "subline": "Clique. Ou ne clique pas...",
+    "button": "Établir le contact",
+    "modal": {
+      "text": "Je ne pensais pas que tu cliquerais... Beaucoup passent leur chemin.\nMais toi, tu as ressenti quelque chose.\nOn parle ?",
+      "button": "Écrire à l'Oracle"
+    }
+  },
+  "benefits": {
+    "title": "Pourquoi Oraculux est inévitable",
+    "description": "Nous ne promettons rien : nous prédisons. Voilà pourquoi on nous croit :",
+    "cards": [
+      {
+        "title": "Certifié par les esprits",
+        "description": "« Approuvé par les chamans. Vérifié par deux clins d'œil. »"
+      },
+      {
+        "title": "Sagesse ancestrale",
+        "description": "« Des siècles de savoir. Vérifié. Oraculuxifié. »"
+      },
+      {
+        "title": "L'absurde a du sens",
+        "description": "« Les prédictions sans logique sont les plus vraies. »"
+      },
+      {
+        "title": "Même l'IA n'y comprend rien",
+        "description": "« L'IA ne peut pas toujours aider. Oraculux, si... »"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Le parcours énergétique de ta question",
+    "quote": "« L'énergie ne ment pas. L'interprétation est inévitable. »",
+    "arrow": "flèche vers l'étape suivante",
+    "steps": [
+      {
+        "title": "L'usager envoie une impulsion",
+        "hover": "« Ondes cérébrales à 3,3 Hz. L'intention fait tout. »"
+      },
+      {
+        "title": "Pré-traduction quantique",
+        "hover": "« L'intention vibre dans la couche astralo-linguistique. »"
+      },
+      {
+        "title": "Routage spirituel",
+        "hover": "« Redirigé via les Nœuds d'Origine. Voie choisie. »"
+      },
+      {
+        "title": "Pré-déchiffrement",
+        "hover": "« Paradoxe levé. Le sens se relie. »"
+      },
+      {
+        "title": "Réponse de l'Oracle",
+        "hover": "« Clarté atteinte. La réponse rejoint celui qui cherche. »"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Interroge l'Oracle",
+    "description": "Trouve la réponse à la question qui te tourmente.",
+    "hover": "Invoquer la réponse",
+    "scanning": "Analyse du champ astral..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Quand trouverai-je l'amour ?",
+      "answers": [
+        "Quand tu cesseras de chercher",
+        "Bientôt. Très bientôt",
+        "Tu es prêt ?",
+        "Cet amour, c'est toi"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Quand saurai-je ce que je veux vraiment ?",
+      "answers": [
+        "Quand tu seras las de faire semblant",
+        "La réponse viendra dans le silence",
+        "Es-tu sûr de vouloir savoir ?",
+        "Trop tard pour fuir la vérité"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Pourquoi je remets tout à plus tard ?",
+      "answers": [
+        "Parce que tu as peur de vraiment agir",
+        "Le temps n'est pas encore prêt",
+        "Tu lis ceci : tu ne remets donc pas tout",
+        "Tu es humain, pas un réveil"
+      ]
+    },
+    "whatAhead": {
+      "question": "Qu'est-ce qui m'attend demain ?",
+      "answers": [
+        "Ce que tu construiras",
+        "Un « peut-être » infini",
+        "Du café et d'étranges coïncidences",
+        "Tu veux un spoiler ?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Pourquoi est-ce que je fais tout ça ?",
+      "answers": [
+        "Parce que tu ne peux faire autrement",
+        "Pour comprendre un jour",
+        "Tu aimes juste le drame",
+        "Il faut bien que quelqu'un le fasse"
+      ]
+    },
+    "rightTrack": {
+      "question": "Suis-je sur la bonne voie ?",
+      "answers": [
+        "Si ça t'inquiète, alors oui",
+        "Pas de chemin sans avancer",
+        "Et si c'était un cercle ?",
+        "Tu l'as créé, donc il est tien"
+      ]
+    },
+    "whenBetter": {
+      "question": "Quand est-ce que ça ira mieux ?",
+      "answers": [
+        "Quand tu cesseras d'attendre",
+        "Après le chaos vient la clarté",
+        "Oui, mais tu ne le verras pas",
+        "Hier. Vérifie tes mails"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Que faire de ma vie ?",
+      "answers": [
+        "Commence petit, puis ne t'arrête plus",
+        "Suis le bruit qui est en toi",
+        "Réfléchis après déjeuner",
+        "Caresse le chat le plus proche"
+      ]
+    }
+  },
+  "form": {
+    "title": "Parle, et l'on t'entendra",
+    "description": "« L'Oracle n'écoute que lorsque le silence se brise. »",
+    "inputs": {
+      "name": "on te connaît sous le nom de…",
+      "email": "chemin@email.com",
+      "question": "ta question tremble ici..."
+    },
+    "button": {
+      "default": "Interroge l'Oracle",
+      "sending": "Vers les étoiles"
+    },
+    "response": "Ton message est envoyé. Attends la réponse",
+    "error": {
+      "invalidEmail": "Même les étoiles ne confondent pas . et @...",
+      "shortName": "L'Oracle a besoin d'un nom...",
+      "emptyQuestion": "L'Oracle prédit, mais n'entend pas le silence.",
+      "server": "Quelque chose a mal tourné.",
+      "network": "Aucun lien avec l'Oracle."
+    },
+    "alt": {
+      "eye": "œil d'Oraculux",
+      "portalSvg": "portail astral",
+      "successIcon": "succès",
+      "warningIcon": "erreur"
+    }
+  },
+  "constellationMap": {
+    "title": "Des messages écrits dans les étoiles",
+    "subline": "Chaque constellation murmure sa vérité.",
+    "signs": {
+      "aquarius": "Verseau",
+      "capricorn": "Capricorne",
+      "gemini": "Gémeaux",
+      "leo": "Lion",
+      "virgo": "Vierge",
+      "scorpio": "Scorpion",
+      "taurus": "Taureau",
+      "libra": "Balance",
+      "sagittarius": "Sagittaire",
+      "pisces": "Poissons",
+      "cancer": "Cancer",
+      "aries": "Bélier"
+    },
+    "alt": {
+      "aquarius": "constellation du Verseau",
+      "capricorn": "constellation du Capricorne",
+      "gemini": "constellation des Gémeaux",
+      "leo": "constellation du Lion",
+      "virgo": "constellation de la Vierge",
+      "scorpio": "constellation du Scorpion",
+      "taurus": "constellation du Taureau",
+      "libra": "constellation de la Balance",
+      "sagittarius": "constellation du Sagittaire",
+      "pisces": "constellation des Poissons",
+      "cancer": "constellation du Cancer",
+      "aries": "constellation du Bélier"
+    },
+    "desc": {
+      "aquarius": ["Verseau", "idées, avenir, clarté"],
+      "capricorn": ["Capricorne", "succès, chance, philosophie"],
+      "gemini": ["Gémeaux", "choix, esprit, dualité"],
+      "leo": ["Lion", "fierté, passion, gloire"],
+      "virgo": ["Vierge", "ordre, focus, logique"],
+      "scorpio": ["Scorpion", "profondeur, changement, désir"],
+      "taurus": ["Taureau", "confort, aisance, racines"],
+      "libra": ["Balance", "équilibre, beauté, vérité"],
+      "sagittarius": ["Sagittaire", "route, mouvement, vision"],
+      "pisces": ["Poissons", "rêves, sentiments, âme"],
+      "cancer": ["Cancer", "foyer, soin, cœur"],
+      "aries": ["Bélier", "force, énergie, risque"]
+    }
+  },
+  "graffiti": {
+    "1": "« Essaie d'éteindre et de rallumer. »",
+    "2": "« Ils n'étaient pas sincères avec toi. »",
+    "3": "« Ça dépend de la troisième pierre. »",
+    "4": "« Pas encore l'heure… mais bientôt. »",
+    "5": "« Ils étaient fiers de toi. »",
+    "6": "« Ce sera dur… mais ça en vaut la peine. »",
+    "7": "« Tu comprendras une fois arrivé. »",
+    "8": "« Tu as fait le bon choix. »",
+    "9": "« Tu aurais dû écouter. »",
+    "10": "« Audacieux. Douteux, mais audacieux. »",
+    "11": "« Même moi, j'ignore ce que ça signifie. »",
+    "12": "« Il l'a remarqué. »",
+    "13": "« Tu n'aurais pas dû voir ça. »",
+    "14": "« Méfie-toi du silence qui approuve trop vite. »",
+    "15": "« Tu connais déjà la réponse. »",
+    "16": "« Le miroir a menti. »",
+    "17": "« Ils pensent encore à toi. »",
+    "18": "« Oui. Non. Peut-être. Demande sans Mercure. »",
+    "19": "« Il est déjà trop tard. »",
+    "20": "« Pas depuis que la rivière a changé. »",
+    "21": "« Quelqu'un attend encore. »",
+    "22": "« Tu interroges la mauvaise dimension. »",
+    "23": "« Tu n'aurais pas dû savoir. »",
+    "errorDefault": "Erreur 404 : clarté introuvable.",
+    "errorHover": "Le système redémarre la conscience"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Interroge l'Oracle",
+      "commonQuestion": "La question la plus fréquente",
+      "sources": "Sources des réponses"
+    },
+    "links": {
+      "support": "Offrir un café à l'Oracle"
+    },
+    "about": {
+      "handcrafted": "🔮 Créé à l'ombre des étoiles",
+      "noAiHarmed": "✨ Aucune IA n'a souffert pour cette prophétie"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Veille toujours",
+      "alt": "© Oraculux — Crois en l'invisible"
+    },
+    "easterEgg": "Le portail est encore ouvert.",
+    "alt": {
+      "coffee": "tasse de café"
+    }
+  }
+}

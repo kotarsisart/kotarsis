@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — Orakel voorbij de logica",
+    "description": "Stel een vraag en ontvang een symbolisch antwoord, geïnspireerd door intuïtie, archetypen en verborgen betekenissen voorbij de logica.",
+    "keywords": "oraculux, orakel, voorspelling, dubbelzinnige antwoorden, mystiek orakel, kosmische antwoorden, intuïtie, spirituele aanwijzingen",
+    "siteName": "Oraculux",
+    "imgAlt": "Voorbeeldafbeelding van Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logo van project Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "Oraculux-logo",
+      "kotarsisAlt": "kotarsis-logo",
+      "langSelect": "Kies een taal"
+    }
+  },
+  "hero": {
+    "title": "Oraculux weet wat jij nooit hebt bedacht",
+    "subline": "Klik. Of klik niet...",
+    "button": "Contact leggen",
+    "modal": {
+      "text": "Ik had niet verwacht dat je zou klikken... Velen scrollen gewoon door.\nMaar jij voelde iets.\nZullen we praten?",
+      "button": "Schrijf het Orakel"
+    }
+  },
+  "benefits": {
+    "title": "Waarom Oraculux onvermijdelijk is",
+    "description": "Wij beloven niets — wij voorspellen. Daarom vertrouwt men ons:",
+    "cards": [
+      {
+        "title": "Door geesten erkend",
+        "description": "“Goedgekeurd door sjamanen. Getest met dubbel knipperen.”"
+      },
+      {
+        "title": "Oeroude wijsheid",
+        "description": "“Eeuwen kennis. Getest. Georaculuxeerd.”"
+      },
+      {
+        "title": "Onzin heeft betekenis",
+        "description": "“Voorspellingen zonder logica zijn het echtst”"
+      },
+      {
+        "title": "Zelfs AI snapt het niet",
+        "description": "“AI helpt niet altijd, maar Oraculux misschien wel...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "De energetische reis van je vraag",
+    "quote": "“Energie liegt niet. Duiding is onvermijdelijk.”",
+    "arrow": "pijl naar de volgende stap",
+    "steps": [
+      {
+        "title": "Gebruiker zendt impuls",
+        "hover": "“Hersengolven 3,3 Hz. Intentie is alles.”"
+      },
+      {
+        "title": "Kwantumvoorvertaling",
+        "hover": "“Intentie trilt door de astrale taallaag.”"
+      },
+      {
+        "title": "Spirituele routering",
+        "hover": "“Omgeleid via de Oorsprongsknooppunten. Pad gekozen.”"
+      },
+      {
+        "title": "Voorontcijfering",
+        "hover": "“Paradox opgeheven. Betekenis komt samen.”"
+      },
+      {
+        "title": "Antwoord van het Orakel",
+        "hover": "“Helderheid bereikt. Antwoord trekt naar de zoeker.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Vraag het Orakel",
+    "description": "Vind antwoord op de vraag die je bezighoudt.",
+    "hover": "Roep het antwoord op",
+    "scanning": "Het astrale veld wordt gescand..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Wanneer vind ik de liefde?",
+      "answers": [
+        "Als je stopt met zoeken",
+        "Binnenkort. Heel binnenkort",
+        "Ben je klaar?",
+        "Zij — dat ben jij"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Wanneer weet ik wat ik echt wil?",
+      "answers": [
+        "Als je genoeg hebt van doen alsof",
+        "Het antwoord komt in stilte",
+        "Weet je zeker dat je het wilt weten?",
+        "Te laat om de waarheid niet te willen"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Waarom stel ik alles uit?",
+      "answers": [
+        "Omdat je bang bent het echt te doen",
+        "De tijd is nog niet rijp",
+        "Je leest dit — dus je stelt niets uit",
+        "Je bent een mens, geen wekker"
+      ]
+    },
+    "whatAhead": {
+      "question": "Wat staat me te wachten?",
+      "answers": [
+        "Wat je zelf zult bouwen",
+        "Een eindeloos ‘misschien’",
+        "Koffie en vreemde toevalligheden",
+        "Wil je een spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Waarom doe ik dit allemaal?",
+      "answers": [
+        "Omdat je niet anders kunt",
+        "Om het ooit te begrijpen",
+        "Je houdt gewoon van drama",
+        "Iemand moet het toch doen"
+      ]
+    },
+    "rightTrack": {
+      "question": "Ben ik op de goede weg?",
+      "answers": [
+        "Als het je zorgen baart — ja",
+        "Er is geen pad tot je loopt",
+        "En als het een cirkel is?",
+        "Jij schiep het — dus het is van jou"
+      ]
+    },
+    "whenBetter": {
+      "question": "Wanneer wordt alles beter?",
+      "answers": [
+        "Als je ophoudt met wachten",
+        "Na chaos komt helderheid",
+        "Het wordt beter, zonder dat je het merkt",
+        "Gisteren. Check je mail"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Wat moet ik met mijn leven doen?",
+      "answers": [
+        "Begin klein — en blijf doorgaan",
+        "Volg je innerlijke ruis",
+        "Denk er na de lunch over na",
+        "Aai de dichtstbijzijnde kat"
+      ]
+    }
+  },
+  "form": {
+    "title": "Spreek — en je wordt gehoord",
+    "description": "“Het Orakel luistert pas als de stilte breekt.”",
+    "inputs": {
+      "name": "men kent je als…",
+      "email": "pad@email.com",
+      "question": "hier beeft jouw vraag..."
+    },
+    "button": {
+      "default": "Vraag het Orakel",
+      "sending": "Naar de sterren brengen"
+    },
+    "response": "Je bericht is verstuurd. Wacht op antwoord",
+    "error": {
+      "invalidEmail": "Zelfs sterren verwarren punten en @ niet...",
+      "shortName": "Het Orakel heeft een naam nodig...",
+      "emptyQuestion": "Het Orakel voorspelt, maar hoort geen stilte.",
+      "server": "Er is iets misgegaan.",
+      "network": "Geen contact met het Orakel."
+    },
+    "alt": {
+      "eye": "oog van Oraculux",
+      "portalSvg": "astraal portaal",
+      "successIcon": "succes",
+      "warningIcon": "fout"
+    }
+  },
+  "constellationMap": {
+    "title": "Boodschappen geschreven in de sterren",
+    "subline": "Elk sterrenbeeld fluistert zijn waarheid.",
+    "signs": {
+      "aquarius": "Waterman",
+      "capricorn": "Steenbok",
+      "gemini": "Tweelingen",
+      "leo": "Leeuw",
+      "virgo": "Maagd",
+      "scorpio": "Schorpioen",
+      "taurus": "Stier",
+      "libra": "Weegschaal",
+      "sagittarius": "Boogschutter",
+      "pisces": "Vissen",
+      "cancer": "Kreeft",
+      "aries": "Ram"
+    },
+    "alt": {
+      "aquarius": "sterrenbeeld Waterman",
+      "capricorn": "sterrenbeeld Steenbok",
+      "gemini": "sterrenbeeld Tweelingen",
+      "leo": "sterrenbeeld Leeuw",
+      "virgo": "sterrenbeeld Maagd",
+      "scorpio": "sterrenbeeld Schorpioen",
+      "taurus": "sterrenbeeld Stier",
+      "libra": "sterrenbeeld Weegschaal",
+      "sagittarius": "sterrenbeeld Boogschutter",
+      "pisces": "sterrenbeeld Vissen",
+      "cancer": "sterrenbeeld Kreeft",
+      "aries": "sterrenbeeld Ram"
+    },
+    "desc": {
+      "aquarius": ["Waterman", "ideeën, toekomst, helderheid"],
+      "capricorn": ["Steenbok", "succes, geluk, filosofie"],
+      "gemini": ["Tweelingen", "keuze, verstand, dualiteit"],
+      "leo": ["Leeuw", "trots, passie, roem"],
+      "virgo": ["Maagd", "orde, focus, logica"],
+      "scorpio": ["Schorpioen", "diepte, verandering, verlangen"],
+      "taurus": ["Stier", "comfort, welvaart, wortels"],
+      "libra": ["Weegschaal", "balans, schoonheid, waarheid"],
+      "sagittarius": ["Boogschutter", "weg, beweging, visie"],
+      "pisces": ["Vissen", "dromen, gevoelens, ziel"],
+      "cancer": ["Kreeft", "thuis, zorg, hart"],
+      "aries": ["Ram", "kracht, energie, risico"]
+    }
+  },
+  "graffiti": {
+    "1": "“Probeer uit en weer aan te zetten.”",
+    "2": "“Ze waren niet oprecht tegen je.”",
+    "3": "“Het hangt af van de derde steen.”",
+    "4": "“Het is nog niet tijd… maar weldra.”",
+    "5": "“Ze waren trots op je.”",
+    "6": "“Het wordt zwaar… maar het is het waard.”",
+    "7": "“Je snapt het als je er bent.”",
+    "8": "“Je hebt de juiste keuze gemaakt.”",
+    "9": "“Je had moeten luisteren.”",
+    "10": "“Moedig. Twijfelachtig, maar moedig.”",
+    "11": "“Zelfs ik weet niet wat dat betekent.”",
+    "12": "“Hij heeft het gemerkt.”",
+    "13": "“Dit had je niet mogen zien.”",
+    "14": "“Vrees de stilte die te snel instemt.”",
+    "15": "“Je weet het antwoord al.”",
+    "16": "“De spiegel loog.”",
+    "17": "“Ze denken nog steeds aan je.”",
+    "18": "“Ja. Nee. Misschien. Vraag zonder Mercurius.”",
+    "19": "“Het is al veel te laat.”",
+    "20": "“Niet nadat de rivier veranderde.”",
+    "21": "“Iemand wacht nog altijd.”",
+    "22": "“Je vraagt de verkeerde dimensie.”",
+    "23": "“Dit had je niet mogen weten.”",
+    "errorDefault": "Fout 404: helderheid niet gevonden.",
+    "errorHover": "Systeem herstart het bewustzijn"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Vraag het Orakel",
+      "commonQuestion": "De meest gestelde vraag",
+      "sources": "Bronnen van antwoorden"
+    },
+    "links": {
+      "support": "Trakteer het Orakel op koffie"
+    },
+    "about": {
+      "handcrafted": "🔮 Gemaakt in de schaduw van sterren",
+      "noAiHarmed": "✨ Geen AI raakte gewond bij het maken van deze profetie"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Houdt je altijd in de gaten",
+      "alt": "© Oraculux — Vertrouw op het onzichtbare"
+    },
+    "easterEgg": "Het portaal staat nog open.",
+    "alt": {
+      "coffee": "kopje koffie"
+    }
+  }
+}

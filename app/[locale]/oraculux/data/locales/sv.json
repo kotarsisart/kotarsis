@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — Oraklet bortom logiken",
+    "description": "Ställ en fråga och få ett symboliskt svar, inspirerat av intuition, arketyper och dolda betydelser bortom logiken.",
+    "keywords": "oraculux, orakel, spådom, mångtydiga svar, mystiskt orakel, kosmiska svar, intuition, andlig vägledning",
+    "siteName": "Oraculux",
+    "imgAlt": "Förhandsbild av Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis logotyp",
+    "projectAlt": "Oraculux projektlogotyp"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "Oraculux logotyp",
+      "kotarsisAlt": "kotarsis logotyp",
+      "langSelect": "Välj språk"
+    }
+  },
+  "hero": {
+    "title": "Oraculux vet det du aldrig ens tänkt på",
+    "subline": "Tryck. Eller låt bli...",
+    "button": "Ta kontakt",
+    "modal": {
+      "text": "Jag trodde inte att du skulle trycka... De flesta bara scrollar förbi.\nMen du — kände något.\nSka vi prata?",
+      "button": "Skriv till oraklet"
+    }
+  },
+  "benefits": {
+    "title": "Varför Oraculux är oundvikligt",
+    "description": "Vi lovar inte — vi förutspår. Därför litar man på oss:",
+    "cards": [
+      {
+        "title": "Certifierad av andar",
+        "description": "“Godkänd av schamaner. Testad med två blinkningar.”"
+      },
+      {
+        "title": "Uråldrig visdom",
+        "description": "“Sekler av kunskap. Testat. Oraculuxifierat.”"
+      },
+      {
+        "title": "Nonsens har mening",
+        "description": "“Spådomar utan logik är de allra äktaste”"
+      },
+      {
+        "title": "Inte ens AI förstår",
+        "description": "“AI hjälper inte alltid, men Oraculux — kanske...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Din frågas energiväg",
+    "quote": "“Energin ljuger inte. Tolkningen är oundviklig.”",
+    "arrow": "pil till nästa steg",
+    "steps": [
+      {
+        "title": "Användaren sänder en puls",
+        "hover": "“Hjärnvågor på 3,3 Hz. Avsikten är allt.”"
+      },
+      {
+        "title": "Kvantisk föröversättning",
+        "hover": "“Avsikten vibrerar genom det astrala språkskiktet.”"
+      },
+      {
+        "title": "Andlig dirigering",
+        "hover": "“Omdirigerad via Ursprungsnoderna. Vägen är vald.”"
+      },
+      {
+        "title": "Förhandsavkodning",
+        "hover": "“Paradoxen löst. Meningen fogas samman.”"
+      },
+      {
+        "title": "Oraklets svar",
+        "hover": "“Klarhet uppnådd. Svaret dras till den sökande.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Fråga oraklet",
+    "description": "Hitta svaret på frågan som oroar dig.",
+    "hover": "Frammana svaret",
+    "scanning": "Skannar det astrala fältet..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "När hittar jag min kärlek?",
+      "answers": [
+        "När du slutar leta",
+        "Snart. Mycket snart",
+        "Är du redo?",
+        "Hon — det är du"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "När vet jag vad jag verkligen vill?",
+      "answers": [
+        "När du tröttnar på att låtsas",
+        "Svaret kommer i tystnaden",
+        "Är du säker på att du vill veta?",
+        "För sent att inte vilja ha sanningen"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Varför skjuter jag upp allt?",
+      "answers": [
+        "För att du är rädd att göra det på riktigt",
+        "Tiden är inte redo än",
+        "Du läser detta — alltså skjuter du inte upp",
+        "Du är människa, inte en väckarklocka"
+      ]
+    },
+    "whatAhead": {
+      "question": "Vad väntar mig framöver?",
+      "answers": [
+        "Det du själv bygger",
+        "Ett oändligt «kanske»",
+        "Kaffe och märkliga sammanträffanden",
+        "Vill du ha en spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Varför gör jag allt det här?",
+      "answers": [
+        "För att du inte kan låta bli",
+        "För att en dag förstå",
+        "Du älskar bara dramatik",
+        "Någon måste ju göra det"
+      ]
+    },
+    "rightTrack": {
+      "question": "Är jag på rätt väg?",
+      "answers": [
+        "Om det oroar dig — så ja",
+        "Ingen väg finns förrän du går",
+        "Tänk om det är en cirkel?",
+        "Du skapade den — alltså är den din"
+      ]
+    },
+    "whenBetter": {
+      "question": "När blir allting bättre?",
+      "answers": [
+        "När du slutar vänta",
+        "Efter kaos kommer klarhet",
+        "Det blir det, men du märker det inte",
+        "Igår. Kolla din mejl"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Vad ska jag göra med mitt liv?",
+      "answers": [
+        "Börja smått — och sluta aldrig",
+        "Följ ditt inre brus",
+        "Fundera efter lunchen",
+        "Klappa närmaste katt"
+      ]
+    }
+  },
+  "form": {
+    "title": "Tala — och bli hörd",
+    "description": "“Oraklet lyssnar bara när tystnaden brister.”",
+    "inputs": {
+      "name": "du är känd som…",
+      "email": "väg@email.com",
+      "question": "här darrar din fråga..."
+    },
+    "button": {
+      "default": "Fråga oraklet",
+      "sending": "Bär till stjärnorna"
+    },
+    "response": "Ditt meddelande har skickats. Vänta på svar",
+    "error": {
+      "invalidEmail": "Inte ens stjärnorna blandar ihop punkter och @...",
+      "shortName": "Oraklet behöver ett namn...",
+      "emptyQuestion": "Oraklet spår, men hör inte tystnaden.",
+      "server": "Något gick fel.",
+      "network": "Ingen kontakt med oraklet."
+    },
+    "alt": {
+      "eye": "Oraculux öga",
+      "portalSvg": "astral portal",
+      "successIcon": "lyckades",
+      "warningIcon": "fel"
+    }
+  },
+  "constellationMap": {
+    "title": "Budskap skrivna i stjärnorna",
+    "subline": "Varje stjärnbild viskar sin egen sanning.",
+    "signs": {
+      "aquarius": "Vattumannen",
+      "capricorn": "Stenbocken",
+      "gemini": "Tvillingarna",
+      "leo": "Lejonet",
+      "virgo": "Jungfrun",
+      "scorpio": "Skorpionen",
+      "taurus": "Oxen",
+      "libra": "Vågen",
+      "sagittarius": "Skytten",
+      "pisces": "Fiskarna",
+      "cancer": "Kräftan",
+      "aries": "Väduren"
+    },
+    "alt": {
+      "aquarius": "Vattumannens stjärnbild",
+      "capricorn": "Stenbockens stjärnbild",
+      "gemini": "Tvillingarnas stjärnbild",
+      "leo": "Lejonets stjärnbild",
+      "virgo": "Jungfruns stjärnbild",
+      "scorpio": "Skorpionens stjärnbild",
+      "taurus": "Oxens stjärnbild",
+      "libra": "Vågens stjärnbild",
+      "sagittarius": "Skyttens stjärnbild",
+      "pisces": "Fiskarnas stjärnbild",
+      "cancer": "Kräftans stjärnbild",
+      "aries": "Vädurens stjärnbild"
+    },
+    "desc": {
+      "aquarius": ["Vattumannen", "idéer, framtid, klarhet"],
+      "capricorn": ["Stenbocken", "framgång, tur, filosofi"],
+      "gemini": ["Tvillingarna", "val, förnuft, dualitet"],
+      "leo": ["Lejonet", "stolthet, passion, ära"],
+      "virgo": ["Jungfrun", "ordning, fokus, logik"],
+      "scorpio": ["Skorpionen", "djup, förändring, begär"],
+      "taurus": ["Oxen", "komfort, välstånd, rötter"],
+      "libra": ["Vågen", "balans, skönhet, sanning"],
+      "sagittarius": ["Skytten", "väg, rörelse, vision"],
+      "pisces": ["Fiskarna", "drömmar, känslor, själ"],
+      "cancer": ["Kräftan", "hem, omsorg, hjärta"],
+      "aries": ["Väduren", "styrka, energi, risk"]
+    }
+  },
+  "graffiti": {
+    "1": "“Prova att stänga av och slå på igen.”",
+    "2": "“De var inte ärliga mot dig.”",
+    "3": "“Det beror på den tredje stenen.”",
+    "4": "“Det är inte dags än… men snart.”",
+    "5": "“De var stolta över dig.”",
+    "6": "“Det blir svårt… men det är värt det.”",
+    "7": "“Du förstår när du når dit.”",
+    "8": "“Du gjorde rätt val.”",
+    "9": "“Du borde ha lyssnat.”",
+    "10": "“Modigt. Tveksamt, men modigt.”",
+    "11": "“Inte ens jag vet vad det betyder.”",
+    "12": "“Han märkte det.”",
+    "13": "“Du borde inte ha sett det här.”",
+    "14": "“Akta dig för tystnad som håller med för fort.”",
+    "15": "“Du vet redan svaret.”",
+    "16": "“Spegeln ljög.”",
+    "17": "“De tänker fortfarande på dig.”",
+    "18": "“Ja. Nej. Kanske. Fråga utan Merkurius.”",
+    "19": "“Det är redan för sent.”",
+    "20": "“Inte sedan floden ändrade sig.”",
+    "21": "“Någon väntar fortfarande.”",
+    "22": "“Du frågar fel dimension.”",
+    "23": "“Det borde du inte ha vetat.”",
+    "errorDefault": "Fel 404: klarhet hittades inte.",
+    "errorHover": "Systemet startar om medvetandet"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Fråga oraklet",
+      "commonQuestion": "Den vanligaste frågan",
+      "sources": "Svarens källor"
+    },
+    "links": {
+      "support": "Bjud oraklet på kaffe"
+    },
+    "about": {
+      "handcrafted": "🔮 Skapad i stjärnornas skugga",
+      "noAiHarmed": "✨ Ingen AI skadades när profetian skapades"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Vakar alltid",
+      "alt": "© Oraculux — Lita på det osynliga"
+    },
+    "easterEgg": "Portalen är ännu öppen.",
+    "alt": {
+      "coffee": "kaffekopp"
+    }
+  }
+}

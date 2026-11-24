@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "title": "Oraculux — L'Oracolo Oltre la Logica",
+    "description": "Poni una domanda e ricevi una risposta simbolica, ispirata all'intuito, agli archetipi e ai significati nascosti oltre la logica.",
+    "keywords": "oraculux, oracolo, profezia, risposte ambigue, oracolo mistico, risposte cosmiche, intuizione, consigli spirituali",
+    "siteName": "Oraculux",
+    "imgAlt": "Immagine di anteprima di Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo del progetto Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "logo Oraculux",
+      "kotarsisAlt": "logo kotarsis",
+      "langSelect": "Scegli la lingua"
+    }
+  },
+  "hero": {
+    "title": "Oraculux sa ciò a cui non hai mai pensato",
+    "subline": "Premi. Oppure non premere...",
+    "button": "Avvia il contatto",
+    "modal": {
+      "text": "Non credevo che avresti premuto... Molti scorrono oltre.\nMa tu hai percepito qualcosa.\nParliamo?",
+      "button": "Scrivi all'Oracolo"
+    }
+  },
+  "benefits": {
+    "title": "Perché Oraculux è inevitabile",
+    "description": "Non promettiamo: prevediamo. Ecco perché si fidano di noi:",
+    "cards": [
+      {
+        "title": "Certificato dagli spiriti",
+        "description": "“Approvato dagli sciamani. Verificato con due battiti di ciglia.”"
+      },
+      {
+        "title": "Saggezza antichissima",
+        "description": "“Secoli di sapere. Verificato. Oraculuxizzato”"
+      },
+      {
+        "title": "L'assurdo ha un senso",
+        "description": "“Le profezie senza logica sono le più autentiche”"
+      },
+      {
+        "title": "Neanche l'IA capisce",
+        "description": "“L'IA non aiuta sempre, ma Oraculux può...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Il percorso energetico della tua domanda",
+    "quote": "“L'energia non mente. L'interpretazione è inevitabile.”",
+    "arrow": "freccia verso il passo successivo",
+    "steps": [
+      {
+        "title": "L'utente invia l'impulso",
+        "hover": "“Onde cerebrali a 3,3 Hz. L'intenzione è tutto.”"
+      },
+      {
+        "title": "Pretraduzione quantistica",
+        "hover": "“L'intenzione vibra nello strato astrale-linguistico.”"
+      },
+      {
+        "title": "Instradamento spirituale",
+        "hover": "“Reindirizzato tramite i Nodi d'Origine. Via scelta.”"
+      },
+      {
+        "title": "Predecodifica",
+        "hover": "“Paradosso risolto. Il senso si ricompone.”"
+      },
+      {
+        "title": "Risposta dell'Oracolo",
+        "hover": "“Chiarezza raggiunta. Risposta attratta dal cercatore.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Chiedi all'Oracolo",
+    "description": "Trova la risposta alla domanda che ti tormenta.",
+    "hover": "Evoca la risposta",
+    "scanning": "Scansione del campo astrale..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Quando troverò il mio amore?",
+      "answers": ["Quando smetterai di cercare", "Presto. Molto presto", "Sei pronto?", "Lei sei tu"]
+    },
+    "whenKnowWant": {
+      "question": "Quando saprò cosa voglio davvero?",
+      "answers": ["Quando sarai stanco di fingere", "La risposta verrà nel silenzio", "Sei sicuro di volerlo sapere?", "È tardi per non volere la verità"]
+    },
+    "keepPuttingOff": {
+      "question": "Perché rimando sempre tutto?",
+      "answers": ["Perché temi di farlo sul serio", "Il tempo non è ancora pronto", "Leggi questo: quindi non rimandi", "Sei umano, non una sveglia"]
+    },
+    "whatAhead": {
+      "question": "Cosa mi aspetta in futuro?",
+      "answers": ["Quello che costruirai", "Un infinito «forse»", "Caffè e strane coincidenze", "Vuoi uno spoiler?"]
+    },
+    "whyDoingThis": {
+      "question": "Perché faccio tutto questo?",
+      "answers": ["Perché non puoi fare altrimenti", "Per capirlo un giorno", "Ami soltanto il dramma", "Qualcuno deve pur farlo"]
+    },
+    "rightTrack": {
+      "question": "Sono sulla strada giusta?",
+      "answers": ["Se ti inquieta, allora sì", "Non c'è strada finché non cammini", "E se fosse un cerchio?", "L'hai creata: dunque è tua"]
+    },
+    "whenBetter": {
+      "question": "Quando andrà tutto meglio?",
+      "answers": ["Quando smetterai di aspettare", "Dopo il caos arriva la chiarezza", "Andrà meglio, ma non lo noterai", "Ieri. Controlla la posta"]
+    },
+    "whatDoLife": {
+      "question": "Cosa devo fare della mia vita?",
+      "answers": ["Inizia in piccolo e non fermarti", "Segui il rumore interiore", "Pensaci dopo pranzo", "Accarezza il gatto più vicino"]
+    }
+  },
+  "form": {
+    "title": "Parla e sarai ascoltato",
+    "description": "“L'Oracolo ascolta solo quando il silenzio si spezza.”",
+    "inputs": {
+      "name": "ti conoscono come…",
+      "email": "via@email.com",
+      "question": "qui trema la tua domanda..."
+    },
+    "button": {
+      "default": "Chiedi all'Oracolo",
+      "sending": "Portiamo alle stelle"
+    },
+    "response": "Il tuo messaggio è stato inviato. Attendi risposta",
+    "error": {
+      "invalidEmail": "Neanche le stelle confondono punti e @...",
+      "shortName": "All'Oracolo serve un nome...",
+      "emptyQuestion": "L'Oracolo predice, ma non sente il silenzio.",
+      "server": "Qualcosa è andato storto.",
+      "network": "Nessun contatto con l'Oracolo."
+    },
+    "alt": {
+      "eye": "occhio di Oraculux",
+      "portalSvg": "portale astrale",
+      "successIcon": "successo",
+      "warningIcon": "errore"
+    }
+  },
+  "constellationMap": {
+    "title": "Messaggi scritti nelle stelle",
+    "subline": "Ogni costellazione sussurra la sua verità.",
+    "signs": {
+      "aquarius": "Acquario", "capricorn": "Capricorno", "gemini": "Gemelli", "leo": "Leone", "virgo": "Vergine", "scorpio": "Scorpione", "taurus": "Toro", "libra": "Bilancia", "sagittarius": "Sagittario", "pisces": "Pesci", "cancer": "Cancro", "aries": "Ariete"
+    },
+    "alt": {
+      "aquarius": "costellazione dell'Acquario", "capricorn": "costellazione del Capricorno", "gemini": "costellazione dei Gemelli", "leo": "costellazione del Leone", "virgo": "costellazione della Vergine", "scorpio": "costellazione dello Scorpione", "taurus": "costellazione del Toro", "libra": "costellazione della Bilancia", "sagittarius": "costellazione del Sagittario", "pisces": "costellazione dei Pesci", "cancer": "costellazione del Cancro", "aries": "costellazione dell'Ariete"
+    },
+    "desc": {
+      "aquarius": ["Acquario", "idee, futuro, chiarezza"],
+      "capricorn": ["Capricorno", "successo, fortuna, filosofia"],
+      "gemini": ["Gemelli", "scelta, mente, dualità"],
+      "leo": ["Leone", "orgoglio, passione, gloria"],
+      "virgo": ["Vergine", "ordine, focus, logica"],
+      "scorpio": ["Scorpione", "profondità, cambiamento, desiderio"],
+      "taurus": ["Toro", "comfort, benessere, radici"],
+      "libra": ["Bilancia", "equilibrio, bellezza, verità"],
+      "sagittarius": ["Sagittario", "strada, movimento, visione"],
+      "pisces": ["Pesci", "sogni, sentimenti, anima"],
+      "cancer": ["Cancro", "casa, cura, cuore"],
+      "aries": ["Ariete", "forza, energia, rischio"]
+    }
+  },
+  "graffiti": {
+    "1": "“Prova a spegnere e riaccendere.”",
+    "2": "“Non erano sinceri con te.”",
+    "3": "“Dipende dalla terza pietra.”",
+    "4": "“Non è ancora ora… ma presto.”",
+    "5": "“Erano fieri di te.”",
+    "6": "“Non sarà facile… ma ne varrà la pena.”",
+    "7": "“Capirai quando ci arriverai.”",
+    "8": "“Hai fatto la scelta giusta.”",
+    "9": "“Dovevi ascoltare.”",
+    "10": "“Audace. Discutibile, ma audace.”",
+    "11": "“Neanch'io so cosa significhi.”",
+    "12": "“Se n'è accorto.”",
+    "13": "“Non dovevi vedere questo.”",
+    "14": "“Temi il silenzio che concorda troppo in fretta.”",
+    "15": "“Conosci già la risposta.”",
+    "16": "“Lo specchio ha mentito.”",
+    "17": "“Pensano ancora a te.”",
+    "18": "“Sì. No. Forse. Chiedi senza Mercurio.”",
+    "19": "“Ormai è troppo tardi.”",
+    "20": "“Non dopo che il fiume è cambiato.”",
+    "21": "“Qualcuno sta ancora aspettando.”",
+    "22": "“Stai chiedendo alla dimensione sbagliata.”",
+    "23": "“Non dovevi saperlo.”",
+    "errorDefault": "Errore 404: chiarezza non trovata.",
+    "errorHover": "Il sistema riavvia la coscienza"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Chiedi all'Oracolo",
+      "commonQuestion": "La domanda più frequente",
+      "sources": "Fonti delle risposte"
+    },
+    "links": {
+      "support": "Offri un caffè all'Oracolo"
+    },
+    "about": {
+      "handcrafted": "🔮 Creato all'ombra delle stelle",
+      "noAiHarmed": "✨ Nessuna IA è stata ferita creando la profezia"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Veglia sempre",
+      "alt": "© Oraculux — Fidati dell'invisibile"
+    },
+    "easterEgg": "Il portale è ancora aperto.",
+    "alt": {
+      "coffee": "tazza di caffè"
+    }
+  }
+}

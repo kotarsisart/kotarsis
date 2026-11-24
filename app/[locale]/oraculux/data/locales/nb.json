@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "title": "Oraculux — Orakelet hinsides logikken",
+    "description": "Still et spørsmål og få et symbolsk svar inspirert av intuisjon, arketyper og skjulte betydninger hinsides logikken.",
+    "keywords": "oraculux, orakel, spådom, flertydige svar, mystisk orakel, kosmiske svar, intuisjon, åndelig veiledning",
+    "siteName": "Oraculux",
+    "imgAlt": "Forhåndsvisning av Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logoen til Oraculux-prosjektet"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "Oraculux-logo",
+      "kotarsisAlt": "kotarsis-logo",
+      "langSelect": "Velg språk"
+    }
+  },
+  "hero": {
+    "title": "Oraculux vet det du aldri har tenkt på",
+    "subline": "Trykk. Eller la være...",
+    "button": "Opprett kontakt",
+    "modal": {
+      "text": "Jeg trodde ikke du ville trykke... De fleste blar bare videre.\nMen du – du følte noe.\nSkal vi snakke?",
+      "button": "Skriv til Orakelet"
+    }
+  },
+  "benefits": {
+    "title": "Hvorfor Oraculux er uunngåelig",
+    "description": "Vi lover ikke – vi spår. Derfor stoler folk på oss:",
+    "cards": [
+      {
+        "title": "Sertifisert av ånder",
+        "description": "«Godkjent av sjamaner. Testet med dobbelt blunk.»"
+      },
+      {
+        "title": "Eldgammel visdom",
+        "description": "«Århundrer med kunnskap. Testet. Oraculuxifisert.»"
+      },
+      {
+        "title": "Tull har en mening",
+        "description": "«Spådommer uten logikk er de aller mest ekte»"
+      },
+      {
+        "title": "Selv KI forstår ikke",
+        "description": "«KI hjelper ikke alltid, men Oraculux kan...»"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Spørsmålets energetiske reise",
+    "quote": "«Energi lyver ikke. Tolkning er uunngåelig.»",
+    "arrow": "pil til neste trinn",
+    "steps": [
+      {
+        "title": "Brukeren sender puls",
+        "hover": "«Hjernebølger på 3,3 Hz. Intensjon er alt.»"
+      },
+      {
+        "title": "Kvanteforoversettelse",
+        "hover": "«Intensjonen vibrerer gjennom det astrale språklaget.»"
+      },
+      {
+        "title": "Åndelig ruting",
+        "hover": "«Omdirigert via Kildenodene. Veien er valgt.»"
+      },
+      {
+        "title": "Forhåndsdekoding",
+        "hover": "«Paradokset er løst. Meningen knyttes sammen.»"
+      },
+      {
+        "title": "Orakelets svar",
+        "hover": "«Klarhet er oppnådd. Svaret trekkes mot søkeren.»"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Spør Orakelet",
+    "description": "Finn svaret på spørsmålet som plager deg.",
+    "hover": "Påkall et svar",
+    "scanning": "Skanner det astrale feltet..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Når finner jeg kjærligheten?",
+      "answers": [
+        "Når du slutter å lete",
+        "Snart. Veldig snart",
+        "Er du klar?",
+        "Hun er deg selv"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Når vet jeg hva jeg egentlig vil?",
+      "answers": [
+        "Når du er lei av å late som",
+        "Svaret kommer i stillheten",
+        "Er du sikker på at du vil vite?",
+        "For sent å ikke ønske sannheten"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Hvorfor utsetter jeg alt?",
+      "answers": [
+        "Fordi du er redd for å gjøre det på ordentlig",
+        "Tiden er ikke klar ennå",
+        "Du leser dette – så du utsetter ikke",
+        "Du er et menneske, ikke en vekkerklokke"
+      ]
+    },
+    "whatAhead": {
+      "question": "Hva venter meg fremover?",
+      "answers": [
+        "Det du selv bygger",
+        "Et uendelig «kanskje»",
+        "Kaffe og rare sammentreff",
+        "Vil du ha en spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Hvorfor gjør jeg alt dette?",
+      "answers": [
+        "Fordi du ikke kan la være",
+        "For å forstå det en dag",
+        "Du bare elsker drama",
+        "Noen må jo gjøre det"
+      ]
+    },
+    "rightTrack": {
+      "question": "Er jeg på rett vei?",
+      "answers": [
+        "Hvis det uroer deg – ja",
+        "Ingen vei før du går",
+        "Hva om det er en sirkel?",
+        "Du skapte det – da er det ditt"
+      ]
+    },
+    "whenBetter": {
+      "question": "Når blir alt bedre?",
+      "answers": [
+        "Når du slutter å vente",
+        "Etter kaos kommer klarhet",
+        "Det blir det, men du merker det ikke",
+        "I går. Sjekk e-posten"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Hva skal jeg gjøre med livet mitt?",
+      "answers": [
+        "Begynn i det små – og ikke stopp",
+        "Følg den indre støyen",
+        "Tenk på det etter lunsj",
+        "Klapp den nærmeste katten"
+      ]
+    }
+  },
+  "form": {
+    "title": "Si det – og du blir hørt",
+    "description": "«Orakelet lytter først når stillheten brister.»",
+    "inputs": {
+      "name": "du er kjent som…",
+      "email": "vei@epost.no",
+      "question": "her skjelver spørsmålet ditt..."
+    },
+    "button": {
+      "default": "Spør Orakelet",
+      "sending": "Bærer det til stjernene"
+    },
+    "response": "Meldingen din er sendt. Vent på svar",
+    "error": {
+      "invalidEmail": "Selv stjernene blander ikke punktum og @...",
+      "shortName": "Orakelet trenger et navn...",
+      "emptyQuestion": "Orakelet spår, men hører ikke stillheten.",
+      "server": "Noe gikk galt.",
+      "network": "Ingen kontakt med Orakelet."
+    },
+    "alt": {
+      "eye": "Oraculux-øye",
+      "portalSvg": "astral portal",
+      "successIcon": "suksess",
+      "warningIcon": "feil"
+    }
+  },
+  "constellationMap": {
+    "title": "Budskap skrevet i stjernene",
+    "subline": "Hvert stjernebilde hvisker sin sannhet.",
+    "signs": {
+      "aquarius": "Vannmannen",
+      "capricorn": "Steinbukken",
+      "gemini": "Tvillingene",
+      "leo": "Løven",
+      "virgo": "Jomfruen",
+      "scorpio": "Skorpionen",
+      "taurus": "Tyren",
+      "libra": "Vekten",
+      "sagittarius": "Skytten",
+      "pisces": "Fiskene",
+      "cancer": "Krepsen",
+      "aries": "Væren"
+    },
+    "alt": {
+      "aquarius": "stjernebildet Vannmannen",
+      "capricorn": "stjernebildet Steinbukken",
+      "gemini": "stjernebildet Tvillingene",
+      "leo": "stjernebildet Løven",
+      "virgo": "stjernebildet Jomfruen",
+      "scorpio": "stjernebildet Skorpionen",
+      "taurus": "stjernebildet Tyren",
+      "libra": "stjernebildet Vekten",
+      "sagittarius": "stjernebildet Skytten",
+      "pisces": "stjernebildet Fiskene",
+      "cancer": "stjernebildet Krepsen",
+      "aries": "stjernebildet Væren"
+    },
+    "desc": {
+      "aquarius": [
+        "Vannmannen",
+        "ideer, fremtid, klarhet"
+      ],
+      "capricorn": [
+        "Steinbukken",
+        "suksess, hell, filosofi"
+      ],
+      "gemini": [
+        "Tvillingene",
+        "valg, fornuft, dualitet"
+      ],
+      "leo": [
+        "Løven",
+        "stolthet, lidenskap, ære"
+      ],
+      "virgo": [
+        "Jomfruen",
+        "orden, fokus, logikk"
+      ],
+      "scorpio": [
+        "Skorpionen",
+        "dybde, endring, begjær"
+      ],
+      "taurus": [
+        "Tyren",
+        "komfort, velstand, røtter"
+      ],
+      "libra": [
+        "Vekten",
+        "balanse, skjønnhet, sannhet"
+      ],
+      "sagittarius": [
+        "Skytten",
+        "vei, bevegelse, visjon"
+      ],
+      "pisces": [
+        "Fiskene",
+        "drømmer, følelser, sjel"
+      ],
+      "cancer": [
+        "Krepsen",
+        "hjem, omsorg, hjerte"
+      ],
+      "aries": [
+        "Væren",
+        "styrke, energi, risiko"
+      ]
+    }
+  },
+  "graffiti": {
+    "1": "«Prøv å slå av og på igjen.»",
+    "2": "«De var ikke ærlige mot deg.»",
+    "3": "«Det avhenger av den tredje steinen.»",
+    "4": "«Ikke ennå… men snart.»",
+    "5": "«De var stolte av deg.»",
+    "6": "«Det blir ikke lett… men verdt det.»",
+    "7": "«Du forstår når du kommer frem.»",
+    "8": "«Du tok det rette valget.»",
+    "9": "«Du burde ha lyttet.»",
+    "10": "«Modig. Tvilsomt, men modig.»",
+    "11": "«Selv jeg vet ikke hva det betyr.»",
+    "12": "«Han la merke til det.»",
+    "13": "«Du skulle ikke ha sett dette.»",
+    "14": "«Vokt deg for stillhet som samtykker for fort.»",
+    "15": "«Du vet allerede svaret.»",
+    "16": "«Speilet løy.»",
+    "17": "«De tenker fortsatt på deg.»",
+    "18": "«Ja. Nei. Kanskje. Spør uten Merkur.»",
+    "19": "«Det er allerede for sent.»",
+    "20": "«Ikke etter at elven endret seg.»",
+    "21": "«Noen venter fortsatt.»",
+    "22": "«Du spør feil dimensjon.»",
+    "23": "«Du skulle ikke ha visst det.»",
+    "errorDefault": "Feil 404: klarhet ikke funnet.",
+    "errorHover": "Systemet starter bevisstheten på nytt"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Spør Orakelet",
+      "commonQuestion": "Det vanligste spørsmålet",
+      "sources": "Kilder til svarene"
+    },
+    "links": {
+      "support": "Spander kaffe på Orakelet"
+    },
+    "about": {
+      "handcrafted": "🔮 Skapt i stjernenes skygge",
+      "noAiHarmed": "✨ Ingen KI ble skadet under profetien"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Følger alltid med",
+      "alt": "© Oraculux — Stol på det usynlige"
+    },
+    "easterEgg": "Portalen er fortsatt åpen.",
+    "alt": {
+      "coffee": "kaffekopp"
+    }
+  }
+}

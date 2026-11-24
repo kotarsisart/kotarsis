@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — Oracolul Dincolo de Logică",
+    "description": "Pune o întrebare și primește un răspuns simbolic, inspirat de intuiție, arhetipuri și sensuri ascunse dincolo de logică.",
+    "keywords": "oraculux, oracol, prezicere, răspunsuri ambigue, oracol mistic, răspunsuri cosmice, intuiție, îndrumări spirituale",
+    "siteName": "Oraculux",
+    "imgAlt": "Imagine de previzualizare Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "sigla kotarsis",
+    "projectAlt": "sigla proiectului Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "sigla Oraculux",
+      "kotarsisAlt": "sigla kotarsis",
+      "langSelect": "Alege limba"
+    }
+  },
+  "hero": {
+    "title": "Oraculux știe lucruri la care nici nu te-ai gândit",
+    "subline": "Apasă. Sau nu apăsa...",
+    "button": "Începe contactul",
+    "modal": {
+      "text": "Nu mă așteptam să apeși... Mulți doar trec mai departe.\nDar tu — ai simțit ceva.\nVorbim?",
+      "button": "Scrie Oracolului"
+    }
+  },
+  "benefits": {
+    "title": "De ce Oraculux e inevitabil",
+    "description": "Nu promitem — prezicem. De aceea lumea are încredere în noi:",
+    "cards": [
+      {
+        "title": "Certificat de spirite",
+        "description": "„Aprobat de șamani. Verificat prin două clipiri.”"
+      },
+      {
+        "title": "Înțelepciune străveche",
+        "description": "„Secole de cunoaștere. Verificat. Oraculuxificat.”"
+      },
+      {
+        "title": "Absurdul are un sens",
+        "description": "„Predicțiile fără logică sunt cele mai autentice”"
+      },
+      {
+        "title": "Nici IA nu înțelege",
+        "description": "„IA nu ajută mereu, dar Oraculux — poate...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Calea energetică a întrebării tale",
+    "quote": "„Energia nu minte. Interpretarea e inevitabilă.”",
+    "arrow": "săgeată spre pasul următor",
+    "steps": [
+      {
+        "title": "Utilizatorul trimite impulsul",
+        "hover": "„Unde cerebrale de 3,3 Hz. Intenția e totul.”"
+      },
+      {
+        "title": "Pretraducere cuantică",
+        "hover": "„Intenția vibrează prin stratul astral-lingvistic.”"
+      },
+      {
+        "title": "Rutare spirituală",
+        "hover": "„Redirecționat prin Nodurile Originii. Calea e aleasă.”"
+      },
+      {
+        "title": "Predecodificare",
+        "hover": "„Paradoxul e eliminat. Sensul se unește.”"
+      },
+      {
+        "title": "Răspunsul Oracolului",
+        "hover": "„Claritate atinsă. Răspunsul e atras spre căutător.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Întreabă Oracolul",
+    "description": "Găsește răspunsul la întrebarea care te frământă.",
+    "hover": "Invocă răspunsul",
+    "scanning": "Scanarea câmpului astral..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Când îmi voi găsi iubirea?",
+      "answers": [
+        "Când nu o vei mai căuta",
+        "Curând. Foarte curând",
+        "Ești pregătit?",
+        "Ea ești chiar tu"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Când voi ști ce vreau cu adevărat?",
+      "answers": [
+        "Când vei obosi să te prefaci",
+        "Răspunsul va veni în liniște",
+        "Ești sigur că vrei să știi?",
+        "E prea târziu să nu vrei adevărul"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "De ce tot amân totul?",
+      "answers": [
+        "Fiindcă te temi să faci ceva cu adevărat",
+        "Timpul încă nu e pregătit",
+        "Citești asta — deci nu mai amâni",
+        "Ești om, nu ceas deșteptător"
+      ]
+    },
+    "whatAhead": {
+      "question": "Ce mă așteaptă în viitor?",
+      "answers": [
+        "Ceea ce vei construi",
+        "Un nesfârșit «poate»",
+        "Cafea și coincidențe ciudate",
+        "Vrei un spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "De ce fac toate astea?",
+      "answers": [
+        "Fiindcă altfel nu poți",
+        "Ca într-o zi să înțelegi",
+        "Pur și simplu adori drama",
+        "Cineva trebuie să o facă"
+      ]
+    },
+    "rightTrack": {
+      "question": "Sunt pe drumul cel bun?",
+      "answers": [
+        "Dacă te frământă — atunci da",
+        "Nu există drum până nu pornești",
+        "Dar dacă e un cerc?",
+        "Tu l-ai creat — deci e al tău"
+      ]
+    },
+    "whenBetter": {
+      "question": "Când va fi totul mai bine?",
+      "answers": [
+        "Când vei înceta să aștepți",
+        "După haos vine claritatea",
+        "Va fi, dar nici nu vei observa",
+        "Ieri. Verifică-ți e-mailul"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Ce să fac cu viața mea?",
+      "answers": [
+        "Începe cu pași mici — și nu te opri",
+        "Urmează-ți zgomotul interior",
+        "Gândește-te după prânz",
+        "Mângâie cea mai apropiată pisică"
+      ]
+    }
+  },
+  "form": {
+    "title": "Vorbește — și vei fi auzit",
+    "description": "„Oracolul ascultă doar când tăcerea se rupe.”",
+    "inputs": {
+      "name": "te cunosc drept…",
+      "email": "cale@email.com",
+      "question": "aici tremură întrebarea ta..."
+    },
+    "button": {
+      "default": "Întreabă Oracolul",
+      "sending": "Ducem spre stele"
+    },
+    "response": "Mesajul tău a fost trimis. Așteaptă răspunsul",
+    "error": {
+      "invalidEmail": "Nici stelele nu confundă punctele cu @...",
+      "shortName": "Oracolul are nevoie de un nume...",
+      "emptyQuestion": "Oracolul prezice, dar nu aude tăcerea.",
+      "server": "Ceva n-a mers bine.",
+      "network": "Nu există legătură cu Oracolul."
+    },
+    "alt": {
+      "eye": "ochiul Oraculux",
+      "portalSvg": "portal astral",
+      "successIcon": "succes",
+      "warningIcon": "eroare"
+    }
+  },
+  "constellationMap": {
+    "title": "Mesaje scrise în stele",
+    "subline": "Fiecare constelație își șoptește adevărul.",
+    "signs": {
+      "aquarius": "Vărsător",
+      "capricorn": "Capricorn",
+      "gemini": "Gemeni",
+      "leo": "Leu",
+      "virgo": "Fecioară",
+      "scorpio": "Scorpion",
+      "taurus": "Taur",
+      "libra": "Balanță",
+      "sagittarius": "Săgetător",
+      "pisces": "Pești",
+      "cancer": "Rac",
+      "aries": "Berbec"
+    },
+    "alt": {
+      "aquarius": "constelația Vărsătorului",
+      "capricorn": "constelația Capricornului",
+      "gemini": "constelația Gemenilor",
+      "leo": "constelația Leului",
+      "virgo": "constelația Fecioarei",
+      "scorpio": "constelația Scorpionului",
+      "taurus": "constelația Taurului",
+      "libra": "constelația Balanței",
+      "sagittarius": "constelația Săgetătorului",
+      "pisces": "constelația Peștilor",
+      "cancer": "constelația Racului",
+      "aries": "constelația Berbecului"
+    },
+    "desc": {
+      "aquarius": ["Vărsător", "idei, viitor, claritate"],
+      "capricorn": ["Capricorn", "succes, noroc, filozofie"],
+      "gemini": ["Gemeni", "alegere, rațiune, dualitate"],
+      "leo": ["Leu", "mândrie, pasiune, glorie"],
+      "virgo": ["Fecioară", "ordine, concentrare, logică"],
+      "scorpio": ["Scorpion", "profunzime, schimbare, dorință"],
+      "taurus": ["Taur", "confort, belșug, rădăcini"],
+      "libra": ["Balanță", "echilibru, frumusețe, adevăr"],
+      "sagittarius": ["Săgetător", "drum, mișcare, viziune"],
+      "pisces": ["Pești", "vise, sentimente, suflet"],
+      "cancer": ["Rac", "acasă, grijă, inimă"],
+      "aries": ["Berbec", "forță, energie, risc"]
+    }
+  },
+  "graffiti": {
+    "1": "„Încearcă să-l oprești și să-l pornești.”",
+    "2": "„Nu au fost sinceri cu tine.”",
+    "3": "„Depinde de a treia piatră.”",
+    "4": "„Nu e încă timpul… dar curând.”",
+    "5": "„Au fost mândri de tine.”",
+    "6": "„Nu va fi ușor… dar va merita.”",
+    "7": "„Vei înțelege când vei ajunge.”",
+    "8": "„Ai făcut alegerea corectă.”",
+    "9": "„Ar fi trebuit să asculți.”",
+    "10": "„Curajos. Îndoielnic, dar curajos.”",
+    "11": "„Nici eu nu știu ce înseamnă asta.”",
+    "12": "„El a observat.”",
+    "13": "„Nu trebuia să vezi asta.”",
+    "14": "„Ferește-te de tăcerea care aprobă prea repede.”",
+    "15": "„Știi deja răspunsul.”",
+    "16": "„Oglinda a mințit.”",
+    "17": "„Încă se gândesc la tine.”",
+    "18": "„Da. Nu. Poate. Întreabă fără Mercur.”",
+    "19": "„E deja prea târziu.”",
+    "20": "„Nu după ce râul s-a schimbat.”",
+    "21": "„Cineva încă așteaptă.”",
+    "22": "„Întrebi dimensiunea greșită.”",
+    "23": "„Nu trebuia să știi.”",
+    "errorDefault": "Eroare 404: claritatea nu a fost găsită.",
+    "errorHover": "Sistemul repornește conștiința"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Întreabă Oracolul",
+      "commonQuestion": "Cea mai frecventă întrebare",
+      "sources": "Sursele răspunsurilor"
+    },
+    "links": {
+      "support": "Oferă-i Oracolului o cafea"
+    },
+    "about": {
+      "handcrafted": "🔮 Creat în umbra stelelor",
+      "noAiHarmed": "✨ Nicio IA n-a avut de suferit la crearea profeției"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Veghează mereu",
+      "alt": "© Oraculux — Ai încredere în nevăzut"
+    },
+    "easterEgg": "Portalul este încă deschis.",
+    "alt": {
+      "coffee": "ceașcă de cafea"
+    }
+  }
+}
