@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Elke mening heeft een keerzijde",
+    "description": "Een interactief filosofisch project over meningen, tegenstellingen en keuzes. Draai de kanten om, ontdek andere standpunten en probeer meer te zien.",
+    "keywords": "OPINION, mening, standpunt, filosofie, interactief project, perspectieven, pessimisme, optimisme, 3D-kubus, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Voorbeeldafbeelding OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo van kotarsis",
+    "projectAlt": "logo van project OPINION",
+    "langSelect": "Kies een taal"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo van project OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo van kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Dit project beleef je het best\nzonder het juiste antwoord te zoeken.",
+    "philosophy": "Elke mening heeft ook een andere kant.\nOm die te zien – sla de bladzijde om.",
+    "swipe": "Blader elke kant op – met je vinger of muis.",
+    "keyboard": "Op de computer werken ook pijltjes en WASD.",
+    "keyboardAlt": "WASD-toetsenbord",
+    "mouseAlt": "Muis voor besturing",
+    "swipeAlt": "Vegen met vinger",
+    "losung": "Blader. Denk. Kom terug.",
+    "start": "Beginnen"
+  },
+  "outro": {
+    "title": "Elke mening heeft ook een andere kant.",
+    "description": "Maar geen ervan hoeft de jouwe te zijn.",
+    "sides": "Misschien gaat het niet om een kant kiezen.",
+    "seen": "Maar om ze allebei te leren zien.",
+    "button": "Nog een keer bekijken",
+    "buttonAlt": "pijl om terug te gaan"
+  },
+  "front": {
+    "title": "Wat is een mening?",
+    "subline": "Keer je beeld eens om"
+  },
+  "bottom": {
+    "title": "Zoals altijd bedacht de mensheid een simpele oplossing.",
+    "subline": "Je hoeft mensen maar in twee groepen te verdelen.",
+    "pessimists": "Pessimisten",
+    "optimists": "Optimisten"
+  },
+  "back": {
+    "title": "Heb je echt een kant gekozen?",
+    "or": "Of...",
+    "conclusion": "koos die kant jou?"
+  },
+  "top": {
+    "title": "Je zag de hele kubus.",
+    "subline": "Maar je koos nog niet",
+    "sublineSecond": "de juiste kant.",
+    "outro": "En dat is prima.",
+    "finish": "Beëindig je\nreis"
+  },
+  "sides": {
+    "left": {
+      "title": "De meeste meningen kun je beter nooit uitspreken.",
+      "arguments": {
+        "people": "Mensen zijn druk met hun eigen leven. \nWat jij denkt, boeit hen niet.",
+        "dispute": "De meeste ruzies geven geen waarheid. \nZe geven slechts een winnaar.",
+        "silence": "Soms is zwijgen – \nde enige volwassen mening."
+      }
+    },
+    "right": {
+      "title": "Zonder andermans mening was de mensheid nooit veranderd.",
+      "arguments": {
+        "people": "Elk idee begon ooit \nals iemands mening.",
+        "dispute": "Als iedereen had gezwegen, \nstond de wereld nog steeds stil.",
+        "silence": "Ook als anderen het oneens zijn, \nkunnen jouw woorden hen doen nadenken."
+      }
+    }
+  },
+  "footer": {
+    "title": "Misschien bestond de juiste kant helemaal niet.",
+    "links": {
+      "support": "Steun een ander perspectief"
+    },
+    "copyright": "© 2026 OPINION. Misschien zit je er nog in.",
+    "coffeeAlt": "Koffiekop van OPINION"
+  }
+}

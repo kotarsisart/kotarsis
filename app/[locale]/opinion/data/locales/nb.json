@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Hver mening har en annen side",
+    "description": "Et interaktivt filosofisk prosjekt om meninger, motsetninger og valg. Snu på sidene, utforsk ulike synspunkter og prøv å se mer enn det åpenbare.",
+    "keywords": "OPINION, mening, synspunkt, filosofi, interaktivt prosjekt, perspektiver, pessimisme, optimisme, 3D-kube, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Forhåndsvisning av OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logo for prosjektet OPINION",
+    "langSelect": "Velg språk"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo for prosjektet OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo for kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Dette prosjektet oppleves best\nuten å lete etter det rette svaret.",
+    "philosophy": "Hver mening har en annen side.\nFor å få øye på den – snu til den andre siden.",
+    "swipe": "Bla i alle retninger – med finger eller mus.",
+    "keyboard": "På PC kan du også bruke piltaster og WASD.",
+    "keyboardAlt": "WASD-tastatur",
+    "mouseAlt": "Mus til styring",
+    "swipeAlt": "Sveip med fingeren",
+    "losung": "Bla. Tenk. Kom tilbake.",
+    "start": "Begynn"
+  },
+  "outro": {
+    "title": "Hver mening har en annen side.",
+    "description": "Men ingen av dem må være din egen.",
+    "sides": "Kanskje handler det ikke om å velge side.",
+    "seen": "Men om å lære å se dem alle.",
+    "button": "Se en gang til",
+    "buttonAlt": "pil for å gå tilbake"
+  },
+  "front": {
+    "title": "Hva er en mening?",
+    "subline": "Snu på perspektivet"
+  },
+  "bottom": {
+    "title": "Som alltid fant menneskeheten en enkel løsning.",
+    "subline": "Det holder å dele folk inn i to kategorier.",
+    "pessimists": "Pessimister",
+    "optimists": "Optimister"
+  },
+  "back": {
+    "title": "Valgte du virkelig en side?",
+    "or": "Eller...",
+    "conclusion": "valgte den deg?"
+  },
+  "top": {
+    "title": "Du har sett hele kuben.",
+    "subline": "Men du valgte ikke",
+    "sublineSecond": "den riktige siden.",
+    "outro": "Og det er helt greit.",
+    "finish": "Avslutt\nreisen"
+  },
+  "sides": {
+    "left": {
+      "title": "De fleste meninger bør helst aldri sies høyt.",
+      "arguments": {
+        "people": "Folk er opptatt med sine egne liv. \nDe bryr seg ikke om hva du mener.",
+        "dispute": "De fleste krangler skaper ingen sannhet. \nDe skaper bare en vinner.",
+        "silence": "Noen ganger er stillhet \nden eneste modne meningen."
+      }
+    },
+    "right": {
+      "title": "Uten andres meninger ville verden aldri ha endret seg.",
+      "arguments": {
+        "people": "Hver eneste idé startet \nsom en annens mening.",
+        "dispute": "Hvis alle hadde tiet, \nville verden fortsatt stått stille.",
+        "silence": "Selv om andre er uenige med deg, \nkan ordene dine få dem til å tenke."
+      }
+    }
+  },
+  "footer": {
+    "title": "Kanskje fantes det aldri noen riktig side.",
+    "links": {
+      "support": "Støtt et annet synspunkt"
+    },
+    "copyright": "© 2026 OPINION. Kanskje er du fortsatt der inne.",
+    "coffeeAlt": "OPINION-kaffekopp"
+  }
+}

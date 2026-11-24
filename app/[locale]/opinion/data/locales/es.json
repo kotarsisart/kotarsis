@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Toda opinión tiene otra cara",
+    "description": "Proyecto filosófico interactivo sobre opiniones, opuestos y decisiones. Gira las caras, explora otros puntos de vista e intenta ver mucho más allá.",
+    "keywords": "OPINION, opinión, punto de vista, filosofía, proyecto interactivo, enfoques, pesimismo, optimismo, cubo 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Imagen previa de OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo de kotarsis",
+    "projectAlt": "logo del proyecto OPINION",
+    "langSelect": "Elige un idioma"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo del proyecto OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo de kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Es mejor recorrer este proyecto\nsin buscar la respuesta correcta.",
+    "philosophy": "Toda opinión tiene otra cara.\nPara verla, dale la vuelta a la página.",
+    "swipe": "Desliza en cualquier dirección, con el ratón.",
+    "keyboard": "En el ordenador van las flechas y WASD.",
+    "keyboardAlt": "Teclado WASD",
+    "mouseAlt": "Ratón de control",
+    "swipeAlt": "Deslizar dedo",
+    "losung": "Desliza. Piensa. Vuelve.",
+    "start": "Empezar"
+  },
+  "outro": {
+    "title": "Toda opinión tiene otra cara.",
+    "description": "Pero ninguna tiene por qué ser la tuya.",
+    "sides": "Quizá la cuestión no sea elegir un bando.",
+    "seen": "Sino de aprender a verlos todos.",
+    "button": "Volver a verlo",
+    "buttonAlt": "flecha de regreso"
+  },
+  "front": {
+    "title": "¿Qué es una opinión?",
+    "subline": "Dale la vuelta a tu idea"
+  },
+  "bottom": {
+    "title": "Como siempre, la humanidad ideó una solución sencilla.",
+    "subline": "Basta con dividir a la gente en dos categorías.",
+    "pessimists": "Pesimistas",
+    "optimists": "Optimistas"
+  },
+  "back": {
+    "title": "¿De verdad elegiste un bando?",
+    "or": "O quizá...",
+    "conclusion": "¿él te eligió a ti?"
+  },
+  "top": {
+    "title": "Recorriste todo el cubo.",
+    "subline": "Pero aún no elegiste",
+    "sublineSecond": "el bando correcto.",
+    "outro": "Y eso está bien.",
+    "finish": "Terminar el\nviaje"
+  },
+  "sides": {
+    "left": {
+      "title": "La mayoría de opiniones es mejor no decirlas jamás.",
+      "arguments": {
+        "people": "La gente está ocupada con su vida. \nNo le importa lo que pienses.",
+        "dispute": "La mayoría de disputas no trae la verdad. \nSolo deja un ganador.",
+        "silence": "A veces, callar es \nla única opinión madura."
+      }
+    },
+    "right": {
+      "title": "Sin opiniones ajenas, la humanidad jamás habría cambiado.",
+      "arguments": {
+        "people": "Toda idea empezó \ncomo opinión de alguien.",
+        "dispute": "Si la gente hubiera callado, \nel mundo seguiría estancado.",
+        "silence": "Aunque no estén de acuerdo contigo, \ntus palabras pueden hacerles pensar."
+      }
+    }
+  },
+  "footer": {
+    "title": "Quizá nunca existió el bando correcto.",
+    "links": {
+      "support": "Apoyar otro punto de vista"
+    },
+    "copyright": "© 2026 OPINION. Quizá aún sigas dentro.",
+    "coffeeAlt": "Taza de café OPINION"
+  }
+}

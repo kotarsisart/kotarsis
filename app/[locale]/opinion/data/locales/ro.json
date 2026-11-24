@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Orice opinie are și o altă față",
+    "description": "Un proiect filosofic interactiv despre opinii, contrarii și alegeri. Întoarce fețele, explorează puncte de vedere diferite și încearcă să vezi mai mult.",
+    "keywords": "OPINION, opinie, punct de vedere, filosofie, proiect interactiv, perspective, pesimism, optimism, cub 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Imagine de prezentare OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "sigla kotarsis",
+    "projectAlt": "sigla proiectului OPINION",
+    "langSelect": "Alege limba"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Sigla proiectului OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Sigla kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "E mai bine să parcurgi acest proiect\nfără să cauți răspunsul corect.",
+    "philosophy": "Orice opinie are și o altă față.\nPentru a o vedea clar, întoarce pagina.",
+    "swipe": "Glisează oriunde – cu degetul sau mouse-ul.",
+    "keyboard": "Pe computer merg și săgețile, și tastele WASD.",
+    "keyboardAlt": "Tastatura WASD",
+    "mouseAlt": "Mouse pentru control",
+    "swipeAlt": "Glisare cu degetul",
+    "losung": "Răsfoiește. Gândește. Revino.",
+    "start": "Începe"
+  },
+  "outro": {
+    "title": "Orice opinie are și o altă față.",
+    "description": "Dar niciuna nu trebuie să fie a ta.",
+    "sides": "Poate că nu e vorba de a alege o parte.",
+    "seen": "Ci de a învăța să le vezi pe toate.",
+    "button": "Privește din nou",
+    "buttonAlt": "săgeată de întoarcere"
+  },
+  "front": {
+    "title": "Ce este o opinie?",
+    "subline": "Întoarce perspectiva"
+  },
+  "bottom": {
+    "title": "Ca întotdeauna, omenirea a găsit o soluție simplă.",
+    "subline": "E de ajuns să împarți oamenii în două categorii.",
+    "pessimists": "Pesimiștii",
+    "optimists": "Optimiștii"
+  },
+  "back": {
+    "title": "Chiar ai ales tu o parte?",
+    "or": "Sau...",
+    "conclusion": "te-a ales ea pe tine?"
+  },
+  "top": {
+    "title": "Ai parcurs întregul cub.",
+    "subline": "Dar tot n-ai ales",
+    "sublineSecond": "partea cea corectă.",
+    "outro": "Și este în regulă.",
+    "finish": "Încheie\ncălătoria"
+  },
+  "sides": {
+    "left": {
+      "title": "Cele mai multe opinii ar fi bine să rămână nerostite.",
+      "arguments": {
+        "people": "Oamenii sunt ocupați cu viața lor. \nNu-i interesează ce crezi tu.",
+        "dispute": "Cele mai multe dispute nu nasc adevăr. \nEle dau doar un învingător.",
+        "silence": "Uneori, tăcerea e \nsingura opinie matură."
+      }
+    },
+    "right": {
+      "title": "Fără opiniile altora, omenirea nu s-ar fi schimbat vreodată.",
+      "arguments": {
+        "people": "Orice idee a început \nca opinia cuiva.",
+        "dispute": "Dacă oamenii ar fi tăcut, \nlumea ar fi rămas pe loc.",
+        "silence": "Chiar dacă alții nu sunt de acord, \nvorbele tale îi pot pune pe gânduri."
+      }
+    }
+  },
+  "footer": {
+    "title": "Poate că partea corectă nici n-a existat.",
+    "links": {
+      "support": "Susține un alt punct de vedere"
+    },
+    "copyright": "© 2026 OPINION. Poate încă ești înăuntru.",
+    "coffeeAlt": "Ceașcă de cafea OPINION"
+  }
+}
