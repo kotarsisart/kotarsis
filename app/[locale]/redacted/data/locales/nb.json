@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "Redacted — Denne feilen kan ikke fikses",
+    "description": "En digital opplevelse om å miste kontrollen. Trykk hardere. Klikk raskere. Prøv igjen. Redacted utforsker kaoset bak en systemfeil.",
+    "keywords": "redacted, feil, aksept, fornektelse, sinne, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Forhåndsvisning av Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logo for prosjektet Redacted"
+  },
+  "entry": {
+    "title": "Oops, noe gikk galt.",
+    "subline": "Det skulle ha startet annerledes.",
+    "paragraph": "Men siden du er her, kan du kanskje hjelpe med å fikse det.",
+    "button": "Fortsett"
+  },
+  "contrast": {
+    "title": "Siden ser ikke riktig ut",
+    "text": "Prøv å rette opp kontrasten",
+    "button": "Neste"
+  },
+  "focus": {
+    "title": "Oops. main-knappen vår er borte",
+    "subline": "Velg hva som skal erstatte den",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Alt under kontroll",
+    "hint": "HOLD FAST I VIRKELIGHETEN",
+    "subHint": "(trykk og hold)"
+  },
+  "ship": {
+    "text": "Godt nok",
+    "cupHintAlt": "målposisjon",
+    "cupMoveAlt": "flyttbar kopp"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "logo for prosjektet Redacted",
+      "kotarsisAlt": "kotarsis-logo",
+      "languageIconAlt": "Velg språk"
+    }
+  },
+  "hero": {
+    "projectAlt": "symbol for prosjektet Redacted",
+    "title": "Redacted?",
+    "subline": "Forventet feil.",
+    "button": {
+      "default": "godta",
+      "hover": "godta?",
+      "accepted": "godtatt"
+    },
+    "errors": [
+      "EN FEIL ER IKKE ET NEDERLAG",
+      "EN FEIL ER INFORMASJON",
+      "EN FEIL ER ET STEG"
+    ]
+  },
+  "denial": {
+    "title": "Alt er i orden",
+    "checks": [
+      {
+        "id": "system",
+        "title": "systemsjekk",
+        "result": "Systemet fungerer"
+      },
+      {
+        "id": "issues",
+        "title": "feilsjekk",
+        "result": "Ingen kritiske problemer funnet"
+      },
+      {
+        "id": "loading",
+        "title": "lastesjekk",
+        "result": "Lastingen er stabil"
+      }
+    ],
+    "outro": "Alle kontroller bestått.\n(1 advarsel ignorert)"
+  },
+  "anger": {
+    "title": "TA KONTROLLEN",
+    "subline": "Fiks alt. Du vet jo hvordan.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "FIKS DET NÅ!",
+      "second": "Alt er i orden",
+      "third": "Og hva hjelper det?",
+      "fourth": "Dette er ingen løsning.\nDette er sinne."
+    }
+  },
+  "bargaining": {
+    "title": "Fungerer nesten",
+    "subline": "Hva om det finnes en trygg måte?",
+    "select": "Velg det som kan hjelpe.",
+    "press": "Trykk apply hvis du tror det endrer noe.",
+    "button": "apply changes",
+    "loading": "Bruker valgte alternativer…",
+    "processing": "behandler…",
+    "options": {
+      "enableFallback": "aktiver fallback",
+      "reduceLoad": "reduser belastning",
+      "safeMode": "sikker modus",
+      "retryGently": "prøv forsiktig igjen"
+    },
+    "altCheck": "valgindikator"
+  },
+  "overflow": {
+    "title": [
+      "Må vi virkelig alltid",
+      "prøve å kontrollere alt?"
+    ],
+    "square": "Vi vil så gjerne være perfekte.",
+    "triangle": [
+      "Vi presser oss",
+      "sammen, så godt",
+      "vi kan, selv når",
+      "det er ubehagelig",
+      "˚"
+    ],
+    "triangleAlt": "trekant",
+    "circle": [
+      "Men kan vi",
+      "ikke iblant bare",
+      "gå utenfor rammene?"
+    ]
+  },
+  "depression": {
+    "title": "Ingen svar",
+    "text1": "ingen svar",
+    "text2": "du trenger ikke vente",
+    "text3": "alt er som før",
+    "text4": "det endrer ingenting",
+    "text5": "det spiller ingen rolle",
+    "text6": "ingen forskjell",
+    "text7": "det fører ingen vei",
+    "text8": "ingenting endrer seg",
+    "text9": "uten virkning",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Fungerer fortsatt",
+    "factsLeft": [
+      "Det er akseptabelt",
+      "Det fungerer ennå"
+    ],
+    "factsRight": [
+      "Noen feil er fortsatt der",
+      "Ingen flere tiltak trengs"
+    ],
+    "note": [
+      "Dette prosjektet brøt sammen flere ganger.",
+      "Det virket ikke som planlagt.",
+      "Det var hele poenget."
+    ],
+    "conclusion": {
+      "crossed": "Å fikse er ikke å fjerne.",
+      "underline": "Å fikse er å integrere."
+    },
+    "restart": "Du kan alltid gå tilbake til starten. Ingenting er endelig"
+  },
+  "footer": {
+    "title": "Rapporten er avsluttet.",
+    "links": {
+      "support": "Støtt det uperfekte"
+    },
+    "copyright": "© 2026 Redacted. Skapt rundt en feil.",
+    "coffeeAlt": "Redacted-kopp"
+  }
+}
