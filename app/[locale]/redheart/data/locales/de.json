@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 Gründe, Rothaarige zu lieben",
+    "description": "1000 Gründe. Von Hexen und Feuer bis zu Decken und süßen Momenten. Ein lineares Manifest über Rothaarige und warum man sie nicht ignorieren kann.",
+    "keywords": "Rothaarige, rote Haare, 1000 Gründe, Manifest, Liebe, Rothaarige, Seltenheit, Charakter, Wärme, Herbst, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Vorschaubild von Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-Logo",
+    "projectAlt": "Logo des Projekts redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo des Projekts Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-Logo",
+      "langSelect": "Sprache wählen"
+    }
+  },
+  "hero": {
+    "title": "1000\nGründe, Rothaarige zu lieben"
+  },
+  "reasons": {
+    "hint": "Du hast mich schon überzeugt."
+  },
+  "footer": {
+    "title": "Liebt einander.",
+    "links": {
+      "support": "Unterstütze die Liebe"
+    },
+    "copyright": "© 2026 Redheart. Mit Liebe zu Rothaarigen gemacht.",
+    "coffeeAlt": "Redheart-Kaffeetasse"
+  }
+}

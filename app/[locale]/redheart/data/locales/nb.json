@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 grunner til å elske rødhårede",
+    "description": "1000 grunner. Fra hekser og ild til pledd og søte øyeblikk. Et lineært manifest om rødhårede og hvorfor de er umulige å overse.",
+    "keywords": "rødhåret, rødt hår, 1000 grunner, manifest, kjærlighet, rødhårede, sjeldenhet, personlighet, varme, høst, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Forhåndsvisning av Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logo for prosjektet redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo for prosjektet Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-logo",
+      "langSelect": "Velg språk"
+    }
+  },
+  "hero": {
+    "title": "1000\nGrunner til å elske rødhårede"
+  },
+  "reasons": {
+    "hint": "Du har overbevist meg alt."
+  },
+  "footer": {
+    "title": "Elsk hverandre.",
+    "links": {
+      "support": "Støtt kjærligheten"
+    },
+    "copyright": "© 2026 Redheart. Laget med kjærlighet til rødhårede.",
+    "coffeeAlt": "Redheart-kaffekopp"
+  }
+}

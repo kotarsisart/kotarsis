@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 de motive să iubești roșcații",
+    "description": "1000 de motive. De la vrăjitoare și foc la pături și clipe dragi. Un manifest liniar despre roșcați și de ce nu-i poți ignora.",
+    "keywords": "roșcată, păr roșcat, 1000 de motive, manifest, iubire, roșcați, raritate, caracter, căldură, toamnă, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Imagine de previzualizare Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo-ul proiectului redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo-ul proiectului Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo kotarsis",
+      "langSelect": "Alege limba"
+    }
+  },
+  "hero": {
+    "title": "1000\nDe motive să iubești roșcații"
+  },
+  "reasons": {
+    "hint": "M-ai convins deja."
+  },
+  "footer": {
+    "title": "Iubiți-vă unii pe alții.",
+    "links": {
+      "support": "Susține iubirea"
+    },
+    "copyright": "© 2026 Redheart. Creat cu drag pentru roșcați.",
+    "coffeeAlt": "Ceașcă de cafea Redheart"
+  }
+}

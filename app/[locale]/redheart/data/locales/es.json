@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 razones para amar a los pelirrojos",
+    "description": "1000 razones. De brujas y fuego a mantas y momentos tiernos. Un manifiesto lineal sobre los pelirrojos y por qué es imposible ignorarlos.",
+    "keywords": "pelirroja, pelo rojo, 1000 razones, manifiesto, amor, pelirrojos, rareza, carácter, calidez, otoño, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Imagen de vista previa de Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo de kotarsis",
+    "projectAlt": "logo del proyecto redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo del proyecto Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo de kotarsis",
+      "langSelect": "Elige un idioma"
+    }
+  },
+  "hero": {
+    "title": "1000\nRazones para amar a los pelirrojos"
+  },
+  "reasons": {
+    "hint": "Ya me has convencido."
+  },
+  "footer": {
+    "title": "Amaos unos a otros.",
+    "links": {
+      "support": "Apoya el amor"
+    },
+    "copyright": "© 2026 Redheart. Hecho con amor por los pelirrojos.",
+    "coffeeAlt": "Taza de café Redheart"
+  }
+}
