@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Optimalizace zaměstnanců pomocí AI",
+    "description": "Zvyšte efektivitu své organizace pomocí behaviorální analytiky, emoční škálovatelnosti a inteligentní automatizace.",
+    "keywords": "AI, optimalizace zaměstnanců, produktivita zaměstnanců, behaviorální analytika, emoční efektivita, automatizace, firemní řízení, optimalizace personálu, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo projektu Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logo projektu Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo kotarsis",
+      "langSelect": "Vyberte jazyk"
+    }
+  },
+  "hero": {
+    "title": "Eliminujte \n lidský faktor. \nNavždy.",
+    "description": "CENSORED analyzuje zaměstnance, předpovídá odchylky v jejich chování a postupně nahrazuje lidská rozhodnutí prediktivním systémem řízení.",
+    "cards": {
+      "1": {
+        "title": "Předvídatelnost je lepší než svoboda."
+      },
+      "2": {
+        "title": "Efektivita je lepší než individualita."
+      },
+      "3": {
+        "title": "Algoritmus je lepší než člověk."
+      }
+    },
+    "conclusion": "Po zavedení CENSORED jsme úspěšně nahradili čtyři týmy seniorních vývojářů."
+  },
+  "trust": {
+    "label": "DŮVĚRA PO CELÉM SVĚTĚ",
+    "title": "Důvěřují nám moderní společnosti po celém světě",
+    "description": "CENSORED pomáhá organizacím zvyšovat produktivitu, automatizovat řízení zaměstnanců a omezovat lidskou nepředvídatelnost.",
+    "cards": {
+      "1": "Vyšší míra dodržování požadavků zaměstnanci",
+      "2": "Omezení emotivních diskusí",
+      "3": "Optimalizované profily zaměstnanců",
+      "4": "Úspěšně nahrazené týmy seniorních vývojářů"
+    }
+  },
+  "features": {
+    "label": "MOŽNOSTI PLATFORMY",
+    "title": "Navrženo pro škálovatelnou optimalizaci zaměstnanců",
+    "description": "CENSORED spojuje umělou inteligenci, behaviorální analýzu a prediktivní systémy řízení s cílem zvýšit efektivitu moderních organizací.",
+    "cards": {
+      "1": {
+        "title": "Predikce vyhoření",
+        "description": "Odhalí emoční vyčerpání dříve, než odchod zaměstnance ovlivní čtvrtletní výsledky."
+      },
+      "2": {
+        "title": "Zkracování porad pomocí AI",
+        "description": "Promění tříhodinové porady v emočně efektivní ticho."
+      },
+      "3": {
+        "title": "Řešení konfliktů mezi designéry",
+        "description": "Automaticky přenáší odpovědnost na frontendové vývojáře."
+      }
+    }
+  },
+  "hiw": {
+    "label": "JAK TO FUNGUJE",
+    "title": "Bezproblémová optimalizace zaměstnanců pomocí AI.",
+    "description": "CENSORED analyzuje chování zaměstnanců, předpovídá emoční neefektivitu a automatizuje řízení produktivity v moderních organizacích.",
+    "steps": {
+      "1": {
+        "title": "Nahrajte údaje o zaměstnancích",
+        "description": "Importujte behaviorální metriky, komunikační vzorce a ukazatele produktivity."
+      },
+      "2": {
+        "title": "Emoční analýza pomocí AI",
+        "description": "CENSORED automaticky odhaluje emoční nestabilitu a problémy ve spolupráci."
+      },
+      "3": {
+        "title": "Optimalizační proces",
+        "description": "Platforma reorganizuje pracovní postupy pro dosažení maximální provozní stability."
+      },
+      "4": {
+        "title": "Automatizované řízení",
+        "description": "Lidský dohled se stává finančně neobhajitelným."
+      }
+    }
+  },
+  "careers": {
+    "label": "KARIÉRA",
+    "title": "Budujte budoucnost optimalizace zaměstnanců.",
+    "description": "Připojte se k rychle rostoucímu týmu zaměřenému na škálovatelnou spolupráci, emoční efektivitu a produktivitu řízenou AI.",
+    "benefits": {
+      "1": {
+        "title": "Flexibilní pracovní doba",
+        "description": "Pracujte kdykoli chcete. Ideálně neustále."
+      },
+      "2": {
+        "title": "Zdravá firemní kultura",
+        "description": "Emoční nestabilita se projednává během čtvrtletního hodnocení výkonu."
+      },
+      "3": {
+        "title": "Rychlý kariérní růst",
+        "description": "Rychlost povýšení závisí na metrikách vnímání ze strany vedení."
+      },
+      "4": {
+        "title": "Konkurenceschopné odměňování",
+        "description": "Odměňování zůstává za současných tržních podmínek emočně konkurenceschopné."
+      }
+    },
+    "vacancy": {
+      "label": "OTEVŘENÁ POZICE",
+      "title": "Junior Frontend Developer",
+      "description": "Připojte se k našemu dynamickému produktovému prostředí a pomozte přetvářet emočně škálovatelnou uživatelskou zkušenost pro podnikové AI systémy."
+    },
+    "requirements": {
+      "title": "POŽADAVKY",
+      "list": {
+        "years": "4+ roky komerční praxe s Reactem",
+        "passion": "Upřímná láska k rychle se měnícímu prostředí",
+        "mindset": "Emočně odolné myšlení",
+        "shifting": "Schopnost pracovat v podmínkách neustále se měnících očekávání",
+        "burnout": "Ochota označovat vyhoření za profesní růst"
+      }
+    },
+    "applicationFlow": {
+      "title": "VÝBĚROVÉ ŘÍZENÍ",
+      "description": "Průměrná délka pohovoru: 4–7 emočně adaptivních kol.",
+      "button": "Zahájit kariérní cestu",
+      "response": "Odhadovaná doba odpovědi: 2 až 14 obchodních měsíců."
+    },
+    "form": {
+      "title": "PŘIHLÁŠKA",
+      "candidate": "Hodnocení uchazeče",
+      "reading": "Opravdu čteme všechny vaše nudné zprávy, abychom zjistili, zda se hodíte do našeho týmu.",
+      "fullName": "Celé jméno",
+      "optimazedIdentity": "Optimalizovaná osobnost",
+      "believableResponse": "Uveďte prosím přesvědčivou odpověď založenou na vašem nadšení.",
+      "workWithUs": "Proč u nás chcete pracovat?",
+      "button": "Odeslat přihlášku"
+    },
+    "status": {
+      "title": "STAV PŘIHLÁŠKY",
+      "emotionalCompability": "Analýza emoční kompatibility...",
+      "ourAi": "Naše AI systémy vyhodnocují vaši psychologickou kompatibilitu s rychle se měnícím firemním prostředím."
+    },
+    "final": {
+      "title": "KONEČNÉ ROZHODNUTÍ",
+      "emotionalSynchronization": "Odhadovaná úroveň emoční synchronizace:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Životopis nahrán",
+      "aiParsed": "AI zpracovala vaši přihlášku",
+      "recruiterOpened": "Náborář otevřel váš profil",
+      "enthusiasmScore": "Vypočítán index nadšení",
+      "emotionalReview": "Přihláška odeslána k emočnímu posouzení",
+      "teamLead": "Vedoucí týmu požádal o posouzení kulturní kompatibility",
+      "crossDepartment": "Zahájeno mezioddělové schvalování",
+      "salaryExpectations": "Platová očekávání vyvolala diskusi",
+      "recruitmentPriorities": "Náborové priority se dočasně změnily",
+      "holdingPhase": "Přihláška převedena do fáze strategického vyčkávání"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Náborář se vrátil z přestávky na kávu",
+      "departmentShifted": "Priority oddělení se nečekaně změnily",
+      "applicationEntered": "Vaše přihláška přešla do režimu pasivního posuzování",
+      "meeting": "Naplánována schůzka k projednání vaší přihlášky",
+      "globalMarket": "Globální tržní nejistota ovlivnila tempo náboru"
+    },
+    "finalResults": {
+      "applicationPromising": "Vaše přihláška zůstává slibná. Další kroky zatím nejsou naplánovány.",
+      "internalCandidate": "Interní kandidát nečekaně prokázal vyšší úroveň kulturní kompatibility.",
+      "profileDistributed": "Váš profil byl úspěšně distribuován mezi naše HR partnery.",
+      "recruitmentActivity": "Náborová aktivita nenápadně ustala.",
+      "aiPredicted": "AI předpověděla nedostatečnou dlouhodobou emoční škálovatelnost."
+    }
+  },
+  "pricing": {
+    "label": "CENÍK",
+    "title": "Vyberte si preferovanou strategii automatizace zaměstnanců.",
+    "description": "Škálujte emoční efektivitu své organizace pomocí flexibilních plánů řízení založených na AI.",
+    "plans": {
+      "month": "měsíc",
+      "custom": "INDIVIDUÁLNĚ",
+      "button": "Zahájit optimalizaci",
+      "popular": "NEJ- \nOBLÍBENĚJŠÍ",
+      "starter": {
+        "title": "Starter",
+        "description": "Nahraďte jednoho emočně nestabilního manažera.",
+        "features": {
+          "tracking": "Základní sledování produktivity",
+          "burnout": "Týdenní analýza vyhoření",
+          "summaries": "Výkonnostní reporty generované AI",
+          "limitedSync": "Omezená emoční synchronizace"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Ideální pro škálování firemní úzkosti.",
+        "features": {
+          "monitoring": "Pokročilé monitorování zaměstnanců",
+          "moralePrediction": "Predikce morálky v reálném čase",
+          "aiNotifications": "Pasivně agresivní upozornění od AI",
+          "departmentSync": "Synchronizace oddělení",
+          "productivity": "Nouzové zásahy do produktivity"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Kompletní spektrum behaviorální optimalizace.",
+        "features": {
+          "replacement": "Nahrazení osobnosti vedoucího pracovníka",
+          "prevention": "Prediktivní prevence odchodů zaměstnanců",
+          "adaptiveSystems": "Emočně adaptivní KPI systémy",
+          "internalRestructuring": "Interní restrukturalizace řízená AI",
+          "scalability": "Neomezená psychologická škálovatelnost"
+        }
+      }
+    },
+    "modal": {
+      "label": "NÁKUP ENTERPRISE",
+      "title": "Zakoupení licence Enterprise",
+      "description": "Bohužel momentálně není možné dokončit nákup. \nSpecialista odpovědný za integraci platebního systému vykazoval nedostatečnou úroveň emoční kompatibility s firemní kulturou.\nPo úspěšné optimalizaci se nám nepodařilo najít vývojáře, kterého by schválil náš systém hodnocení uchazečů.\nV hledání pokračujeme. \nDěkujeme za trpělivost.\n",
+      "status": "STAV",
+      "lookingFor": "Hledáme frontendového vývojáře",
+      "problem": "Poslední uchazeč projevil známky samostatného myšlení.",
+      "aboutRole": "Pokud umíte připojovat obslužné funkce událostí a jste ochotni vzdát se emoční nezávislosti, prohlédněte si naše volné pozice.",
+      "buttons": {
+        "close": "Zavřít",
+        "goToVacancy": "Přejít na volné pozice"
+      }
+    }
+  },
+  "report": {
+    "label": "REPORT VYGENEROVANÝ AI",
+    "title": "Náš model úspěšně identifikoval hlavní příčinu neefektivity:",
+    "answer": "Lidská nepředvídatelnost",
+    "description": "Tuto sekci kompletně vytvořil náš interní optimalizační systém. Lidská kontrola nebyla nutná.",
+    "values": {
+      "removed": "ODSTRANĚNO"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "SPOKOJENOST ZAMĚSTNANCŮ",
+        "description": "Statisticky nemožné."
+      },
+      "burnout": {
+        "title": "PRŮMĚRNÁ MÍRA VYHOŘENÍ",
+        "description": "Zaměstnanci nyní vyrábějí energii."
+      },
+      "balance": {
+        "title": "ROVNOVÁHA MEZI PRACÍ A ŽIVOTEM",
+        "description": "Již nemá vliv na produktivitu."
+      },
+      "confidence": {
+        "title": "JISTOTA AI",
+        "description": "Kvalita uvažování nebyla hodnocena."
+      },
+      "happiness": {
+        "title": "ŠTĚSTÍ AKCIONÁŘŮ",
+        "description": "Cíl splněn."
+      },
+      "humanity": {
+        "title": "ZACHOVANÁ LIDSKOST",
+        "description": "Provozně dostačující."
+      }
+    },
+    "optimization": {
+      "title": "VÝSLEDKY OPTIMALIZACE",
+      "description": "Po analýze pěti let firemních dat náš model identifikoval hlavní zdroj organizační neefektivity.\n\nDoporučený postup:\n\nOdstranit všechny nepotřebné proměnné."
+    },
+    "root": {
+      "title": "PŘÍČINA ODHALENA",
+      "answer": "Lidé."
+    }
+  },
+  "victory": {
+    "title": "Budoucnost byla úspěšně optimalizována.",
+    "description": "Po mnoha letech analýz, automatizace a optimalizace zaměstnanců naše systémy konečně dosáhly udržitelné rovnováhy mezi produktivitou a lidskou bezvýznamností.",
+    "achievements": {
+      "thoughtReduced": "Nezávislé myšlení omezeno",
+      "workplace": "Firemní konformita zvýšena",
+      "emotionalVariance": "Emoční variabilita stabilizována",
+      "humanComplexity": "Lidská komplexita odstraněna",
+      "shareholderExpectations": "Očekávání akcionářů překonána"
+    },
+    "note": {
+      "title": "INTERNÍ SDĚLENÍ",
+      "unauthorizedThought": "Nikdy nebylo potřeba zlepšovat systém.\n\nJen lidi v něm."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 nepřečtené emoční upozornění",
+    "pending": "Čeká se na behaviorální schválení."
+  },
+  "newsletter": {
+    "label": "SYNCHRONIZACE \nNEWSLETTERU",
+    "title": "Zůstaňte emočně synchronizováni s firemními inovacemi.",
+    "description": "Dostávejte analýzy produktivity, reporty o vyhoření, emočně adaptivní připomínky a strategický optimismus generovaný AI přímo do své e-mailové schránky.",
+    "submitButton": {
+      "analyzing": "Analýza behaviorálního profilu...",
+      "accept": "Přijmout nepřetržitou optimalizaci"
+    },
+    "warning": "Frekvence komunikace se může v emočně citlivých obdobích zvyšovat. Některé synchronizační procesy nelze po spuštění zastavit.",
+    "benefits": {
+      "burnoutInsights": "Týdenní analýza vyhoření",
+      "productivityAlerts": "Nouzová upozornění na produktivitu",
+      "hesitationMonitoring": "Monitorování váhavého chování",
+      "executiveObservation": "Psychologický dohled na úrovni vedení"
+    },
+    "subscription": {
+      "label": "STAV ODBĚRU",
+      "title": "Emoční synchronizace byla spuštěna.",
+      "behavioralProfile": "Váš behaviorální profil byl úspěšně integrován do našich systémů nepřetržité optimalizace.",
+      "communication": "Frekvence komunikace se může v emočně citlivých obdobích zvyšovat.",
+      "monitoring": "Monitorování aktivováno",
+      "unresolvedNotifications": "Momentálně nebyla zjištěna žádná nevyřešená emoční upozornění."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Váš profil emoční synchronizace byl vytvořen."
+      },
+      "hesitationPatterns": {
+        "title": "Zaznamenali jsme neobvyklé váhání ve vašem chování při posouvání stránky."
+      },
+      "continueSynchronization": {
+        "title": "Chcete pokračovat v emoční synchronizaci?"
+      },
+      "emotionalScalability": {
+        "title": "Jak moc jste dnes emočně škálovatelní?"
+      },
+      "engagementMetrics": {
+        "title": "Toto upozornění existuje výhradně za účelem zlepšení metrik zapojení."
+      },
+      "enterpriseBullshit": {
+        "title": "Gratulujeme. Přihlásili jste se k odběru firemního notifikačního balastu."
+      },
+      "recruiterForgot": {
+        "title": "Náborář si váš profil prohlédl před 8 měsíci a zapomněl odpovědět."
+      },
+      "burnoutThresholds": {
+        "title": "Vaše ukazatele vyhoření zůstávají v mezích ziskových hodnot."
+      },
+      "leadershipPotential": {
+        "title": "Emoční vyčerpání bylo překlasifikováno na vůdčí potenciál."
+      },
+      "synchronizationProcesses": {
+        "title": "Některé synchronizační procesy nelze po spuštění zastavit."
+      }
+    },
+    "buttons": {
+      "continue": "Pokračovat",
+      "improve": "Polepším se",
+      "absolutely": "Rozhodně",
+      "mandatoryAcceptance": "Povinný souhlas",
+      "continueAnyway": "Přesto pokračovat",
+      "fairEnough": "To je fér",
+      "painfullyAccurate": "Bolestně přesné",
+      "okay": "Dobře",
+      "inspiring": "Inspirující",
+      "understood": "Rozumím"
+    }
+  },
+  "footer": {
+    "title": "Všechny cíle byly splněny.",
+    "links": {
+      "support": "Podpořit nevyhnutelné"
+    },
+    "copyright": "© 2026 CENSORED. Zkoumáme alternativní konfigurace pracovní síly.",
+    "coffeeAlt": "Hrnek kávy CENSORED"
+  }
+}
