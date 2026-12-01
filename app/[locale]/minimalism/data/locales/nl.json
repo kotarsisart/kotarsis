@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — structuur boven overdaad",
+    "description": "Een minimalistisch project over structuur, contrast, betekenis en de kunst om alles weg te laten wat overbodig is, zodat je ziet wat echt telt.",
+    "keywords": "minimalisme, structuur, design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Voorbeeldafbeelding Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo van kotarsis",
+    "projectAlt": "logo van project minimalism",
+    "langSelect": "Kies een taal"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logo van project Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo van kotarsis"
+    }
+  },
+  "hero": {
+    "title": "Wat blijft er over als je alles weglaat",
+    "subtitle": "— zelfs de tinten?"
+  },
+  "manifesto": {
+    "title": "Weglaten is niet verliezen, maar de kern vinden.",
+    "blocks": [
+      [
+        "Geen kleur.",
+        "Geen effecten.",
+        "Geen decoratie."
+      ],
+      [
+        "Alleen contrast.",
+        "Alleen structuur.",
+        "Alleen betekenis."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Als kleur sterft, spreekt de structuur.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Balans",
+        "alt": "Vierkant — balans"
+      },
+      {
+        "key": "circle",
+        "label": "Hiërarchie",
+        "alt": "Cirkel — hiërarchie"
+      },
+      {
+        "key": "triangle",
+        "label": "Ritme",
+        "alt": "Driehoek — ritme"
+      }
+    ],
+    "outro": [
+      "Design, uitgekleed tot op het bot —",
+      "om te zien of het nog ademt."
+    ]
+  },
+  "interpretation": {
+    "title": "Haal alles weg. Wat overblijft, is de waarheid.",
+    "lines": [
+      "Hier is geen verborgen betekenis.",
+      "",
+      "Structuur is geen verklaring.",
+      "Structuur is een voorwaarde.",
+      "",
+      "Balans is geen vierkant.",
+      "Hiërarchie is geen cirkel.",
+      "Ritme is geen driehoek.",
+      "",
+      "Betekenis zit niet in de vorm.",
+      "",
+      "De structuur zwijgt.",
+      "Jij spreekt."
+    ]
+  },
+  "negation": {
+    "title": "Dit is geen stijl"
+  },
+  "conclusion": {
+    "title": "Het is een vermogen.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Driehoek"
+      },
+      {
+        "key": "square",
+        "alt": "Vierkant"
+      },
+      {
+        "key": "circle",
+        "alt": "Cirkel"
+      }
+    ],
+    "boasting": [
+      "Als je uit niets betekenis kunt scheppen,",
+      "kun je dat ook uit alles scheppen."
+    ],
+    "octahedronAlt": "Octaëder"
+  },
+  "footer": {
+    "title": "Dat is genoeg.",
+    "links": {
+      "support": "Steun eenvoud"
+    },
+    "copyright": "© 2026 Minimalism. Gemaakt met respect voor minimalisme.",
+    "coffeeAlt": "Kop koffie van Minimalism"
+  }
+}

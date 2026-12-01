@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Minimalism — structură fără exces",
+    "description": "Un proiect minimalist despre structură, contrast, sens și arta de a elimina surplusul pentru a vedea ce contează cu adevărat.",
+    "keywords": "minimalism, structură, design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Imagine de previzualizare Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo-ul proiectului minimalism",
+    "langSelect": "Alege limba"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logo-ul proiectului Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo-ul kotarsis"
+    }
+  },
+  "hero": {
+    "title": "Ce rămâne când elimini tot ce-i în plus",
+    "subtitle": "— chiar și nuanțele?"
+  },
+  "manifesto": {
+    "title": "A elimina nu e a pierde, ci a găsi esența.",
+    "blocks": [
+      ["Fără culoare.", "Fără efecte.", "Fără decor."],
+      ["Doar contrast.", "Doar structură.", "Doar sens."]
+    ]
+  },
+  "structure": {
+    "title": "Când culoarea moare, structura vorbește.",
+    "items": [
+      {"key": "square", "label": "Echilibru", "alt": "Pătrat — echilibru"},
+      {"key": "circle", "label": "Ierarhie", "alt": "Cerc — ierarhie"},
+      {"key": "triangle", "label": "Ritm", "alt": "Triunghi — ritm"}
+    ],
+    "outro": ["Design dezgolit până la os —", "ca să vezi dacă mai respiră."]
+  },
+  "interpretation": {
+    "title": "Elimină tot. Ce rămâne e adevărul.",
+    "lines": [
+      "Aici nu există sens ascuns.",
+      "",
+      "Structura nu e o explicație.",
+      "Structura e o condiție.",
+      "",
+      "Echilibrul nu e un pătrat.",
+      "Ierarhia nu e un cerc.",
+      "Ritmul nu e un triunghi.",
+      "",
+      "Sensul nu stă în formă.",
+      "",
+      "Structura tace.",
+      "Tu vorbești."
+    ]
+  },
+  "negation": {"title": "Nu e un stil"},
+  "conclusion": {
+    "title": "E o capacitate.",
+    "figures": [
+      {"key": "triangle", "alt": "Triunghi"},
+      {"key": "square", "alt": "Pătrat"},
+      {"key": "circle", "alt": "Cerc"}
+    ],
+    "boasting": ["Dacă poți crea sens din nimic,", "îl poți crea din orice."],
+    "octahedronAlt": "Octaedru"
+  },
+  "footer": {
+    "title": "E de ajuns.",
+    "links": {"support": "Susține simplitatea"},
+    "copyright": "© 2026 Minimalism. Creat cu respect pentru minimalism.",
+    "coffeeAlt": "Ceașcă de cafea Minimalism"
+  }
+}

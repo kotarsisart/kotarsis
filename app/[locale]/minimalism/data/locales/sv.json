@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — struktur utan överflöd",
+    "description": "Ett minimalistiskt projekt om struktur, kontrast, mening och konsten att ta bort det överflödiga för att se det som verkligen betyder något.",
+    "keywords": "minimalism, struktur, design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Förhandsbild för Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis logotyp",
+    "projectAlt": "logotyp för projektet minimalism",
+    "langSelect": "Välj språk"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logotyp för projektet Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis logotyp"
+    }
+  },
+  "hero": {
+    "title": "Vad finns kvar när allt överflöd tas bort",
+    "subtitle": "— till och med nyanserna?"
+  },
+  "manifesto": {
+    "title": "Att ta bort är inte att förlora, utan att finna kärnan.",
+    "blocks": [
+      [
+        "Utan färg.",
+        "Utan effekter.",
+        "Utan dekor."
+      ],
+      [
+        "Bara kontrast.",
+        "Bara struktur.",
+        "Bara mening."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "När färgen dör talar strukturen.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Balans",
+        "alt": "Kvadrat — balans"
+      },
+      {
+        "key": "circle",
+        "label": "Hierarki",
+        "alt": "Cirkel — hierarki"
+      },
+      {
+        "key": "triangle",
+        "label": "Rytm",
+        "alt": "Triangel — rytm"
+      }
+    ],
+    "outro": [
+      "Design, avskalad in på bara benen —",
+      "för att se om den ännu andas."
+    ]
+  },
+  "interpretation": {
+    "title": "Ta bort allt. Det som återstår är sanningen.",
+    "lines": [
+      "Här finns ingen dold mening.",
+      "",
+      "Struktur är ingen förklaring.",
+      "Struktur är en förutsättning.",
+      "",
+      "Balans är ingen kvadrat.",
+      "Hierarki är ingen cirkel.",
+      "Rytm är ingen triangel.",
+      "",
+      "Meningen ligger inte i formen.",
+      "",
+      "Strukturen tiger.",
+      "Det är du som talar."
+    ]
+  },
+  "negation": {
+    "title": "Det är ingen stil"
+  },
+  "conclusion": {
+    "title": "Det är en förmåga.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Triangel"
+      },
+      {
+        "key": "square",
+        "alt": "Kvadrat"
+      },
+      {
+        "key": "circle",
+        "alt": "Cirkel"
+      }
+    ],
+    "boasting": [
+      "Om du kan skapa mening ur ingenting,",
+      "kan du skapa den ur vad som helst."
+    ],
+    "octahedronAlt": "Oktaeder"
+  },
+  "footer": {
+    "title": "Det räcker.",
+    "links": {
+      "support": "Stöd enkelheten"
+    },
+    "copyright": "© 2026 Minimalism. Skapat med respekt för minimalism.",
+    "coffeeAlt": "Kaffekopp Minimalism"
+  }
+}
