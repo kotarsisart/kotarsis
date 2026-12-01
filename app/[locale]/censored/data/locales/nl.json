@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Personeelsoptimalisatie met AI",
+    "description": "Verhoog de efficiëntie van uw organisatie met gedragsanalyses, emotionele schaalbaarheid en intelligente automatisering.",
+    "keywords": "AI, personeelsoptimalisatie, productiviteit van medewerkers, gedragsanalyse, emotionele efficiëntie, automatisering, bedrijfsmanagement, personeelsoptimalisatie, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo van kotarsis",
+    "projectAlt": "logo van het project Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logo van het project Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo van kotarsis",
+      "langSelect": "Selecteer een taal"
+    }
+  },
+  "hero": {
+    "title": "Elimineer \n de menselijke factor. \nVoorgoed.",
+    "description": "CENSORED analyseert medewerkers, voorspelt gedragsafwijkingen en vervangt menselijke beslissingen geleidelijk door een voorspellend managementsysteem.",
+    "cards": {
+      "1": {
+        "title": "Voorspelbaarheid is beter dan vrijheid."
+      },
+      "2": {
+        "title": "Efficiëntie is beter dan persoonlijkheid."
+      },
+      "3": {
+        "title": "Een algoritme is beter dan een mens."
+      }
+    },
+    "conclusion": "Na de implementatie van CENSORED hebben we met succes vier teams van senior developers vervangen."
+  },
+  "trust": {
+    "label": "WERELDWIJD VERTROUWEN",
+    "title": "Moderne bedrijven over de hele wereld vertrouwen op ons",
+    "description": "CENSORED helpt organisaties hun productiviteit te verhogen, personeelsbeheer te automatiseren en menselijke onvoorspelbaarheid te verminderen.",
+    "cards": {
+      "1": "Betere naleving van voorschriften door medewerkers",
+      "2": "Minder emotionele discussies",
+      "3": "Geoptimaliseerde medewerkersprofielen",
+      "4": "Teams van senior developers succesvol vervangen"
+    }
+  },
+  "features": {
+    "label": "PLATFORMFUNCTIES",
+    "title": "Ontwikkeld voor schaalbare personeelsoptimalisatie",
+    "description": "CENSORED combineert kunstmatige intelligentie, gedragsanalyse en voorspellende managementsystemen om de efficiëntie van moderne organisaties te verhogen.",
+    "cards": {
+      "1": {
+        "title": "Voorspelling van burn-out",
+        "description": "Signaleert emotionele uitputting voordat het vertrek van een medewerker de kwartaalcijfers beïnvloedt."
+      },
+      "2": {
+        "title": "AI-gestuurde vergadercompressie",
+        "description": "Reduceert vergaderingen van drie uur tot emotioneel efficiënte stilte."
+      },
+      "3": {
+        "title": "Conflictoplossing tussen designers",
+        "description": "Schuift de verantwoordelijkheid automatisch door naar frontend developers."
+      }
+    }
+  },
+  "hiw": {
+    "label": "HOE HET WERKT",
+    "title": "Naadloze personeelsoptimalisatie met AI.",
+    "description": "CENSORED analyseert het gedrag van medewerkers, voorspelt emotionele inefficiëntie en automatiseert het productiviteitsbeheer binnen moderne organisaties.",
+    "steps": {
+      "1": {
+        "title": "Upload medewerkersgegevens",
+        "description": "Importeer gedragsstatistieken, communicatiepatronen en productiviteitsindicatoren."
+      },
+      "2": {
+        "title": "Emotionele analyse met AI",
+        "description": "CENSORED detecteert automatisch emotionele instabiliteit en samenwerkingsproblemen."
+      },
+      "3": {
+        "title": "Optimalisatieproces",
+        "description": "Het platform herstructureert werkprocessen voor maximale operationele stabiliteit."
+      },
+      "4": {
+        "title": "Geautomatiseerd management",
+        "description": "Menselijk toezicht wordt financieel onverantwoord."
+      }
+    }
+  },
+  "careers": {
+    "label": "CARRIÈRE",
+    "title": "Bouw mee aan de toekomst van personeelsoptimalisatie.",
+    "description": "Word onderdeel van een snelgroeiend team dat zich richt op schaalbare samenwerking, emotionele efficiëntie en AI-gestuurde productiviteit.",
+    "benefits": {
+      "1": {
+        "title": "Flexibele werktijden",
+        "description": "Werk wanneer u maar wilt. Bij voorkeur altijd."
+      },
+      "2": {
+        "title": "Gezonde bedrijfscultuur",
+        "description": "Emotionele instabiliteit wordt besproken tijdens de driemaandelijkse functioneringsbeoordelingen."
+      },
+      "3": {
+        "title": "Snelle carrièregroei",
+        "description": "De snelheid van promoties hangt af van de perceptiestatistieken van het management."
+      },
+      "4": {
+        "title": "Concurrerende beloning",
+        "description": "Onze beloning blijft onder de huidige marktomstandigheden emotioneel concurrerend."
+      }
+    },
+    "vacancy": {
+      "label": "OPENSTAANDE VACATURE",
+      "title": "Junior Frontend Developer",
+      "description": "Word onderdeel van onze dynamische productomgeving en help een emotioneel schaalbare gebruikerservaring voor zakelijke AI-systemen opnieuw vorm te geven."
+    },
+    "requirements": {
+      "title": "VEREISTEN",
+      "list": {
+        "years": "Minimaal 4 jaar commerciële ervaring met React",
+        "passion": "Oprechte liefde voor een snel veranderende omgeving",
+        "mindset": "Een emotioneel veerkrachtige mindset",
+        "shifting": "Vermogen om te werken met voortdurend veranderende verwachtingen",
+        "burnout": "Bereidheid om een burn-out professionele groei te noemen"
+      }
+    },
+    "applicationFlow": {
+      "title": "SELECTIEPROCES",
+      "description": "Gemiddelde sollicitatieprocedure: 4–7 emotioneel adaptieve fasen.",
+      "button": "Begin uw carrièretraject",
+      "response": "Geschatte reactietijd: 2 tot 14 bedrijfsmaanden."
+    },
+    "form": {
+      "title": "SOLLICITATIEFORMULIER",
+      "candidate": "Beoordeling van de kandidaat",
+      "reading": "We lezen daadwerkelijk al uw saaie berichten om vast te stellen of u bij ons team past.",
+      "fullName": "Volledige naam",
+      "optimazedIdentity": "Geoptimaliseerde persoonlijkheid",
+      "believableResponse": "Geef alstublieft een overtuigend antwoord dat gebaseerd is op uw passie.",
+      "workWithUs": "Waarom wilt u bij ons werken?",
+      "button": "Sollicitatie versturen"
+    },
+    "status": {
+      "title": "SOLLICITATIESTATUS",
+      "emotionalCompability": "Emotionele compatibiliteit analyseren...",
+      "ourAi": "Onze AI-systemen beoordelen uw psychologische geschiktheid voor een snel veranderende bedrijfsomgeving."
+    },
+    "final": {
+      "title": "DEFINITIEVE BESLISSING",
+      "emotionalSynchronization": "Geschat niveau van emotionele synchronisatie:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Cv geüpload",
+      "aiParsed": "AI heeft uw sollicitatie verwerkt",
+      "recruiterOpened": "De recruiter heeft uw profiel geopend",
+      "enthusiasmScore": "Enthousiasme-index berekend",
+      "emotionalReview": "Sollicitatie doorgestuurd voor emotionele beoordeling",
+      "teamLead": "De teamleider heeft een beoordeling van de culturele fit aangevraagd",
+      "crossDepartment": "Afstemming tussen afdelingen gestart",
+      "salaryExpectations": "Salarisverwachtingen hebben een discussie veroorzaakt",
+      "recruitmentPriorities": "Wervingsprioriteiten zijn tijdelijk gewijzigd",
+      "holdingPhase": "Sollicitatie overgebracht naar de fase van strategisch afwachten"
+    },
+    "randomEvents": {
+      "recruiterReturned": "De recruiter is terug van de koffiepauze",
+      "departmentShifted": "De prioriteiten van de afdeling zijn onverwacht veranderd",
+      "applicationEntered": "Uw sollicitatie is overgegaan naar de passieve beoordelingsmodus",
+      "meeting": "Er is een vergadering gepland om uw sollicitatie te bespreken",
+      "globalMarket": "Wereldwijde marktonzekerheid heeft het wervingstempo beïnvloed"
+    },
+    "finalResults": {
+      "applicationPromising": "Uw sollicitatie blijft veelbelovend. Verdere stappen zijn voorlopig niet gepland.",
+      "internalCandidate": "Een interne kandidaat heeft onverwacht een hogere mate van culturele geschiktheid aangetoond.",
+      "profileDistributed": "Uw profiel is succesvol verspreid onder onze HR-partners.",
+      "recruitmentActivity": "De wervingsactiviteiten zijn ongemerkt tot stilstand gekomen.",
+      "aiPredicted": "AI heeft onvoldoende emotionele schaalbaarheid op lange termijn voorspeld."
+    }
+  },
+  "pricing": {
+    "label": "TARIEVEN",
+    "title": "Kies uw favoriete strategie voor personeelsautomatisering.",
+    "description": "Schaal de emotionele efficiëntie van uw organisatie op met flexibele AI-gestuurde managementabonnementen.",
+    "plans": {
+      "month": "maand",
+      "custom": "OP MAAT",
+      "button": "Optimalisatie starten",
+      "popular": "MEEST \nPOPULAIR",
+      "starter": {
+        "title": "Starter",
+        "description": "Vervang één emotioneel instabiele manager.",
+        "features": {
+          "tracking": "Basisregistratie van productiviteit",
+          "burnout": "Wekelijkse burn-outanalyse",
+          "summaries": "Door AI gegenereerde prestatierapporten",
+          "limitedSync": "Beperkte emotionele synchronisatie"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Ideaal om bedrijfsbrede angst op te schalen.",
+        "features": {
+          "monitoring": "Geavanceerde personeelsmonitoring",
+          "moralePrediction": "Realtime voorspelling van het werknemersmoreel",
+          "aiNotifications": "Passief-agressieve meldingen van AI",
+          "departmentSync": "Synchronisatie tussen afdelingen",
+          "productivity": "Spoedinterventies in de productiviteit"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Het volledige spectrum van gedragsoptimalisatie.",
+        "features": {
+          "replacement": "Vervanging van de persoonlijkheid van leidinggevenden",
+          "prevention": "Voorspellende preventie van personeelsverloop",
+          "adaptiveSystems": "Emotioneel adaptieve KPI-systemen",
+          "internalRestructuring": "AI-gestuurde interne herstructurering",
+          "scalability": "Onbeperkte psychologische schaalbaarheid"
+        }
+      }
+    },
+    "modal": {
+      "label": "ENTERPRISE AANSCHAFFEN",
+      "title": "Een Enterprise-licentie aanschaffen",
+      "description": "Helaas is het momenteel niet mogelijk om een aankoop af te ronden. \nDe specialist die verantwoordelijk was voor de integratie van het betalingssysteem vertoonde onvoldoende emotionele compatibiliteit met onze bedrijfscultuur.\nNa zijn succesvolle optimalisatie hebben we geen ontwikkelaar kunnen vinden die door ons kandidaatbeoordelingssysteem wordt goedgekeurd.\nWe blijven zoeken. \nBedankt voor uw geduld.\n",
+      "status": "STATUS",
+      "lookingFor": "Frontend developer gezocht",
+      "problem": "De laatste kandidaat vertoonde tekenen van zelfstandig denken.",
+      "aboutRole": "Als u eventhandlers kunt koppelen en bereid bent uw emotionele onafhankelijkheid op te geven, bekijk dan onze vacatures.",
+      "buttons": {
+        "close": "Sluiten",
+        "goToVacancy": "Vacatures bekijken"
+      }
+    }
+  },
+  "report": {
+    "label": "DOOR AI GEGENEREERD RAPPORT",
+    "title": "Ons model heeft met succes de belangrijkste oorzaak van inefficiëntie vastgesteld:",
+    "answer": "Menselijke onvoorspelbaarheid",
+    "description": "Deze sectie is volledig opgesteld door ons interne optimalisatiesysteem. Menselijke controle was niet nodig.",
+    "values": {
+      "removed": "VERWIJDERD"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "MEDEWERKERSTEVREDENHEID",
+        "description": "Statistisch onmogelijk."
+      },
+      "burnout": {
+        "title": "GEMIDDELD BURN-OUTNIVEAU",
+        "description": "Medewerkers produceren nu energie."
+      },
+      "balance": {
+        "title": "WERK-PRIVÉBALANS",
+        "description": "Heeft geen invloed meer op de productiviteit."
+      },
+      "confidence": {
+        "title": "ZELFVERTROUWEN VAN AI",
+        "description": "De kwaliteit van de redeneringen is niet beoordeeld."
+      },
+      "happiness": {
+        "title": "GELUK VAN AANDEELHOUDERS",
+        "description": "Doel bereikt."
+      },
+      "humanity": {
+        "title": "BEHOUDEN MENSELIJKHEID",
+        "description": "Operationeel voldoende."
+      }
+    },
+    "optimization": {
+      "title": "OPTIMALISATIERESULTATEN",
+      "description": "Na analyse van vijf jaar aan bedrijfsgegevens heeft ons model de belangrijkste bron van organisatorische inefficiëntie vastgesteld.\n\nAanbevolen actie:\n\nVerwijder alle overbodige variabelen."
+    },
+    "root": {
+      "title": "OORZAAK GEVONDEN",
+      "answer": "Mensen."
+    }
+  },
+  "victory": {
+    "title": "De toekomst is succesvol geoptimaliseerd.",
+    "description": "Na vele jaren van analyse, automatisering en personeelsoptimalisatie hebben onze systemen eindelijk een duurzaam evenwicht bereikt tussen productiviteit en menselijke onbeduidendheid.",
+    "achievements": {
+      "thoughtReduced": "Zelfstandig denken verminderd",
+      "workplace": "Bedrijfsconformisme verhoogd",
+      "emotionalVariance": "Emotionele variabiliteit gestabiliseerd",
+      "humanComplexity": "Menselijke complexiteit geëlimineerd",
+      "shareholderExpectations": "Verwachtingen van aandeelhouders overtroffen"
+    },
+    "note": {
+      "title": "INTERNE NOTITIE",
+      "unauthorizedThought": "Het was nooit nodig om het systeem te verbeteren.\n\nAlleen de mensen erin."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 ongelezen emotionele melding",
+    "pending": "Wacht op goedkeuring van het gedrag."
+  },
+  "newsletter": {
+    "label": "NIEUWSBRIEF- \nSYNCHRONISATIE",
+    "title": "Blijf emotioneel gesynchroniseerd met bedrijfsinnovaties.",
+    "description": "Ontvang productiviteitsanalyses, burn-outrapporten, emotioneel adaptieve herinneringen en door AI gegenereerd strategisch optimisme rechtstreeks in uw inbox.",
+    "submitButton": {
+      "analyzing": "Gedragsprofiel analyseren...",
+      "accept": "Doorlopende optimalisatie accepteren"
+    },
+    "warning": "De communicatiefrequentie kan toenemen tijdens emotioneel gevoelige perioden. Sommige synchronisatieprocessen kunnen na het starten niet meer worden gestopt.",
+    "benefits": {
+      "burnoutInsights": "Wekelijkse burn-outanalyse",
+      "productivityAlerts": "Dringende productiviteitsmeldingen",
+      "hesitationMonitoring": "Monitoring van gedragsschommelingen",
+      "executiveObservation": "Psychologisch toezicht op managementniveau"
+    },
+    "subscription": {
+      "label": "ABONNEMENTSSTATUS",
+      "title": "Emotionele synchronisatie gestart.",
+      "behavioralProfile": "Uw gedragsprofiel is succesvol geïntegreerd in onze systemen voor doorlopende optimalisatie.",
+      "communication": "De communicatiefrequentie kan toenemen tijdens emotioneel gevoelige perioden.",
+      "monitoring": "Monitoring geactiveerd",
+      "unresolvedNotifications": "Er zijn momenteel geen onopgeloste emotionele meldingen aangetroffen."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Uw profiel voor emotionele synchronisatie is aangemaakt."
+      },
+      "hesitationPatterns": {
+        "title": "We hebben ongebruikelijke schommelingen in uw scrollgedrag opgemerkt."
+      },
+      "continueSynchronization": {
+        "title": "Wilt u doorgaan met emotionele synchronisatie?"
+      },
+      "emotionalScalability": {
+        "title": "Hoe emotioneel schaalbaar bent u vandaag?"
+      },
+      "engagementMetrics": {
+        "title": "Deze melding bestaat uitsluitend om onze betrokkenheidsstatistieken te verbeteren."
+      },
+      "enterpriseBullshit": {
+        "title": "Gefeliciteerd. U hebt zich geabonneerd op bedrijfsafval in de vorm van meldingen."
+      },
+      "recruiterForgot": {
+        "title": "Een recruiter heeft uw profiel 8 maanden geleden bekeken en is vergeten te antwoorden."
+      },
+      "burnoutThresholds": {
+        "title": "Uw burn-outindicatoren blijven binnen winstgevende waarden."
+      },
+      "leadershipPotential": {
+        "title": "Emotionele uitputting is opnieuw geclassificeerd als leiderschapspotentieel."
+      },
+      "synchronizationProcesses": {
+        "title": "Sommige synchronisatieprocessen kunnen na het starten niet meer worden gestopt."
+      }
+    },
+    "buttons": {
+      "continue": "Doorgaan",
+      "improve": "Ik zal me verbeteren",
+      "absolutely": "Absoluut",
+      "mandatoryAcceptance": "Verplichte toestemming",
+      "continueAnyway": "Toch doorgaan",
+      "fairEnough": "Terecht",
+      "painfullyAccurate": "Pijnlijk accuraat",
+      "okay": "Oké",
+      "inspiring": "Inspirerend",
+      "understood": "Begrepen"
+    }
+  },
+  "footer": {
+    "title": "Alle doelen zijn bereikt.",
+    "links": {
+      "support": "Steun het onvermijdelijke"
+    },
+    "copyright": "© 2026 CENSORED. We onderzoeken alternatieve configuraties van het personeelsbestand.",
+    "coffeeAlt": "CENSORED-koffiemok"
+  }
+}

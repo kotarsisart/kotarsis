@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Ottimizzazione del personale tramite IA",
+    "description": "Aumentate l'efficienza della vostra organizzazione grazie all'analisi comportamentale, alla scalabilità emotiva e all'automazione intelligente.",
+    "keywords": "IA, ottimizzazione del personale, produttività dei dipendenti, analisi comportamentale, efficienza emotiva, automazione, gestione aziendale, ottimizzazione delle risorse umane, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo di kotarsis",
+    "projectAlt": "logo del progetto Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logo del progetto Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo di kotarsis",
+      "langSelect": "Seleziona una lingua"
+    }
+  },
+  "hero": {
+    "title": "Eliminate \n il fattore umano. \nPer sempre.",
+    "description": "CENSORED analizza i dipendenti, prevede le deviazioni comportamentali e sostituisce gradualmente le decisioni umane con un sistema di gestione predittiva.",
+    "cards": {
+      "1": {
+        "title": "La prevedibilità è meglio della libertà."
+      },
+      "2": {
+        "title": "L'efficienza è meglio della personalità."
+      },
+      "3": {
+        "title": "Un algoritmo è meglio di un essere umano."
+      }
+    },
+    "conclusion": "Dopo l'implementazione di CENSORED, abbiamo sostituito con successo quattro team di sviluppatori senior."
+  },
+  "trust": {
+    "label": "FIDUCIA IN TUTTO IL MONDO",
+    "title": "Le aziende moderne di tutto il mondo si affidano a noi",
+    "description": "CENSORED aiuta le organizzazioni ad aumentare la produttività, automatizzare la gestione del personale e ridurre l'imprevedibilità umana.",
+    "cards": {
+      "1": "Maggiore conformità dei dipendenti ai requisiti",
+      "2": "Riduzione delle discussioni emotive",
+      "3": "Profili dei dipendenti ottimizzati",
+      "4": "Team di sviluppatori senior sostituiti con successo"
+    }
+  },
+  "features": {
+    "label": "FUNZIONALITÀ DELLA PIATTAFORMA",
+    "title": "Progettata per un'ottimizzazione scalabile del personale",
+    "description": "CENSORED combina intelligenza artificiale, analisi comportamentale e sistemi di gestione predittiva per migliorare l'efficienza delle organizzazioni moderne.",
+    "cards": {
+      "1": {
+        "title": "Previsione del burnout",
+        "description": "Rileva l'esaurimento emotivo prima che le dimissioni di un dipendente influiscano sui risultati trimestrali."
+      },
+      "2": {
+        "title": "Compressione delle riunioni tramite IA",
+        "description": "Riduce le riunioni di tre ore a un silenzio emotivamente efficiente."
+      },
+      "3": {
+        "title": "Risoluzione dei conflitti tra designer",
+        "description": "Trasferisce automaticamente la responsabilità agli sviluppatori frontend."
+      }
+    }
+  },
+  "hiw": {
+    "label": "COME FUNZIONA",
+    "title": "Ottimizzazione del personale tramite IA senza interruzioni.",
+    "description": "CENSORED analizza il comportamento dei dipendenti, prevede l'inefficienza emotiva e automatizza la gestione della produttività nelle organizzazioni moderne.",
+    "steps": {
+      "1": {
+        "title": "Caricate i dati dei dipendenti",
+        "description": "Importate metriche comportamentali, schemi di comunicazione e indicatori di produttività."
+      },
+      "2": {
+        "title": "Analisi emotiva tramite IA",
+        "description": "CENSORED rileva automaticamente l'instabilità emotiva e i problemi di collaborazione."
+      },
+      "3": {
+        "title": "Pipeline di ottimizzazione",
+        "description": "La piattaforma riorganizza i flussi di lavoro per garantire la massima stabilità operativa."
+      },
+      "4": {
+        "title": "Gestione automatizzata",
+        "description": "La supervisione umana diventa economicamente ingiustificabile."
+      }
+    }
+  },
+  "careers": {
+    "label": "LAVORA CON NOI",
+    "title": "Costruite il futuro dell'ottimizzazione del personale.",
+    "description": "Entrate a far parte di un team in rapida crescita, dedicato alla collaborazione scalabile, all'efficienza emotiva e alla produttività gestita dall'IA.",
+    "benefits": {
+      "1": {
+        "title": "Orario di lavoro flessibile",
+        "description": "Lavorate quando volete. Preferibilmente sempre."
+      },
+      "2": {
+        "title": "Cultura aziendale sana",
+        "description": "L'instabilità emotiva viene esaminata durante le valutazioni trimestrali delle prestazioni."
+      },
+      "3": {
+        "title": "Rapida crescita professionale",
+        "description": "La velocità delle promozioni dipende dalle metriche di percezione da parte della dirigenza."
+      },
+      "4": {
+        "title": "Retribuzione competitiva",
+        "description": "La retribuzione rimane emotivamente competitiva nelle attuali condizioni di mercato."
+      }
+    },
+    "vacancy": {
+      "label": "POSIZIONE APERTA",
+      "title": "Junior Frontend Developer",
+      "description": "Entrate nel nostro dinamico ambiente di sviluppo prodotto e contribuite a ridefinire un'esperienza utente emotivamente scalabile per i sistemi aziendali di IA."
+    },
+    "requirements": {
+      "title": "REQUISITI",
+      "list": {
+        "years": "Oltre 4 anni di esperienza professionale con React",
+        "passion": "Amore sincero per gli ambienti in rapida evoluzione",
+        "mindset": "Mentalità emotivamente resiliente",
+        "shifting": "Capacità di lavorare con aspettative in continuo cambiamento",
+        "burnout": "Disponibilità a definire il burnout come crescita professionale"
+      }
+    },
+    "applicationFlow": {
+      "title": "PROCESSO DI SELEZIONE",
+      "description": "Durata media del colloquio: 4–7 fasi emotivamente adattive.",
+      "button": "Iniziate il vostro percorso professionale",
+      "response": "Tempo di risposta stimato: da 2 a 14 mesi aziendali."
+    },
+    "form": {
+      "title": "MODULO DI CANDIDATURA",
+      "candidate": "Valutazione del candidato",
+      "reading": "Leggiamo davvero tutti i vostri noiosi messaggi per capire se siete adatti al nostro team.",
+      "fullName": "Nome e cognome",
+      "optimazedIdentity": "Personalità ottimizzata",
+      "believableResponse": "Fornite una risposta convincente basata sulla vostra passione.",
+      "workWithUs": "Perché volete lavorare con noi?",
+      "button": "Invia candidatura"
+    },
+    "status": {
+      "title": "STATO DELLA CANDIDATURA",
+      "emotionalCompability": "Analisi della compatibilità emotiva...",
+      "ourAi": "I nostri sistemi di IA valutano la vostra compatibilità psicologica con un ambiente aziendale in rapida evoluzione."
+    },
+    "final": {
+      "title": "DECISIONE FINALE",
+      "emotionalSynchronization": "Livello stimato di sincronizzazione emotiva:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Curriculum caricato",
+      "aiParsed": "L'IA ha elaborato la vostra candidatura",
+      "recruiterOpened": "Il recruiter ha aperto il vostro profilo",
+      "enthusiasmScore": "Indice di entusiasmo calcolato",
+      "emotionalReview": "Candidatura inviata alla valutazione emotiva",
+      "teamLead": "Il team leader ha richiesto una valutazione della compatibilità culturale",
+      "crossDepartment": "Avviato il processo di approvazione interdipartimentale",
+      "salaryExpectations": "Le aspettative salariali hanno suscitato una discussione",
+      "recruitmentPriorities": "Le priorità di assunzione sono temporaneamente cambiate",
+      "holdingPhase": "Candidatura trasferita alla fase di attesa strategica"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Il recruiter è tornato dalla pausa caffè",
+      "departmentShifted": "Le priorità del reparto sono cambiate inaspettatamente",
+      "applicationEntered": "La vostra candidatura è passata alla modalità di valutazione passiva",
+      "meeting": "È stata programmata una riunione per discutere la vostra candidatura",
+      "globalMarket": "L'incertezza del mercato globale ha influenzato il ritmo delle assunzioni"
+    },
+    "finalResults": {
+      "applicationPromising": "La vostra candidatura rimane promettente. Al momento non sono previste ulteriori azioni.",
+      "internalCandidate": "Un candidato interno ha inaspettatamente dimostrato un livello superiore di compatibilità culturale.",
+      "profileDistributed": "Il vostro profilo è stato distribuito con successo ai nostri partner HR.",
+      "recruitmentActivity": "Le attività di selezione del personale sono cessate discretamente.",
+      "aiPredicted": "L'IA ha previsto una scalabilità emotiva insufficiente nel lungo periodo."
+    }
+  },
+  "pricing": {
+    "label": "PREZZI",
+    "title": "Scegliete la vostra strategia preferita di automazione del personale.",
+    "description": "Aumentate la scalabilità dell'efficienza emotiva della vostra organizzazione con piani di gestione flessibili basati sull'IA.",
+    "plans": {
+      "month": "mese",
+      "custom": "PERSONALIZZATO",
+      "button": "Inizia l'ottimizzazione",
+      "popular": "IL PIÙ \nPOPOLARE",
+      "starter": {
+        "title": "Starter",
+        "description": "Sostituite un manager emotivamente instabile.",
+        "features": {
+          "tracking": "Monitoraggio di base della produttività",
+          "burnout": "Analisi settimanale del burnout",
+          "summaries": "Report sulle prestazioni generati dall'IA",
+          "limitedSync": "Sincronizzazione emotiva limitata"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Ideale per aumentare su larga scala l'ansia aziendale.",
+        "features": {
+          "monitoring": "Monitoraggio avanzato del personale",
+          "moralePrediction": "Previsione del morale in tempo reale",
+          "aiNotifications": "Notifiche passivo-aggressive dell'IA",
+          "departmentSync": "Sincronizzazione dei reparti",
+          "productivity": "Interventi di emergenza sulla produttività"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "L'intero spettro dell'ottimizzazione comportamentale.",
+        "features": {
+          "replacement": "Sostituzione della personalità dirigenziale",
+          "prevention": "Prevenzione predittiva delle dimissioni",
+          "adaptiveSystems": "Sistemi KPI emotivamente adattivi",
+          "internalRestructuring": "Ristrutturazione interna gestita dall'IA",
+          "scalability": "Scalabilità psicologica illimitata"
+        }
+      }
+    },
+    "modal": {
+      "label": "ACQUISTO ENTERPRISE",
+      "title": "Acquisto della licenza Enterprise",
+      "description": "Purtroppo, al momento non è possibile completare l'acquisto. \nLo specialista responsabile dell'integrazione del sistema di pagamento ha mostrato un livello insufficiente di compatibilità emotiva con la cultura aziendale.\nDopo la sua riuscita ottimizzazione, non siamo riusciti a trovare uno sviluppatore che il nostro sistema di valutazione dei candidati fosse disposto ad approvare.\nContinuiamo la ricerca. \nGrazie per la pazienza.\n",
+      "status": "STATO",
+      "lookingFor": "Ricerca di uno sviluppatore frontend",
+      "problem": "L'ultimo candidato ha mostrato segni di pensiero indipendente.",
+      "aboutRole": "Se sapete collegare gestori di eventi e siete disposti a rinunciare alla vostra indipendenza emotiva, consultate le nostre posizioni aperte.",
+      "buttons": {
+        "close": "Chiudi",
+        "goToVacancy": "Visualizza le posizioni aperte"
+      }
+    }
+  },
+  "report": {
+    "label": "REPORT GENERATO DALL'IA",
+    "title": "Il nostro modello ha identificato con successo la principale causa di inefficienza:",
+    "answer": "L'imprevedibilità umana",
+    "description": "Questa sezione è stata creata interamente dal nostro sistema interno di ottimizzazione. Non è stata necessaria alcuna verifica umana.",
+    "values": {
+      "removed": "ELIMINATO"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "SODDISFAZIONE DEI DIPENDENTI",
+        "description": "Statisticamente impossibile."
+      },
+      "burnout": {
+        "title": "LIVELLO MEDIO DI BURNOUT",
+        "description": "Ora i dipendenti generano energia."
+      },
+      "balance": {
+        "title": "EQUILIBRIO TRA LAVORO E VITA PRIVATA",
+        "description": "Non influisce più sulla produttività."
+      },
+      "confidence": {
+        "title": "SICUREZZA DELL'IA",
+        "description": "La qualità del ragionamento non è stata valutata."
+      },
+      "happiness": {
+        "title": "FELICITÀ DEGLI AZIONISTI",
+        "description": "Obiettivo raggiunto."
+      },
+      "humanity": {
+        "title": "UMANITÀ PRESERVATA",
+        "description": "Operativamente sufficiente."
+      }
+    },
+    "optimization": {
+      "title": "RISULTATI DELL'OTTIMIZZAZIONE",
+      "description": "Dopo aver analizzato cinque anni di dati aziendali, il nostro modello ha identificato la principale fonte di inefficienza organizzativa.\n\nAzione consigliata:\n\nEliminare tutte le variabili non necessarie."
+    },
+    "root": {
+      "title": "CAUSA IDENTIFICATA",
+      "answer": "Gli esseri umani."
+    }
+  },
+  "victory": {
+    "title": "Il futuro è stato ottimizzato con successo.",
+    "description": "Dopo molti anni di analisi, automazione e ottimizzazione del personale, i nostri sistemi hanno finalmente raggiunto un equilibrio sostenibile tra produttività e irrilevanza umana.",
+    "achievements": {
+      "thoughtReduced": "Pensiero indipendente ridotto",
+      "workplace": "Conformismo aziendale aumentato",
+      "emotionalVariance": "Variabilità emotiva stabilizzata",
+      "humanComplexity": "Complessità umana eliminata",
+      "shareholderExpectations": "Aspettative degli azionisti superate"
+    },
+    "note": {
+      "title": "NOTA INTERNA",
+      "unauthorizedThought": "Non è mai stato necessario migliorare il sistema.\n\nSolo le persone al suo interno."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 notifica emotiva non letta",
+    "pending": "In attesa di approvazione comportamentale."
+  },
+  "newsletter": {
+    "label": "SINCRONIZZAZIONE \nDELLA NEWSLETTER",
+    "title": "Rimanete emotivamente sincronizzati con le innovazioni aziendali.",
+    "description": "Ricevete analisi della produttività, report sul burnout, promemoria emotivamente adattivi e ottimismo strategico generato dall'IA direttamente nella vostra casella di posta.",
+    "submitButton": {
+      "analyzing": "Analisi del profilo comportamentale...",
+      "accept": "Accetta l'ottimizzazione continua"
+    },
+    "warning": "La frequenza delle comunicazioni può aumentare durante i periodi emotivamente sensibili. Alcuni processi di sincronizzazione non possono essere interrotti dopo l'avvio.",
+    "benefits": {
+      "burnoutInsights": "Analisi settimanale del burnout",
+      "productivityAlerts": "Avvisi urgenti sulla produttività",
+      "hesitationMonitoring": "Monitoraggio delle oscillazioni comportamentali",
+      "executiveObservation": "Sorveglianza psicologica a livello dirigenziale"
+    },
+    "subscription": {
+      "label": "STATO DELL'ISCRIZIONE",
+      "title": "Sincronizzazione emotiva avviata.",
+      "behavioralProfile": "Il vostro profilo comportamentale è stato integrato con successo nei nostri sistemi di ottimizzazione continua.",
+      "communication": "La frequenza delle comunicazioni può aumentare durante i periodi emotivamente sensibili.",
+      "monitoring": "Monitoraggio attivato",
+      "unresolvedNotifications": "Al momento non sono state rilevate notifiche emotive irrisolte."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Il vostro profilo di sincronizzazione emotiva è stato creato."
+      },
+      "hesitationPatterns": {
+        "title": "Abbiamo rilevato oscillazioni insolite nel vostro comportamento durante lo scorrimento della pagina."
+      },
+      "continueSynchronization": {
+        "title": "Desiderate continuare la sincronizzazione emotiva?"
+      },
+      "emotionalScalability": {
+        "title": "Quanto siete emotivamente scalabili oggi?"
+      },
+      "engagementMetrics": {
+        "title": "Questa notifica esiste esclusivamente per migliorare le nostre metriche di coinvolgimento."
+      },
+      "enterpriseBullshit": {
+        "title": "Congratulazioni. Vi siete iscritti a una raccolta di spazzatura aziendale sotto forma di notifiche."
+      },
+      "recruiterForgot": {
+        "title": "Un recruiter ha visualizzato il vostro profilo 8 mesi fa e si è dimenticato di rispondere."
+      },
+      "burnoutThresholds": {
+        "title": "I vostri indicatori di burnout rimangono entro valori redditizi."
+      },
+      "leadershipPotential": {
+        "title": "L'esaurimento emotivo è stato riclassificato come potenziale di leadership."
+      },
+      "synchronizationProcesses": {
+        "title": "Alcuni processi di sincronizzazione non possono essere interrotti dopo l'avvio."
+      }
+    },
+    "buttons": {
+      "continue": "Continua",
+      "improve": "Migliorerò",
+      "absolutely": "Assolutamente",
+      "mandatoryAcceptance": "Consenso obbligatorio",
+      "continueAnyway": "Continua comunque",
+      "fairEnough": "Mi sembra giusto",
+      "painfullyAccurate": "Dolorosamente accurato",
+      "okay": "Va bene",
+      "inspiring": "Stimolante",
+      "understood": "Capito"
+    }
+  },
+  "footer": {
+    "title": "Tutti gli obiettivi sono stati raggiunti.",
+    "links": {
+      "support": "Sostenere l'inevitabile"
+    },
+    "copyright": "© 2026 CENSORED. Esploriamo configurazioni alternative della forza lavoro.",
+    "coffeeAlt": "Tazza da caffè CENSORED"
+  }
+}
