@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — maak een verjaardagskaart!",
+    "description": "Een plek waar je een persoonlijke verjaardagskaart kunt maken voor iemand die je dierbaar is en diegene kunt feliciteren met zijn of haar verjaardag!",
+    "keywords": "verjaardag, felicitatie, verjaardagskaart, feest, cadeau, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Voorbeeldafbeelding van Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logo van kotarsis",
+    "projectAlt": "Logo van het project Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logo van het project Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo van kotarsis",
+      "langSelect": "Kies een taal"
+    }
+  },
+  "input": {
+    "title": "Wie wil je feliciteren?",
+    "name": "Naam (of bijnaam)",
+    "from": "Van",
+    "birthday": "Geboortedatum",
+    "age": "Leeftijd",
+    "message": "Bericht",
+    "submit": "Verjaardagswens maken",
+    "resultTitle": "Je link is klaar!",
+    "copy": "Kopiëren",
+    "preview": "Voorbeeld bekijken",
+    "error": {
+      "failAlt": "Waarschuwingspictogram",
+      "invalidAge": "Voer een geldige leeftijd in",
+      "required": "Vul een leeftijd of geboortedatum in"
+    }
+  },
+  "hero": {
+    "title": "Gefeliciteerd met je verjaardag!",
+    "subtitle": "Deze verjaardagswens is speciaal voor jou 🎂",
+    "from": "{{name}} feliciteert je met je verjaardag",
+    "messageTitle": "{{name}} wil je iets vertellen:",
+    "defaultFrom": "Een bijzonder iemand",
+    "defaultMessage": "Ik wens je het allerbeste!",
+    "altCelebratingIcon": "Feestpictogram"
+  },
+  "facts": {
+    "title": "Trouwens, mocht je het interessant vinden:",
+    "liveAlready": "Je leeft al",
+    "days": "dagen",
+    "hoursApprox": "Dat is ongeveer",
+    "hours": "uur",
+    "heartbeats": "Je hart heeft al",
+    "beats": "keer geklopt",
+    "populationBorn": "Sinds je geboorte zijn er",
+    "people": "mensen geboren",
+    "stage": "Je bevindt je nu in de levensfase",
+    "stages": {
+      "childhood": "kindertijd",
+      "teen": "puberteit",
+      "youth": "jongvolwassenheid",
+      "maturity": "volwassenheid",
+      "experience": "levenservaring"
+    },
+    "outro": {
+      "line1": "En dit is nog maar het begin,",
+      "line2": "er liggen nog vele jaren voor je"
+    },
+    "altBirthdayStar": "Verjaardagsster"
+  },
+  "footer": {
+    "title": "Gefeliciteerd met je verjaardag!",
+    "links": {
+      "support": "Steun dit soort bijzondere momenten"
+    },
+    "copyright": "© 2026 Birthday Capsule. Je bent meer dan alleen een datum.",
+    "coffeeAlt": "Birthday Capsule-koffiekopje"
+  }
+}

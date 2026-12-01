@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — ¡crea una tarjeta de cumpleaños!",
+    "description": "Un lugar donde puedes crear una tarjeta de cumpleaños para alguien especial y felicitarle en su día.",
+    "keywords": "cumpleaños, felicitación, tarjeta de cumpleaños, celebración, regalo, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Imagen de vista previa de Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logotipo de kotarsis",
+    "projectAlt": "Logotipo del proyecto Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logotipo del proyecto Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logotipo de kotarsis",
+      "langSelect": "Selecciona un idioma"
+    }
+  },
+  "input": {
+    "title": "¿A quién quieres felicitar?",
+    "name": "Nombre (o apodo)",
+    "from": "De parte de",
+    "birthday": "Fecha de nacimiento",
+    "age": "Edad",
+    "message": "Mensaje",
+    "submit": "Crear felicitación",
+    "resultTitle": "¡Tu enlace está listo!",
+    "copy": "Copiar",
+    "preview": "Vista previa",
+    "error": {
+      "failAlt": "Icono de advertencia",
+      "invalidAge": "Introduce una edad válida, por favor",
+      "required": "Indica una edad o una fecha de nacimiento"
+    }
+  },
+  "hero": {
+    "title": "¡Feliz cumpleaños!",
+    "subtitle": "Esta felicitación es especialmente para ti 🎂",
+    "from": "{{name}} te desea un feliz cumpleaños",
+    "messageTitle": "{{name}} quiere decirte algo:",
+    "defaultFrom": "Alguien especial",
+    "defaultMessage": "¡Te deseo todo lo mejor!",
+    "altCelebratingIcon": "Icono de celebración"
+  },
+  "facts": {
+    "title": "Por cierto, por si te interesa:",
+    "liveAlready": "Llevas viviendo",
+    "days": "días",
+    "hoursApprox": "Eso equivale aproximadamente a",
+    "hours": "horas",
+    "heartbeats": "Tu corazón ha latido",
+    "beats": "veces",
+    "populationBorn": "Desde que naciste, han venido al mundo",
+    "people": "personas",
+    "stage": "Ahora estás en la etapa de",
+    "stages": {
+      "childhood": "Infancia",
+      "teen": "Adolescencia",
+      "youth": "Juventud",
+      "maturity": "Madurez",
+      "experience": "Experiencia"
+    },
+    "outro": {
+      "line1": "Y esto es solo el comienzo,",
+      "line2": "todavía te quedan muchos años por delante"
+    },
+    "altBirthdayStar": "Estrella de cumpleaños"
+  },
+  "footer": {
+    "title": "¡Feliz cumpleaños!",
+    "links": {
+      "support": "Apoyar momentos como este"
+    },
+    "copyright": "© 2026 Birthday Capsule. Eres mucho más que una simple fecha.",
+    "coffeeAlt": "Taza de café de Birthday Capsule"
+  }
+}

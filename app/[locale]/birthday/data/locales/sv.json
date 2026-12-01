@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — skapa ett födelsedagskort!",
+    "description": "En plats där du kan skapa ett personligt födelsedagskort till någon du tycker om och gratulera personen på födelsedagen!",
+    "keywords": "födelsedag, gratulation, födelsedagskort, firande, present, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Förhandsvisningsbild för Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logotyp",
+    "projectAlt": "Logotyp för projektet Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logotyp för projektet Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-logotyp",
+      "langSelect": "Välj språk"
+    }
+  },
+  "input": {
+    "title": "Vem vill du gratulera?",
+    "name": "Namn (eller smeknamn)",
+    "from": "Från",
+    "birthday": "Födelsedatum",
+    "age": "Ålder",
+    "message": "Meddelande",
+    "submit": "Skapa födelsedagshälsning",
+    "resultTitle": "Din länk är klar!",
+    "copy": "Kopiera",
+    "preview": "Förhandsgranska",
+    "error": {
+      "failAlt": "Varningsikon",
+      "invalidAge": "Ange en giltig ålder",
+      "required": "Ange ålder eller födelsedatum"
+    }
+  },
+  "hero": {
+    "title": "Grattis på födelsedagen!",
+    "subtitle": "Den här födelsedagshälsningen är speciellt till dig 🎂",
+    "from": "{{name}} önskar dig grattis på födelsedagen",
+    "messageTitle": "{{name}} vill säga något till dig:",
+    "defaultFrom": "Någon alldeles speciell",
+    "defaultMessage": "Jag önskar dig allt det bästa!",
+    "altCelebratingIcon": "Ikon för firande"
+  },
+  "facts": {
+    "title": "Förresten, om du är nyfiken:",
+    "liveAlready": "Du har redan levt i",
+    "days": "dagar",
+    "hoursApprox": "Det motsvarar ungefär",
+    "hours": "timmar",
+    "heartbeats": "Ditt hjärta har slagit",
+    "beats": "gånger",
+    "populationBorn": "Sedan du föddes har",
+    "people": "människor fötts",
+    "stage": "Du befinner dig just nu i livsfasen",
+    "stages": {
+      "childhood": "barndom",
+      "teen": "tonår",
+      "youth": "ungdom",
+      "maturity": "mogen ålder",
+      "experience": "livserfarenhet"
+    },
+    "outro": {
+      "line1": "Och det här är bara början,",
+      "line2": "du har fortfarande många år framför dig"
+    },
+    "altBirthdayStar": "Födelsedagsstjärna"
+  },
+  "footer": {
+    "title": "Grattis på födelsedagen!",
+    "links": {
+      "support": "Stöd sådana här speciella stunder"
+    },
+    "copyright": "© 2026 Birthday Capsule. Du är mer än bara ett datum.",
+    "coffeeAlt": "Birthday Capsule-kaffekopp"
+  }
+}

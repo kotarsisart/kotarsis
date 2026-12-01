@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — erstelle eine Geburtstagskarte!",
+    "description": "Hier kannst du eine persönliche Geburtstagskarte für einen lieben Menschen erstellen und ihm zum Geburtstag gratulieren!",
+    "keywords": "Geburtstag, Glückwünsche, Geburtstagskarte, Feier, Geschenk, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Vorschaubild von Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-Logo",
+    "projectAlt": "Logo des Projekts Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logo des Projekts Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-Logo",
+      "langSelect": "Sprache auswählen"
+    }
+  },
+  "input": {
+    "title": "Wem möchtest du gratulieren?",
+    "name": "Name (oder Spitzname)",
+    "from": "Von wem",
+    "birthday": "Geburtsdatum",
+    "age": "Alter",
+    "message": "Nachricht",
+    "submit": "Glückwunsch erstellen",
+    "resultTitle": "Dein Link ist fertig!",
+    "copy": "Kopieren",
+    "preview": "Vorschau",
+    "error": {
+      "failAlt": "Warnsymbol",
+      "invalidAge": "Bitte gib ein gültiges Alter ein",
+      "required": "Gib ein Alter oder ein Geburtsdatum an"
+    }
+  },
+  "hero": {
+    "title": "Alles Gute zum Geburtstag!",
+    "subtitle": "Dieser Geburtstagsgruß ist nur für dich 🎂",
+    "from": "{{name}} gratuliert dir",
+    "messageTitle": "{{name}} möchte dir etwas sagen:",
+    "defaultFrom": "Jemand ganz Besonderes",
+    "defaultMessage": "Ich wünsche dir nur das Beste!",
+    "altCelebratingIcon": "Feiersymbol"
+  },
+  "facts": {
+    "title": "Übrigens, falls es dich interessiert:",
+    "liveAlready": "Du lebst schon seit",
+    "days": "Tagen",
+    "hoursApprox": "Das sind ungefähr",
+    "hours": "Stunden",
+    "heartbeats": "Dein Herz hat bereits",
+    "beats": "Mal geschlagen",
+    "populationBorn": "Seit deiner Geburt sind",
+    "people": "Menschen zur Welt gekommen",
+    "stage": "Du befindest dich gerade in der Lebensphase",
+    "stages": {
+      "childhood": "Kindheit",
+      "teen": "Jugendalter",
+      "youth": "Junges Erwachsenenalter",
+      "maturity": "Erwachsenenalter",
+      "experience": "Reife"
+    },
+    "outro": {
+      "line1": "Und das ist erst der Anfang,",
+      "line2": "viele weitere Jahre liegen noch vor dir"
+    },
+    "altBirthdayStar": "Geburtstagsstern"
+  },
+  "footer": {
+    "title": "Alles Gute zum Geburtstag!",
+    "links": {
+      "support": "Solche besonderen Momente unterstützen"
+    },
+    "copyright": "© 2026 Birthday Capsule. Du bist mehr als nur ein Datum.",
+    "coffeeAlt": "Birthday Capsule-Kaffeetasse"
+  }
+}

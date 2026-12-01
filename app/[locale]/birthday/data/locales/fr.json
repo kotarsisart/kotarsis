@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — crée une carte d'anniversaire !",
+    "description": "Un endroit où tu peux créer une carte d'anniversaire pour une personne qui t'est chère et lui souhaiter un joyeux anniversaire !",
+    "keywords": "anniversaire, vœux, carte d'anniversaire, fête, cadeau, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Image d'aperçu de Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logo de kotarsis",
+    "projectAlt": "Logo du projet Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logo du projet Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo de kotarsis",
+      "langSelect": "Choisir une langue"
+    }
+  },
+  "input": {
+    "title": "À qui veux-tu souhaiter un joyeux anniversaire ?",
+    "name": "Prénom (ou pseudo)",
+    "from": "De la part de",
+    "birthday": "Date de naissance",
+    "age": "Âge",
+    "message": "Message",
+    "submit": "Créer une carte d'anniversaire",
+    "resultTitle": "Ton lien est prêt !",
+    "copy": "Copier",
+    "preview": "Aperçu",
+    "error": {
+      "failAlt": "Icône d'avertissement",
+      "invalidAge": "Merci de saisir un âge valide",
+      "required": "Indique un âge ou une date de naissance"
+    }
+  },
+  "hero": {
+    "title": "Joyeux anniversaire !",
+    "subtitle": "Ce message d'anniversaire est spécialement pour toi 🎂",
+    "from": "{{name}} te souhaite un joyeux anniversaire",
+    "messageTitle": "{{name}} a quelque chose à te dire :",
+    "defaultFrom": "Quelqu'un de spécial",
+    "defaultMessage": "Je te souhaite tout le meilleur !",
+    "altCelebratingIcon": "Icône de célébration"
+  },
+  "facts": {
+    "title": "Au fait, si ça t'intéresse :",
+    "liveAlready": "Tu vis depuis déjà",
+    "days": "jours",
+    "hoursApprox": "Cela représente environ",
+    "hours": "heures",
+    "heartbeats": "Ton cœur a battu",
+    "beats": "fois",
+    "populationBorn": "Depuis ta naissance,",
+    "people": "personnes sont nées",
+    "stage": "Tu es actuellement dans la période de",
+    "stages": {
+      "childhood": "L'enfance",
+      "teen": "L'adolescence",
+      "youth": "La jeunesse",
+      "maturity": "La maturité",
+      "experience": "L'expérience"
+    },
+    "outro": {
+      "line1": "Et ce n'est que le début,",
+      "line2": "de nombreuses années t'attendent encore"
+    },
+    "altBirthdayStar": "Étoile d'anniversaire"
+  },
+  "footer": {
+    "title": "Joyeux anniversaire !",
+    "links": {
+      "support": "Soutenir des moments comme celui-ci"
+    },
+    "copyright": "© 2026 Birthday Capsule. Tu es bien plus qu'une simple date.",
+    "coffeeAlt": "Tasse de café Birthday Capsule"
+  }
+}
