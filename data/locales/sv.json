@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — där tankar blir genomskinliga",
+    "description": "En plats där tankar blir genomskinliga som glas. Kliv in och låt ljuset strömma genom dig — det är så din katarsis börjar.",
+    "keywords": "kotarsis, katarsis, projektportal, digitala världar, filosofi, transparens, glas, upplysning, kreativ resa, atmosfär, personligt universum",
+    "siteName": "kotarsis",
+    "imgAlt": "Förhandsvisningsbild av kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Självständigt skapande som en väg till katarsis",
+      "line2": "Att skapa världar där vi vill leva — tillsammans"
+    },
+    "button": "Hjälp mig att växa!"
+  },
+
+  "projects": {
+    "go": "→ gå till sidan",
+    "comingSoon": "Kommer snart",
+    "oraculux": {
+      "description": "Vill du ha lite magi? Vill du veta ditt öde? Fråga Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Har du svårt att koncentrera dig? Jag vet lösningen på ditt problem:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Fel accepterat. \nKontroll avvisad. \nDet här felet går inte att rätta till."
+    },
+
+    "redheart": {
+      "description": "1000 anledningar att älska rödhåriga, för en enda räcker aldrig."
+    },
+
+    "birthday": {
+      "description": "En personlig födelsedagsöverraskning, sparad till det rätta ögonblicket."
+    },
+
+    "censored": {
+      "description": "Din nästa\nchef är\nen algoritm."
+    },
+
+    "opinion": {
+      "description": "Men är du säker på att det verkligen är din egen åsikt?"
+    }
+  },
+
+  "about": {
+    "title": "Vem jag är — och varför jag skapar",
+    "subline": "Självständig kreatör • Utvecklare • Designer",
+    "description": "Jag är en självständig kreatör som utforskar mötet mellan teknik, design och känslor. Mitt arbete handlar om att skapa produkter som tänker — och känner.\nKatarsis är grunden för det jag gör: ögonblicket då skapandet förvandlar känslor till klarhet. Genom konst, kod och nyfikenhet strävar jag efter att bygga världar där vi vill leva — tillsammans.\nVarje projekt är en del av den här resan: en återspegling av mening, balans och sökandet efter något äkta."
+  },
+
+  "indie": {
+    "title": "Självständigt skapande från början till slut",
+    "subline": "Ett sammanhängande system — från idé till lansering",
+    "outro": "Allt detta bildar en enda obruten helhet. Det är så jag ser på ”självständigt skapande”.",
+
+    "alt": {
+      "chain": "kedja som förbinder de olika lagren",
+      "continuum": "symbol för det kreativa kontinuumet",
+
+      "brain": "hjärnikon",
+      "light": "glödlampsikon",
+
+      "palette": "färgpalettsikon",
+      "pencil": "pennikon",
+
+      "laptop": "ikon för bärbar dator",
+      "gear": "kugghjulsikon",
+      "instruments": "ikon för utvecklingsverktyg",
+
+      "loop": "ikon för en oändlig slinga",
+      "world": "världsikon",
+
+      "dna": "DNA-ikon",
+      "hexa": "sexkantsikon",
+      "needle": "nålikon"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Ledningslagret",
+        "description": "Tillsammans definierar de vad vi skapar och varför.",
+        "elements": [
+          "Produktvision — att definiera mål och riktning",
+          "Varumärkesbyggande — att förvandla visionen till en igenkännbar känsla"
+        ]
+      },
+
+      "design": {
+        "title": "Designlagret",
+        "description": "Tillsammans skapar de emotionell klarhet och ett naturligt flöde.",
+        "elements": [
+          "Grafisk design — att forma den visuella identiteten",
+          "UI/UX — att forma upplevelser och interaktioner"
+        ]
+      },
+
+      "development": {
+        "title": "Utvecklingslagret",
+        "description": "Tillsammans gör de tankar påtagliga.",
+        "elements": [
+          "Frontend — upplevelser som tar form genom kod",
+          "Backend — logik och struktur",
+          "Fullstack — bron mellan det visuella och det logiska lagret"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Infrastrukturlagret",
+        "description": "Tillsammans upprätthåller och vidareutvecklar de det som skapats.",
+        "elements": [
+          "DevOps — system som andas",
+          "i18n — universalitetens språk"
+        ]
+      },
+
+      "meta": {
+        "title": "Metalagret",
+        "description": "Tillsammans förkroppsligar de den självständiga kreatörens anda.",
+        "elements": [
+          "Hela processen — från idé till lansering",
+          "Designsystem — harmoni mellan delarna",
+          "Produkthantering — att väva in mening i strukturen"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — ett system för självständigt skapande",
+    "philosophy1": "”Inte ett företag — utan ett mönster av skapande.”",
+    "philosophy2": "∞ Skapat självständigt · Delas fritt",
+    "warm": "Tack för att du är en del av detta — genom ditt intresse, ditt stöd eller bara genom att finnas här.",
+    "support": {
+      "text": "Stöd mitt skapande på Buy Me A Coffee",
+      "alt": "kaffe"
+    },
+    "copyright": "© 2026 kotarsis. Alla rättigheter förbehållna."
+  },
+
+  "notFound": {
+    "title": "Sidan har lösts upp i glaset",
+    "description": "Du har lämnat kotarsis kända vägar. Men några av skärvorna går fortfarande att sätta ihop.",
+    "home": "Tillbaka till startsidan",
+    "worlds": "Kända världar",
+    "origin": "Alla vägar är inte förlorade.",
+    "quotes": [
+      "Vissa sidor försvinner innan vi ens hinner öppna dem.",
+      "Glaset minns vägen bättre än människor.",
+      "Inte varje förlust innebär slutet på resan.",
+      "Ibland är ett fel bara en annan ingång.",
+      "Du har hittat tomrummet mellan världarna.",
+      "Alla vägar skapades inte för att beträdas.",
+      "Även en förlorad sida lämnar en spegelbild efter sig."
+    ]
+  }
+}

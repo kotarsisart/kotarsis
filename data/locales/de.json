@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "kotarsis — wo Gedanken durchsichtig werden",
+    "description": "Ein Ort, an dem Gedanken durchsichtig werden wie Glas. Tritt ein und lass das Licht durch dich hindurchscheinen — so beginnt deine Katharsis.",
+    "keywords": "kotarsis, Katharsis, Projekt-Hub, digitale Welten, Philosophie, Transparenz, Glas, Erleuchtung, kreativer Weg, Atmosphäre, persönliches Universum",
+    "siteName": "kotarsis",
+    "imgAlt": "Vorschaubild von kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Unabhängiges Schaffen als Weg zur Katharsis",
+      "line2": "Welten erschaffen, in denen wir gemeinsam leben möchten"
+    },
+    "button": "Hilf uns zu wachsen!"
+  },
+
+  "projects": {
+    "go": "→ zur Seite",
+    "comingSoon": "Demnächst",
+    "oraculux": {
+      "description": "Lust auf ein wenig Magie? Möchtest du dein Schicksal erfahren? Frag Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Fällt es dir schwer, dich zu konzentrieren? Ich kenne die Lösung für dein Problem:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Fehler akzeptiert. \nKontrolle verweigert. \nDieser Fehler lässt sich nicht beheben."
+    },
+
+    "redheart": {
+      "description": "1000 Gründe, Rothaarige zu lieben, denn ein einziger reicht niemals aus."
+    },
+
+    "birthday": {
+      "description": "Eine persönliche Geburtstagsüberraschung, aufbewahrt bis zum richtigen Moment."
+    },
+
+    "censored": {
+      "description": "Dein nächster\nVorgesetzter ist\nein Algorithmus."
+    },
+
+    "opinion": {
+      "description": "Bist du sicher, dass das deine eigene Meinung ist?"
+    }
+  },
+
+  "about": {
+    "title": "Wer ich bin — und warum ich erschaffe",
+    "subline": "Unabhängiger Kreativer • Entwickler • Designer",
+    "description": "Ich bin ein unabhängiger Kreativer, der die Schnittstelle zwischen Technologie, Design und Emotionen erkundet. Meine Arbeit besteht darin, Produkte zu erschaffen, die denken — und fühlen.\nKatharsis bildet ihre Grundlage: jener Moment, in dem das Erschaffene Emotionen in Klarheit verwandelt. Durch Kunst, Code und Neugier möchte ich Welten gestalten, in denen wir gemeinsam leben möchten.\nJedes Projekt ist Teil dieses Weges: ein Spiegelbild von Sinn, Balance und der Suche nach etwas Echtem."
+  },
+
+  "indie": {
+    "title": "Unabhängiges Schaffen von Anfang bis Ende",
+    "subline": "Ein zusammenhängendes Ganzes — von der Idee bis zum Release",
+    "outro": "All das bildet ein einziges, ununterbrochenes Ganzes. So verstehe ich „unabhängiges Schaffen“.",
+
+    "alt": {
+      "chain": "Kette, die die Ebenen miteinander verbindet",
+      "continuum": "Symbol des kreativen Kontinuums",
+
+      "brain": "Gehirnsymbol",
+      "light": "Glühbirnensymbol",
+
+      "palette": "Farbpalettensymbol",
+      "pencil": "Bleistiftsymbol",
+
+      "laptop": "Laptopsymbol",
+      "gear": "Zahnradsymbol",
+      "instruments": "Symbol für Entwicklungswerkzeuge",
+
+      "loop": "Symbol einer Endlosschleife",
+      "world": "Weltsymbol",
+
+      "dna": "DNA-Symbol",
+      "hexa": "Sechsecksymbol",
+      "needle": "Nadelsymbol"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Managementebene",
+        "description": "Gemeinsam bestimmen sie, was wir erschaffen und warum.",
+        "elements": [
+          "Produktvision — Ziel und Richtung definieren",
+          "Branding — die Vision in ein wiedererkennbares Gefühl verwandeln"
+        ]
+      },
+
+      "design": {
+        "title": "Designebene",
+        "description": "Gemeinsam schaffen sie emotionale Klarheit und einen natürlichen Fluss.",
+        "elements": [
+          "Grafikdesign — die visuelle Identität gestalten",
+          "UI/UX — Erlebnisse und Interaktionen gestalten"
+        ]
+      },
+
+      "development": {
+        "title": "Entwicklungsebene",
+        "description": "Gemeinsam machen sie Gedanken greifbar.",
+        "elements": [
+          "Frontend — Erlebnisse, die durch Code Gestalt annehmen",
+          "Backend — Logik und Struktur",
+          "Fullstack — die Brücke zwischen visueller und logischer Ebene"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Infrastrukturebene",
+        "description": "Gemeinsam erhalten und erweitern sie das Erschaffene.",
+        "elements": [
+          "DevOps — Systeme, die atmen",
+          "i18n — die Sprache der Universalität"
+        ]
+      },
+
+      "meta": {
+        "title": "Metaebene",
+        "description": "Gemeinsam verkörpern sie den Geist des unabhängigen Schaffens.",
+        "elements": [
+          "Vollständiger Zyklus — von der Idee bis zum Release",
+          "Designsysteme — Harmonie zwischen den einzelnen Teilen",
+          "Produktmanagement — Sinn in die Struktur einweben"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — ein System unabhängigen Schaffens",
+    "philosophy1": "„Kein Unternehmen — sondern ein Muster des Schaffens.“",
+    "philosophy2": "∞ Unabhängig erschaffen · Frei verbreitet",
+    "warm": "Danke, dass du ein Teil davon bist — durch dein Interesse, deine Unterstützung oder einfach deine Anwesenheit.",
+    "support": {
+      "text": "Unterstütze mein Schaffen auf Buy Me A Coffee",
+      "alt": "Kaffee"
+    },
+    "copyright": "© 2026 kotarsis. Alle Rechte vorbehalten."
+  },
+
+  "notFound": {
+    "title": "Die Seite hat sich im Glas aufgelöst",
+    "description": "Du hast die bekannten Wege von kotarsis verlassen. Doch einige Scherben lassen sich noch zusammensetzen.",
+    "home": "Zurück nach Hause",
+    "worlds": "Bekannte Welten",
+    "origin": "Nicht alle Wege sind verloren.",
+    "quotes": [
+      "Manche Seiten verschwinden, bevor wir sie überhaupt öffnen können.",
+      "Glas erinnert sich besser an den Weg als Menschen.",
+      "Nicht jeder Verlust bedeutet das Ende einer Reise.",
+      "Manchmal ist ein Fehler einfach ein anderer Eingang.",
+      "Du hast die Leere zwischen den Welten gefunden.",
+      "Nicht alle Wege wurden dafür geschaffen, beschritten zu werden.",
+      "Selbst eine verlorene Seite hinterlässt ein Spiegelbild."
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — waar gedachten transparant worden",
+    "description": "Een plek waar gedachten zo transparant worden als glas. Stap binnen en laat het licht door je heen schijnen — zo begint jouw catharsis.",
+    "keywords": "kotarsis, catharsis, projectenhub, digitale werelden, filosofie, transparantie, glas, verlichting, creatieve reis, sfeer, persoonlijk universum",
+    "siteName": "kotarsis",
+    "imgAlt": "Voorbeeldafbeelding van kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Onafhankelijk creëren als weg naar catharsis",
+      "line2": "Werelden creëren waarin we samen willen leven"
+    },
+    "button": "Help me groeien!"
+  },
+
+  "projects": {
+    "go": "→ naar de pagina",
+    "comingSoon": "Binnenkort",
+    "oraculux": {
+      "description": "Zin in een beetje magie? Wil je je lot ontdekken? Vraag het aan Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Kun je je moeilijk concentreren? Ik weet de oplossing voor jouw probleem:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Fout geaccepteerd. \nControle geweigerd. \nDeze fout kan niet worden hersteld."
+    },
+
+    "redheart": {
+      "description": "1000 redenen om van roodharigen te houden, want één reden is nooit genoeg."
+    },
+
+    "birthday": {
+      "description": "Een persoonlijke verjaardagsverrassing, bewaard tot het juiste moment."
+    },
+
+    "censored": {
+      "description": "Je volgende\nleidinggevende is\neen algoritme."
+    },
+
+    "opinion": {
+      "description": "Weet je zeker dat dat echt jouw mening is?"
+    }
+  },
+
+  "about": {
+    "title": "Wie ik ben — en waarom ik creëer",
+    "subline": "Onafhankelijke maker • Ontwikkelaar • Designer",
+    "description": "Ik ben een onafhankelijke maker die het snijvlak van technologie, design en emoties verkent. Mijn werk draait om het creëren van producten die denken — en voelen.\nCatharsis vormt de basis ervan: het moment waarop een creatie emotie omzet in helderheid. Met kunst, code en nieuwsgierigheid wil ik werelden bouwen waarin we samen willen leven.\nElk project maakt deel uit van deze reis: een weerspiegeling van betekenis, evenwicht en de zoektocht naar iets echts."
+  },
+
+  "indie": {
+    "title": "Onafhankelijk creëren van begin tot eind",
+    "subline": "Eén samenhangend geheel — van idee tot release",
+    "outro": "Dit alles vormt één ononderbroken geheel. Zo zie ik ‘onafhankelijk creëren’.",
+
+    "alt": {
+      "chain": "ketting die de verschillende lagen met elkaar verbindt",
+      "continuum": "symbool van het creatieve continuüm",
+
+      "brain": "hersenicoon",
+      "light": "gloeilampicoon",
+
+      "palette": "kleurenpaleticoon",
+      "pencil": "potloodicoon",
+
+      "laptop": "laptopicoon",
+      "gear": "tandwielicoon",
+      "instruments": "icoon van ontwikkeltools",
+
+      "loop": "icoon van een oneindige lus",
+      "world": "wereldicoon",
+
+      "dna": "DNA-icoon",
+      "hexa": "zeshoekicoon",
+      "needle": "naaldicoon"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Managementlaag",
+        "description": "Samen bepalen ze wat we creëren en waarom.",
+        "elements": [
+          "Productvisie — het doel en de richting bepalen",
+          "Branding — een visie omzetten in een herkenbaar gevoel"
+        ]
+      },
+
+      "design": {
+        "title": "Designlaag",
+        "description": "Samen creëren ze emotionele helderheid en een natuurlijke flow.",
+        "elements": [
+          "Grafisch ontwerp — de visuele identiteit vormgeven",
+          "UI/UX — ervaringen en interacties vormgeven"
+        ]
+      },
+
+      "development": {
+        "title": "Ontwikkellaag",
+        "description": "Samen maken ze gedachten tastbaar.",
+        "elements": [
+          "Frontend — ervaringen die door code vorm krijgen",
+          "Backend — logica en structuur",
+          "Fullstack — de brug tussen de visuele en logische laag"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Infrastructuurlaag",
+        "description": "Samen ondersteunen en ontwikkelen ze verder wat is gecreëerd.",
+        "elements": [
+          "DevOps — systemen die ademen",
+          "i18n — de taal van universaliteit"
+        ]
+      },
+
+      "meta": {
+        "title": "Metalaag",
+        "description": "Samen belichamen ze de geest van de onafhankelijke maker.",
+        "elements": [
+          "Volledige cyclus — van idee tot release",
+          "Designsystemen — harmonie tussen de onderdelen",
+          "Productmanagement — betekenis verweven met structuur"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — een systeem voor onafhankelijk creëren",
+    "philosophy1": "‘Geen bedrijf — maar een patroon van creatie.’",
+    "philosophy2": "∞ Onafhankelijk gecreëerd · Vrij gedeeld",
+    "warm": "Bedankt dat je hier deel van uitmaakt — door je interesse, je steun of simpelweg door er te zijn.",
+    "support": {
+      "text": "Steun mijn creaties via Buy Me A Coffee",
+      "alt": "koffie"
+    },
+    "copyright": "© 2026 kotarsis. Alle rechten voorbehouden."
+  },
+
+  "notFound": {
+    "title": "De pagina is opgelost in het glas",
+    "description": "Je hebt de bekende paden van kotarsis verlaten. Maar sommige glasscherven kunnen nog worden samengevoegd.",
+    "home": "Terug naar de homepage",
+    "worlds": "Bekende werelden",
+    "origin": "Niet alle wegen zijn verloren.",
+    "quotes": [
+      "Sommige pagina's verdwijnen voordat we de kans krijgen ze te openen.",
+      "Glas herinnert zich de weg beter dan mensen.",
+      "Niet elk verlies betekent het einde van een reis.",
+      "Soms is een fout gewoon een andere ingang.",
+      "Je hebt de leegte tussen de werelden gevonden.",
+      "Niet alle paden zijn gemaakt om bewandeld te worden.",
+      "Zelfs een verloren pagina laat een weerspiegeling achter."
+    ]
+  }
+}

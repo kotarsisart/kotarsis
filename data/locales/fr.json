@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — là où les pensées deviennent transparentes",
+    "description": "Un lieu où les pensées deviennent transparentes comme le verre. Entre et laisse la lumière te traverser — c'est ainsi que commence ta catharsis.",
+    "keywords": "kotarsis, catharsis, hub de projets, mondes numériques, philosophie, transparence, verre, illumination, parcours créatif, atmosphère, univers personnel",
+    "siteName": "kotarsis",
+    "imgAlt": "Image d'aperçu de kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "La création indépendante comme chemin vers la catharsis",
+      "line2": "Créer des mondes où l'on a envie de vivre — ensemble"
+    },
+    "button": "Aide-moi à grandir !"
+  },
+
+  "projects": {
+    "go": "→ accéder à la page",
+    "comingSoon": "Bientôt",
+    "oraculux": {
+      "description": "Envie d'un peu de magie ? Tu veux connaître ton destin ? Demande à Oraculux !"
+    },
+
+    "concentrator": {
+      "description": "Tu as du mal à te concentrer ? Je connais la solution à ton problème :"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Erreur acceptée. \nContrôle refusé. \nCette erreur ne peut pas être corrigée."
+    },
+
+    "redheart": {
+      "description": "1000 raisons d'aimer les roux et les rousses, parce qu'une seule ne suffit jamais."
+    },
+
+    "birthday": {
+      "description": "Une surprise d'anniversaire personnelle, gardée précieusement jusqu'au bon moment."
+    },
+
+    "censored": {
+      "description": "Ton prochain\nsupérieur sera\nun algorithme."
+    },
+
+    "opinion": {
+      "description": "Et tu es sûr que c'est vraiment ton opinion ?"
+    }
+  },
+
+  "about": {
+    "title": "Qui je suis — et pourquoi je crée",
+    "subline": "Créateur indépendant • Développeur • Designer",
+    "description": "Je suis un créateur indépendant qui explore la rencontre entre technologie, design et émotions. Mon travail consiste à créer des produits qui pensent — et qui ressentent.\nLa catharsis en est le fondement : cet instant où la création transforme l'émotion en clarté. À travers l'art, le code et la curiosité, j'aspire à bâtir des mondes où l'on a envie de vivre — ensemble.\nChaque projet fait partie de ce chemin : un reflet du sens, de l'équilibre et de la quête de quelque chose d'authentique."
+  },
+
+  "indie": {
+    "title": "La création indépendante de bout en bout",
+    "subline": "Un système cohérent — de l'idée à la mise en ligne",
+    "outro": "Tout cela forme un ensemble unique et continu. Voilà ce que signifie pour moi la « création indépendante ».",
+
+    "alt": {
+      "chain": "chaîne reliant les différentes couches",
+      "continuum": "symbole du continuum créatif",
+
+      "brain": "icône de cerveau",
+      "light": "icône d'ampoule",
+
+      "palette": "icône de palette de couleurs",
+      "pencil": "icône de crayon",
+
+      "laptop": "icône d'ordinateur portable",
+      "gear": "icône d'engrenage",
+      "instruments": "icône d'outils de développement",
+
+      "loop": "icône de boucle infinie",
+      "world": "icône du monde",
+
+      "dna": "icône d'ADN",
+      "hexa": "icône d'hexagone",
+      "needle": "icône d'aiguille"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Couche de gestion",
+        "description": "Ensemble, ils définissent ce que nous créons et pourquoi.",
+        "elements": [
+          "Vision produit — définir l'objectif et la direction",
+          "Branding — transformer une vision en une émotion reconnaissable"
+        ]
+      },
+
+      "design": {
+        "title": "Couche de design",
+        "description": "Ensemble, ils créent une clarté émotionnelle et une fluidité naturelle.",
+        "elements": [
+          "Design graphique — façonner l'identité visuelle",
+          "UI/UX — façonner les sensations et les interactions"
+        ]
+      },
+
+      "development": {
+        "title": "Couche de développement",
+        "description": "Ensemble, ils rendent les idées tangibles.",
+        "elements": [
+          "Frontend — une expérience qui prend vie dans le code",
+          "Backend — la logique et la structure",
+          "Fullstack — le pont entre les couches visuelle et logique"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Couche d'infrastructure",
+        "description": "Ensemble, ils soutiennent et font évoluer ce qui a été créé.",
+        "elements": [
+          "DevOps — des systèmes qui respirent",
+          "i18n — le langage de l'universalité"
+        ]
+      },
+
+      "meta": {
+        "title": "Méta-couche",
+        "description": "Ensemble, ils incarnent l'esprit du créateur indépendant.",
+        "elements": [
+          "Cycle complet — de l'idée à la mise en ligne",
+          "Systèmes de design — l'harmonie entre les éléments",
+          "Gestion de produit — tisser du sens dans la structure"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — un système de création indépendante",
+    "philosophy1": "« Pas une entreprise — mais une trame de création. »",
+    "philosophy2": "∞ Créé indépendamment · Partagé librement",
+    "warm": "Merci de faire partie de cette aventure — par ton intérêt, ton soutien ou simplement ta présence.",
+    "support": {
+      "text": "Soutenir ma création sur Buy Me A Coffee",
+      "alt": "café"
+    },
+    "copyright": "© 2026 kotarsis. Tous droits réservés."
+  },
+
+  "notFound": {
+    "title": "La page s'est dissoute dans le verre",
+    "description": "Tu as quitté les chemins connus de kotarsis. Mais certains éclats peuvent encore être rassemblés.",
+    "home": "Retour à l'accueil",
+    "worlds": "Mondes connus",
+    "origin": "Tous les chemins ne sont pas perdus.",
+    "quotes": [
+      "Certaines pages disparaissent avant même que nous ayons le temps de les ouvrir.",
+      "Le verre se souvient du chemin mieux que les humains.",
+      "Toute perte ne signifie pas la fin du voyage.",
+      "Parfois, une erreur n'est qu'une autre porte d'entrée.",
+      "Tu as trouvé le vide entre les mondes.",
+      "Tous les chemins n'ont pas été créés pour être empruntés.",
+      "Même une page perdue laisse un reflet."
+    ]
+  }
+}
