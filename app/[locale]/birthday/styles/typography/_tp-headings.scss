@@ -1,6 +1,6 @@
-@use '../system/mixins' as mx;
+@use '@/styles/system/mixins' as mx;
 @use './tp-base' as *;
-@use '../tokens/index.scss' as *;
+@use '@/styles/tokens/spacing' as s;
 
 :root {
   --h1-350: 36px;

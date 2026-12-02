@@ -1,4 +1,4 @@
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/tokens/spacing' as s;
 
 .gallery-desktop {
   width: 100%;
@@ -14,8 +14,8 @@
 
   &__wrapper {
     display: flex;
-    gap: s.$space-xxl;
-    padding-inline: s.$space-xxl;
+    gap: s.$space-xxxl;
+    padding-inline: s.$space-xxxl;
     width: max-content;
   }
 

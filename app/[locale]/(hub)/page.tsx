@@ -1,9 +1,9 @@
 "use client"
 
-import Hero from "@/components/Hero/Hero";
-import About from "@/components/About/About";
-import Indie from "@/components/Indie/Indie";
-import AppLayout from "@/components/AppLayout/AppLayout";
+import Hero from "@/app/[locale]/(hub)/components/Hero/Hero";
+import About from "@/app/[locale]/(hub)/components/About/About";
+import Indie from "@/app/[locale]/(hub)/components/Indie/Indie";
+import AppLayout from "@/app/[locale]/(hub)/components/AppLayout/AppLayout";
 
 import SeoSchema from "@/utils/SeoSchema/SeoSchema";
 

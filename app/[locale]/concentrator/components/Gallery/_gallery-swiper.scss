@@ -1,5 +1,5 @@
-@use '../../styles//system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '../../styles/typography' as tp;
 // @use '@/utils/animations/animations.scss' as *;
 
@@ -52,7 +52,7 @@
       pointer-events: none;
     }
     @include mx.mq(break-768) {
-      padding-inline: s.$space-xl;
+      padding-inline: s.$space-xxl;
     }
   }
 

@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use './tp-facts' as *;
 @use '../../styles/typography/tp-headings' as h;
 
@@ -53,20 +53,12 @@
       --facts-card-number-start: #6631FF;
       --facts-card-number-end: #9B6DFF;
 
-      @mixin text-gradient($direction, $colors...) {
-        background: linear-gradient($direction, $colors...);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-
-      @include text-gradient(
+      @include mx.text-gradient(
         to bottom,
         var(--facts-card-number-start),
         var(--facts-card-number-end));
 
-
       @include facts-card-number;
-      // @include facts-number-gradient;
       word-break: break-all;
       word-break: break-word;
     }

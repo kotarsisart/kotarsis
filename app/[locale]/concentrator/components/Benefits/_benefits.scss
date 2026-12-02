@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '../../styles/tokens/radii' as r;
 @use './tp-benefits' as *;
 @use '../../styles/typography/tp-headings' as h;
@@ -9,7 +9,7 @@
   @include mx.centered;
   background-color: var(--benefits-bg);
   flex-direction: column;
-  padding-block: s.$space-xl;
+  padding-block: s.$space-xxl;
   gap: s.$space-l;
 
   @include mx.mq(break-390) {
@@ -19,7 +19,7 @@
     padding-inline: 0;
   }
   @include mx.mq(break-1280) {
-    padding-block: s.$space-xxl;
+    padding-block: s.$space-xxxl;
   }
 
   &__title {

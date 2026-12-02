@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 
 .lang-select {
   position: fixed;
@@ -23,7 +23,7 @@
     align-items: start;
     justify-content: start;
 
-    gap: s.$space-xl;
+    gap: s.$space-xxxl;
 
     width: 100%;
     min-height: 100vh;
@@ -47,11 +47,11 @@
     }
 
     @include mx.mq(break-834) {
-      padding: s.$space-xl;
+      padding: s.$space-xxxl;
     }
 
     @include mx.mq(break-1024) {
-      padding-inline: s.$space-xxl;
+      padding-inline: s.$space-xxxl;
     }
 
     @include mx.mq(break-1280) {
@@ -59,11 +59,11 @@
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 12px;
-      padding: s.$space-xl;
+      padding: s.$space-xxxl;
     }
 
     @include mx.mq(break-1440) {
-      padding: s.$space-xxl;
+      padding: s.$space-xxxl;
     }
   }
 
@@ -82,7 +82,7 @@
     gap: s.$space-m;
 
     @include mx.mq(break-768) {
-      gap: s.$space-xl;
+      gap: s.$space-xxl;
     }
   }
 

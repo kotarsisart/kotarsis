@@ -1,21 +1,7 @@
 @use "sass:map";
 
-@use '../system/variables' as *;
 @use '../tokens/radii' as r;
-
-@mixin centered {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-@mixin mq($point) {
-  $size: map.get($breakpoints, $point);
-  @media (min-width: $size) {
-    @content;
-  }
-}
+@use '@/styles/system/mixins' as mx;
 
 @mixin main-bg {
   --site-bg-start: #97AFFF;
@@ -32,7 +18,7 @@
   --button-corner: 8px;
   --button-padding-block-320: 12px;
   --button-padding-inline-320: 28px;
-  @include centered;
+  @include mx.centered;
   box-sizing: border-box;
   padding-inline: var(--button-padding-inline-320);
   padding-block: var(--button-padding-block-320);
@@ -41,7 +27,7 @@
   cursor: pointer;
   border: none;
   
-  @include mq(break-1024) {
+  @include mx.mq(break-1024) {
     --button-padding-block-1024: 14px;
     --button-padding-inline-1024: 32px;
     padding-inline: var(--button-padding-inline-1024);

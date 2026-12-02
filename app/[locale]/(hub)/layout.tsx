@@ -1,6 +1,6 @@
 
 import { I18nProvider } from "@/data/I18nProvider";
-import { messages } from "@/data/messages";
+import { messages } from "./messages";
 import { ogLocales } from "@/data/seo/ogLocales";
 import { createAlternates } from "@/data/seo/createAlternates";
 import { projectLocale } from "@/data/projectLocale";
@@ -62,7 +62,11 @@ export async function generateMetadata({
       ],
     },
 
-    alternates: createAlternates(locale),
+    alternates: createAlternates(
+      locale,
+      "",
+      Object.keys(messages),
+    ),
   };
 }
 

@@ -1,7 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
-@use './tp-preloader' as *;
-
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 
 .preloader {
   @include mx.centered;

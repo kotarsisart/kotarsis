@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use './tp-footer' as *;
 
 .footer {
@@ -14,15 +14,15 @@
 
   @include mx.mq(break-1024) {
     gap: 32px;
-    padding-block: s.$space-xl;
+    padding-block: s.$space-xxl;
     padding-inline: s.$space-l;
   }
   @include mx.mq(break-1280) {
-    padding: s.$space-xl;
+    padding: s.$space-xxl;
   }
   @include mx.mq(break-1440) {
-    padding-block: s.$space-xl;
-    padding-inline: s.$space-xxl;
+    padding-block: s.$space-xxl;
+    padding-inline: s.$space-xxxl;
   }
 
   &__nav {
@@ -51,7 +51,7 @@
         gap: s.$space-l;
       }
       @include mx.mq(break-1440) {
-        gap: s.$space-xl;
+        gap: s.$space-xxl;
       }
     }
 
@@ -72,7 +72,7 @@
     }
 
     @include mx.mq(break-1280) {
-      gap: s.$space-xl;
+      gap: s.$space-xxl;
     }
 
     

@@ -1,33 +1,13 @@
 @use 'sass:map';
-@use '../system/variables' as *;
-@use '../tokens/spacing' as s;
-
-@mixin centered {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-@mixin mq($point) {
-  $size: map.get($breakpoints, $point);
-  @media (min-width: $size) {
-    @content;
-  }
-}
-
-@mixin text-gradient($direction, $colors...) {
-  background: linear-gradient($direction, $colors...);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
+@use "@/styles/tokens/spacing" as s;
+@use '@/styles/system/mixins' as mx;
 
 @mixin text-pink-gradient {
   --text-gradient-start: #D6B3FF;
   --text-gradient-middle: #FFB3FF;
   --text-gradient-end: #B281F6;
 
-  @include text-gradient(
+  @include mx.text-gradient(
     to right,
     var(--text-gradient-start),
     var(--text-gradient-middle),
@@ -36,7 +16,7 @@
 }
 
 @mixin basic-button {
-  @include centered;
+  @include mx.centered;
   padding-inline: s.$space-l;
   padding-block: s.$space-m;
   border: none;

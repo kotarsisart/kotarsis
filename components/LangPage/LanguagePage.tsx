@@ -7,7 +7,7 @@ import {
 import "./_language-page-base.scss";
 
 import Image from "next/image";
-import { skipNextPreloader } from "@/data/preloader";
+import { skipNextPreloader } from "@/components/Preloader/preloader";
 
 type Messages = Record<string, unknown>;
 

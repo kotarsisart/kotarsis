@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '@/utils/animations/animations.scss' as *;
 @use '../../styles/typography/tp-headings' as h;
 @use './tp-hero' as *;
@@ -47,7 +47,7 @@
     position: relative;
     gap: s.$space-m;
     padding-inline: s.$space-m;
-    padding-block: s.$space-xxl;
+    padding-block: s.$space-xxxl;
     background: #1c1b22;
     border-radius: 12px;
     max-width: 340px;
@@ -116,7 +116,7 @@
     padding-inline: s.$space-l;
   }
   @include mx.mq(break-1024) {
-    padding-inline: s.$space-xl;
+    padding-inline: s.$space-xxl;
   }
 
   &__eye {
@@ -129,7 +129,7 @@
     // pointer-events: none;
 
     @include mx.mq(break-768) {
-      margin-bottom: s.$space-xl;
+      margin-bottom: s.$space-xxl;
     }
 
     &-animation {

@@ -1,5 +1,5 @@
 @use './tp-header' as *;
-@use '../../styles/system/mixins' as mx;
+@use '@/styles/system/mixins' as mx;
 
 .header {
   background-color: var(--black);

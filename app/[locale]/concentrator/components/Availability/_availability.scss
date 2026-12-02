@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '../../styles/tokens/radii' as r;
 @use './tp-availability' as *;
 @use '../../styles/typography/tp-button' as btn;
@@ -8,8 +8,6 @@
 
 .availability {
   --availability-bg: #FEF3C7;
-
-  // --availability-bg: #FFF7D6;
 
   @include animate-section(1);
   @include mx.centered;
@@ -22,7 +20,7 @@
     gap: s.$space-l;
   }
   @include mx.mq(break-1024) {
-    gap: s.$space-xl;
+    gap: s.$space-xxl;
   }
 
   &__promotion {
@@ -68,10 +66,10 @@
       padding-inline: s.$space-m;
     }
     @include mx.mq(break-1024) {
-      padding-inline: s.$space-xl;
+      padding-inline: s.$space-xxl;
     }
     @include mx.mq(break-1280) {
-      padding-inline: s.$space-xxl;
+      padding-inline: s.$space-xxxl;
     }
 
     &-content {

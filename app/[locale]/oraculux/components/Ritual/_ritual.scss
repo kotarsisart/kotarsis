@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '../../styles/typography/tp-headings' as h;
 @use './tp-ritual' as *;
 
@@ -19,8 +19,8 @@
   position: relative;
   overflow: hidden;
 
-  padding-block: s.$space-xl;
-  gap: s.$space-xl;
+  padding-block: s.$space-xxl;
+  gap: s.$space-xxl;
 
   &__title {
     @include h.h2;

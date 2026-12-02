@@ -6,7 +6,7 @@ import {
   shouldShowPreloader,
   PRELOADER_DURATION,
   PRELOADER_FADE_DURATION,
-} from "@/data/preloader";
+} from "../preloader";
 
 import "./_base-preloader.scss";
 

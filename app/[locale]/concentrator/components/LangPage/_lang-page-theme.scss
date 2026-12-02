@@ -1,5 +1,5 @@
 @use './tp-languages' as *;
-@use '../../styles/system/mixins' as mx;
+@use '../../styles/system/index' as mx;
 
 .lang-select {
   --site-lang-page-bg: #222839;

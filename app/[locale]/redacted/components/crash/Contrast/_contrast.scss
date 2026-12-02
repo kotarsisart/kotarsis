@@ -1,5 +1,5 @@
-@use '../../../styles/system/mixins' as mx;
-@use '../../../styles/tokens/spacing' as s;
+@use '../../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use './tp-contrast' as *;
 @use '../tp-headings-crash' as ch;
 

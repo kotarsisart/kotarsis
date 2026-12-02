@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '@/utils/animations/animations.scss' as *;
 @use '../../styles/typography/tp-headings' as h;
 @use './tp-benefits' as *;
@@ -18,12 +18,12 @@
   );
 
   flex-direction: column;
-  gap: s.$space-xl;
-  padding-block: s.$space-xl;
+  gap: s.$space-xxl;
+  padding-block: s.$space-xxl;
   
   @include mx.mq(break-768) {
     // @include animate-section(1);
-    padding-block: s.$space-xl;
+    padding-block: s.$space-xxl;
   }
 
   &__text {
@@ -51,7 +51,7 @@
     padding-inline: s.$space-l;
 
     @include mx.mq(break-768) {
-      gap: s.$space-xl;
+      gap: s.$space-xxl;
     }
     @include mx.mq(break-1024) {
       gap: 20px;
@@ -69,7 +69,7 @@
     flex-direction: column;
     gap: s.$space-m;
     padding-inline: s.$space-m;
-    padding-block: s.$space-xl;
+    padding-block: s.$space-xxl;
     background-color: var(--benefits-card-bg-default);
     border-radius: var(--main-radius);
     box-shadow: var(--shadow-benefits-card-default);
