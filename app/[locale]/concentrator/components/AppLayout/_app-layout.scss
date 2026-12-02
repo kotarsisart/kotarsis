@@ -1,6 +1,6 @@
 @use '../../styles/tokens/index.scss' as *;
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '../../styles/system/index' as mx;
+@use '@/styles/tokens/spacing' as s;
 
 .app-layout {
   @include mx.main-bg;
@@ -22,7 +22,7 @@
 
   @include mx.mq(break-1440) {
     padding: 16px 30px;
-    gap: s.$space-xl;
+    gap: s.$space-xxl;
   }
 }
 

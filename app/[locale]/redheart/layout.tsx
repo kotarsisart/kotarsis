@@ -79,7 +79,8 @@ export async function generateMetadata({
 
     alternates: createAlternates(
       locale,
-      "/redheart"
+      "/redheart",
+      Object.keys(messages),
     ),
   };
 }

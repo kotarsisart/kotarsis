@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use './tp-hiw' as tp;
 @use '../../styles/typography/tp-headings' as h;
 
@@ -8,11 +8,11 @@
   @include mx.centered;
   flex-direction: column;
   background: var(--hiw-bg);
-  padding-block: s.$space-xl;
+  padding-block: s.$space-xxl;
   gap: s.$space-l;
 
   @include mx.mq(break-1440) {
-    gap: s.$space-xl;
+    gap: s.$space-xxl;
   }
   
   &__title {
@@ -28,7 +28,7 @@
       gap: s.$space-l;
 
       @include mx.mq(break-430) {
-        gap: s.$space-xl;
+        gap: s.$space-xxl;
       }
 
       @include mx.mq(break-768) {

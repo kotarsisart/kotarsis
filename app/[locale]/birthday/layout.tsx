@@ -79,7 +79,8 @@ export async function generateMetadata({
 
     alternates: createAlternates(
       locale,
-      "/birthday"
+      "/birthday",
+      Object.keys(messages),
     ),
   };
 }

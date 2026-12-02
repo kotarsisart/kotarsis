@@ -1,6 +1,6 @@
-@use '../../styles/system/mixins' as mx;
+@use '@/styles/system/mixins' as mx;
 @use '../../styles/typography/index' as *;
-@use '../../styles/tokens/index.scss' as *;
+@use '@/styles/tokens/spacing' as s;
 
 :root {
   --conclusion-boasting-350: 18px;

@@ -1,22 +1,24 @@
-import { messages } from "@/data/messages";
+const BASE_URL = "https://kotarsis.com";
+const DEFAULT_LOCALE = "en";
 
 export function createAlternates(
   locale: string,
-  path: string = ""
+  path: string,
+  locales: readonly string[],
 ) {
   const languages = Object.fromEntries(
-    Object.keys(messages).map((lang) => [
+    locales.map((lang) => [
       lang,
-      `https://kotarsis.com/${lang}${path}`,
-    ])
+      `${BASE_URL}/${lang}${path}`,
+    ]),
   );
 
   return {
-    canonical: `https://kotarsis.com/${locale}${path}`,
+    canonical: `${BASE_URL}/${locale}${path}`,
 
     languages: {
       ...languages,
-      "x-default": `https://kotarsis.com/en${path}`,
+      "x-default": `${BASE_URL}/${DEFAULT_LOCALE}${path}`,
     },
   };
 }

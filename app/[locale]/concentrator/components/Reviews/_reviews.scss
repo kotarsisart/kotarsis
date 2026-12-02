@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use './tp-reviews' as *;
 @use '../../styles/typography/tp-headings' as h;
 
@@ -8,12 +8,12 @@
   @include mx.centered;
   flex-direction: column;
   gap: s.$space-l;
-  padding-block: s.$space-xl;
+  padding-block: s.$space-xxl;
   overflow: hidden;
   background-color: var(--reviews-bg);
 
   @include mx.mq(break-1280) {
-    padding-block: s.$space-xxl;
+    padding-block: s.$space-xxxl;
   }
 
   &__title {

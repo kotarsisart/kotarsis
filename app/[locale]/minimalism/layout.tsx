@@ -79,7 +79,8 @@ export async function generateMetadata({
 
     alternates: createAlternates(
       locale,
-      "/minimalism"
+      "/minimalism",
+      Object.keys(messages),
     ),
   };
 }

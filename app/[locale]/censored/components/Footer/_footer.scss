@@ -1,5 +1,6 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
+@use '../../styles/tokens/colors' as *;
 @use './tp-footer' as *;
 
 .footer {

@@ -76,10 +76,10 @@ export async function generateMetadata({
         "https://kotarsis.com/projects/opinion/preview.jpg",
       ],
     },
-
     alternates: createAlternates(
       locale,
-      "/opinion"
+      "/opinion",
+      Object.keys(messages),
     ),
   };
 }

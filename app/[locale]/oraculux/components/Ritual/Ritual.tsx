@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import "./_ritual.scss";
 import { oracle, ritual } from "./ritualData";
 import { useI18n } from "@/data/I18nProvider";
-import { safeArray } from "../../../../../utils/safeArray";
+import { safeArray } from "@/utils/safeArray"
 
 export default function Ritual() {
   const { t } = useI18n();

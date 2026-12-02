@@ -1,5 +1,5 @@
-@use '../../styles/system/mixins' as mx;
-@use '../../styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
+@use '@/styles/tokens/spacing' as s;
 @use '../../styles/tokens/radii' as r;
 @use './tp-comparison' as *;
 @use '../../styles/typography/tp-headings' as h;
@@ -12,7 +12,7 @@
   flex-direction: column;
   align-items: start;
   padding-inline: s.$space-s;
-  padding-block: s.$space-xl;
+  padding-block: s.$space-xxl;
   gap: s.$space-m;
   background: linear-gradient(
     to right,
@@ -27,7 +27,7 @@
   }
 
   @include mx.mq(break-1024) {
-    padding-inline: s.$space-xl;
+    padding-inline: s.$space-xxl;
   }
 
   &__title {

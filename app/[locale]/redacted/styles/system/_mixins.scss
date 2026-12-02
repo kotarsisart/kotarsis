@@ -1,23 +1,9 @@
 @use 'sass:map';
-@use '../system/variables' as *;
-@use '../tokens/spacing' as s;
-
-@mixin centered {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-@mixin mq($point) {
-  $size: map.get($breakpoints, $point);
-  @media (min-width: $size) {
-    @content;
-  }
-}
+@use '@/styles/tokens/spacing' as s;
+@use '@/styles/system/mixins' as mx;
 
 @mixin basic-button {
-  @include centered;
+  @include mx.centered;
   padding-inline: s.$space-l;
   padding-block: s.$space-m;
   border: none;
@@ -66,7 +52,7 @@
 }
 
 @mixin moving-button {
-  @include centered;
+  @include mx.centered;
   background-color: var(--moving-button-bg);
   color: #F1EEFF;
 }

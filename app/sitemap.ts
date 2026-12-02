@@ -11,12 +11,13 @@ const projects = [
   "minimalism",
   "redheart",
   "redacted",
+  "birthday",
   "censored",
   "opinion",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const today = new Date("2026-06-13");
+  const today = new Date("2026-12-2");
 
   return locales.flatMap((locale) =>
     projects.map((project) => {
