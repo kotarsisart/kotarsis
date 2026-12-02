@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — onde os pensamentos se tornam transparentes",
+    "description": "Um lugar onde os pensamentos se tornam transparentes como vidro. Entre e deixe a luz atravessar você — é assim que começa sua catarse.",
+    "keywords": "kotarsis, catarse, hub de projetos, mundos digitais, filosofia, transparência, vidro, iluminação, jornada criativa, atmosfera, universo pessoal",
+    "siteName": "kotarsis",
+    "imgAlt": "Imagem de prévia do kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "A criação independente como caminho para a catarse",
+      "line2": "Criar mundos onde queremos viver — juntos"
+    },
+    "button": "Ajude-me a crescer!"
+  },
+
+  "projects": {
+    "go": "→ acessar a página",
+    "comingSoon": "Em breve",
+    "oraculux": {
+      "description": "Quer um pouco de magia? Quer descobrir seu destino? Pergunte ao Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Está com dificuldade para se concentrar? Eu conheço a solução para o seu problema:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Erro aceito. \nControle rejeitado. \nEste erro não pode ser corrigido."
+    },
+
+    "redheart": {
+      "description": "1000 razões para amar pessoas ruivas, porque uma só nunca é suficiente."
+    },
+
+    "birthday": {
+      "description": "Uma surpresa pessoal de aniversário, guardada até o momento certo."
+    },
+
+    "censored": {
+      "description": "Seu próximo\nchefe será\num algoritmo."
+    },
+
+    "opinion": {
+      "description": "Mas você tem certeza de que essa opinião é realmente sua?"
+    }
+  },
+
+  "about": {
+    "title": "Quem sou — e por que crio",
+    "subline": "Criador independente • Desenvolvedor • Designer",
+    "description": "Sou um criador independente que explora a interseção entre tecnologia, design e emoções. Meu trabalho é criar produtos que pensam — e sentem.\nA catarse é a base de tudo isso: o momento em que a criação transforma a emoção em clareza. Por meio da arte, do código e da curiosidade, busco construir mundos onde queremos viver — juntos.\nCada projeto faz parte dessa jornada: um reflexo de significado, equilíbrio e da busca por algo verdadeiro."
+  },
+
+  "indie": {
+    "title": "Criação independente do início ao fim",
+    "subline": "Um sistema único e integrado — da ideia ao lançamento",
+    "outro": "Tudo isso forma um único conjunto contínuo. É assim que entendo a «criação independente».",
+
+    "alt": {
+      "chain": "corrente que conecta as diferentes camadas",
+      "continuum": "símbolo do contínuo criativo",
+
+      "brain": "ícone de cérebro",
+      "light": "ícone de lâmpada",
+
+      "palette": "ícone de paleta de cores",
+      "pencil": "ícone de lápis",
+
+      "laptop": "ícone de notebook",
+      "gear": "ícone de engrenagem",
+      "instruments": "ícone de ferramentas de desenvolvimento",
+
+      "loop": "ícone de ciclo infinito",
+      "world": "ícone do mundo",
+
+      "dna": "ícone de DNA",
+      "hexa": "ícone de hexágono",
+      "needle": "ícone de agulha"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Camada de Gestão",
+        "description": "Juntos, eles definem o que criamos e por quê.",
+        "elements": [
+          "Visão de Produto — definir o propósito e a direção",
+          "Branding — transformar a visão em uma sensação reconhecível"
+        ]
+      },
+
+      "design": {
+        "title": "Camada de Design",
+        "description": "Juntos, eles criam clareza emocional e fluidez.",
+        "elements": [
+          "Design Gráfico — dar forma à identidade visual",
+          "UI/UX — moldar sensações e interações"
+        ]
+      },
+
+      "development": {
+        "title": "Camada de Desenvolvimento",
+        "description": "Juntos, eles tornam os pensamentos tangíveis.",
+        "elements": [
+          "Frontend — experiências que ganham forma por meio do código",
+          "Backend — lógica e estrutura",
+          "Fullstack — a ponte entre as camadas visual e lógica"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Camada de Infraestrutura",
+        "description": "Juntos, eles sustentam e expandem o que foi criado.",
+        "elements": [
+          "DevOps — sistemas que respiram",
+          "i18n — a linguagem da universalidade"
+        ]
+      },
+
+      "meta": {
+        "title": "Metacamada",
+        "description": "Juntos, eles incorporam o espírito do criador independente.",
+        "elements": [
+          "Ciclo Completo — da ideia ao lançamento",
+          "Design Systems — harmonia entre as partes",
+          "Gestão de Produto — entrelaçar significado à estrutura"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — um sistema de criação independente",
+    "philosophy1": "«Não uma empresa — mas uma trama de criação.»",
+    "philosophy2": "∞ Criado de forma independente · Compartilhado livremente",
+    "warm": "Obrigado por fazer parte disso — pelo seu interesse, apoio ou simplesmente por estar aqui.",
+    "support": {
+      "text": "Apoie minhas criações no Buy Me A Coffee",
+      "alt": "café"
+    },
+    "copyright": "© 2026 kotarsis. Todos os direitos reservados."
+  },
+
+  "notFound": {
+    "title": "A página se dissolveu no vidro",
+    "description": "Você deixou os caminhos conhecidos do kotarsis. Mas alguns fragmentos ainda podem ser reunidos.",
+    "home": "Voltar ao início",
+    "worlds": "Mundos conhecidos",
+    "origin": "Nem todos os caminhos estão perdidos.",
+    "quotes": [
+      "Algumas páginas desaparecem antes mesmo de termos tempo de abri-las.",
+      "O vidro se lembra do caminho melhor do que as pessoas.",
+      "Nem toda perda significa o fim da jornada.",
+      "Às vezes, um erro é apenas outra entrada.",
+      "Você encontrou o vazio entre os mundos.",
+      "Nem todos os caminhos foram criados para serem percorridos.",
+      "Até uma página perdida deixa um reflexo."
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Personaloptimierung mit KI",
+    "description": "Steigern Sie die Effizienz Ihres Unternehmens durch Verhaltensanalysen, emotionale Skalierbarkeit und intelligente Automatisierung.",
+    "keywords": "KI, Personaloptimierung, Mitarbeiterproduktivität, Verhaltensanalytik, emotionale Effizienz, Automatisierung, Unternehmensführung, Personalmanagement, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logo von kotarsis",
+    "projectAlt": "Logo des Projekts Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logo des Projekts Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo von kotarsis",
+      "langSelect": "Sprache auswählen"
+    }
+  },
+  "hero": {
+    "title": "Eliminieren Sie \n den menschlichen Faktor. \nFür immer.",
+    "description": "CENSORED analysiert Mitarbeiter, prognostiziert Verhaltensabweichungen und ersetzt menschliche Entscheidungen schrittweise durch ein prädiktives Managementsystem.",
+    "cards": {
+      "1": {
+        "title": "Vorhersehbarkeit ist besser als Freiheit."
+      },
+      "2": {
+        "title": "Effizienz ist besser als Persönlichkeit."
+      },
+      "3": {
+        "title": "Ein Algorithmus ist besser als ein Mensch."
+      }
+    },
+    "conclusion": "Nach der Einführung von CENSORED haben wir erfolgreich vier Teams aus Senior-Entwicklern ersetzt."
+  },
+  "trust": {
+    "label": "WELTWEITES VERTRAUEN",
+    "title": "Moderne Unternehmen weltweit vertrauen uns",
+    "description": "CENSORED hilft Unternehmen, ihre Produktivität zu steigern, das Personalmanagement zu automatisieren und menschliche Unberechenbarkeit zu reduzieren.",
+    "cards": {
+      "1": "Höhere Regelkonformität der Mitarbeiter",
+      "2": "Weniger emotionale Diskussionen",
+      "3": "Optimierte Mitarbeiterprofile",
+      "4": "Senior-Entwicklerteams erfolgreich ersetzt"
+    }
+  },
+  "features": {
+    "label": "PLATTFORMFUNKTIONEN",
+    "title": "Entwickelt für skalierbare Personaloptimierung",
+    "description": "CENSORED vereint künstliche Intelligenz, Verhaltensanalyse und prädiktive Managementsysteme, um die Effizienz moderner Unternehmen zu steigern.",
+    "cards": {
+      "1": {
+        "title": "Burnout-Prognose",
+        "description": "Erkennt emotionale Erschöpfung, bevor sich die Kündigung eines Mitarbeiters auf die Quartalszahlen auswirkt."
+      },
+      "2": {
+        "title": "KI-gestützte Meeting-Komprimierung",
+        "description": "Reduziert dreistündige Besprechungen auf emotional effizientes Schweigen."
+      },
+      "3": {
+        "title": "Konfliktlösung unter Designern",
+        "description": "Überträgt die Verantwortung automatisch auf Frontend-Entwickler."
+      }
+    }
+  },
+  "hiw": {
+    "label": "SO FUNKTIONIERT ES",
+    "title": "Nahtlose Personaloptimierung mit KI.",
+    "description": "CENSORED analysiert das Verhalten von Mitarbeitern, prognostiziert emotionale Ineffizienz und automatisiert das Produktivitätsmanagement in modernen Unternehmen.",
+    "steps": {
+      "1": {
+        "title": "Mitarbeiterdaten hochladen",
+        "description": "Importieren Sie Verhaltenskennzahlen, Kommunikationsmuster und Produktivitätsindikatoren."
+      },
+      "2": {
+        "title": "Emotionale Analyse durch KI",
+        "description": "CENSORED erkennt automatisch emotionale Instabilität und Probleme bei der Zusammenarbeit."
+      },
+      "3": {
+        "title": "Optimierungspipeline",
+        "description": "Die Plattform strukturiert Arbeitsabläufe neu, um maximale betriebliche Stabilität zu gewährleisten."
+      },
+      "4": {
+        "title": "Automatisiertes Management",
+        "description": "Menschliche Aufsicht wird wirtschaftlich nicht mehr vertretbar."
+      }
+    }
+  },
+  "careers": {
+    "label": "KARRIERE",
+    "title": "Gestalten Sie die Zukunft der Personaloptimierung.",
+    "description": "Werden Sie Teil eines schnell wachsenden Teams, das sich auf skalierbare Zusammenarbeit, emotionale Effizienz und KI-gesteuerte Produktivität konzentriert.",
+    "benefits": {
+      "1": {
+        "title": "Flexible Arbeitszeiten",
+        "description": "Arbeiten Sie, wann immer Sie möchten. Am besten immer."
+      },
+      "2": {
+        "title": "Gesunde Unternehmenskultur",
+        "description": "Emotionale Instabilität wird im Rahmen der vierteljährlichen Leistungsbeurteilungen besprochen."
+      },
+      "3": {
+        "title": "Schneller Karriereaufstieg",
+        "description": "Die Beförderungsgeschwindigkeit hängt von den Wahrnehmungskennzahlen der Führungsebene ab."
+      },
+      "4": {
+        "title": "Wettbewerbsfähige Vergütung",
+        "description": "Unsere Vergütung bleibt unter den aktuellen Marktbedingungen emotional wettbewerbsfähig."
+      }
+    },
+    "vacancy": {
+      "label": "OFFENE STELLE",
+      "title": "Junior Frontend Developer",
+      "description": "Werden Sie Teil unseres dynamischen Produktumfelds und helfen Sie dabei, eine emotional skalierbare Benutzererfahrung für KI-Systeme in Unternehmen neu zu definieren."
+    },
+    "requirements": {
+      "title": "ANFORDERUNGEN",
+      "list": {
+        "years": "Mindestens 4 Jahre Berufserfahrung mit React",
+        "passion": "Aufrichtige Begeisterung für ein sich schnell veränderndes Umfeld",
+        "mindset": "Emotional belastbare Denkweise",
+        "shifting": "Fähigkeit, unter ständig wechselnden Erwartungen zu arbeiten",
+        "burnout": "Bereitschaft, Burnout als berufliche Weiterentwicklung zu bezeichnen"
+      }
+    },
+    "applicationFlow": {
+      "title": "BEWERBUNGSPROZESS",
+      "description": "Durchschnittlicher Umfang des Vorstellungsgesprächs: 4–7 emotional adaptive Runden.",
+      "button": "Karriereweg beginnen",
+      "response": "Voraussichtliche Antwortzeit: 2 bis 14 Geschäftsmonate."
+    },
+    "form": {
+      "title": "BEWERBUNGSFORMULAR",
+      "candidate": "Bewerberbewertung",
+      "reading": "Wir lesen tatsächlich alle Ihre langweiligen Nachrichten, um festzustellen, ob Sie in unser Team passen.",
+      "fullName": "Vollständiger Name",
+      "optimazedIdentity": "Optimierte Persönlichkeit",
+      "believableResponse": "Bitte geben Sie eine überzeugende Antwort, die auf Ihrer Leidenschaft beruht.",
+      "workWithUs": "Warum möchten Sie bei uns arbeiten?",
+      "button": "Bewerbung absenden"
+    },
+    "status": {
+      "title": "BEWERBUNGSSTATUS",
+      "emotionalCompability": "Analyse der emotionalen Kompatibilität...",
+      "ourAi": "Unsere KI-Systeme bewerten Ihre psychologische Eignung für ein sich schnell veränderndes Unternehmensumfeld."
+    },
+    "final": {
+      "title": "ENDGÜLTIGE ENTSCHEIDUNG",
+      "emotionalSynchronization": "Geschätzter Grad der emotionalen Synchronisierung:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Lebenslauf hochgeladen",
+      "aiParsed": "KI hat Ihre Bewerbung verarbeitet",
+      "recruiterOpened": "Recruiter hat Ihr Profil geöffnet",
+      "enthusiasmScore": "Begeisterungsindex berechnet",
+      "emotionalReview": "Bewerbung zur emotionalen Prüfung weitergeleitet",
+      "teamLead": "Teamleitung hat eine Bewertung der kulturellen Passung angefordert",
+      "crossDepartment": "Abteilungsübergreifender Abstimmungsprozess eingeleitet",
+      "salaryExpectations": "Gehaltsvorstellungen haben eine Diskussion ausgelöst",
+      "recruitmentPriorities": "Einstellungsprioritäten haben sich vorübergehend geändert",
+      "holdingPhase": "Bewerbung in die Phase des strategischen Abwartens überführt"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Recruiter ist aus der Kaffeepause zurückgekehrt",
+      "departmentShifted": "Abteilungsprioritäten haben sich unerwartet geändert",
+      "applicationEntered": "Ihre Bewerbung wurde in den passiven Prüfmodus versetzt",
+      "meeting": "Besprechung Ihrer Bewerbung wurde angesetzt",
+      "globalMarket": "Globale Marktunsicherheit hat das Einstellungstempo beeinflusst"
+    },
+    "finalResults": {
+      "applicationPromising": "Ihre Bewerbung bleibt vielversprechend. Weitere Schritte sind derzeit nicht geplant.",
+      "internalCandidate": "Ein interner Kandidat hat unerwartet eine höhere kulturelle Passung gezeigt.",
+      "profileDistributed": "Ihr Profil wurde erfolgreich an unsere HR-Partner weitergegeben.",
+      "recruitmentActivity": "Die Rekrutierungsaktivitäten wurden unbemerkt eingestellt.",
+      "aiPredicted": "Die KI hat eine unzureichende langfristige emotionale Skalierbarkeit prognostiziert."
+    }
+  },
+  "pricing": {
+    "label": "PREISE",
+    "title": "Wählen Sie Ihre bevorzugte Strategie zur Personalautomatisierung.",
+    "description": "Skalieren Sie die emotionale Effizienz Ihres Unternehmens mit flexiblen KI-gestützten Managementplänen.",
+    "plans": {
+      "month": "Monat",
+      "custom": "INDIVIDUELL",
+      "button": "Optimierung starten",
+      "popular": "AM \nBELIEBTESTEN",
+      "starter": {
+        "title": "Starter",
+        "description": "Ersetzen Sie eine emotional instabile Führungskraft.",
+        "features": {
+          "tracking": "Grundlegende Produktivitätsüberwachung",
+          "burnout": "Wöchentliche Burnout-Analyse",
+          "summaries": "KI-generierte Leistungsberichte",
+          "limitedSync": "Begrenzte emotionale Synchronisierung"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Ideal zur Skalierung unternehmensweiter Ängste.",
+        "features": {
+          "monitoring": "Erweiterte Mitarbeiterüberwachung",
+          "moralePrediction": "Echtzeitprognose der Mitarbeitermoral",
+          "aiNotifications": "Passiv-aggressive KI-Benachrichtigungen",
+          "departmentSync": "Abteilungssynchronisierung",
+          "productivity": "Notfalleingriffe in die Produktivität"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Das gesamte Spektrum der Verhaltensoptimierung.",
+        "features": {
+          "replacement": "Ersetzung der Führungspersönlichkeit",
+          "prevention": "Prädiktive Verhinderung von Mitarbeiterkündigungen",
+          "adaptiveSystems": "Emotional adaptive KPI-Systeme",
+          "internalRestructuring": "KI-gesteuerte interne Umstrukturierung",
+          "scalability": "Unbegrenzte psychologische Skalierbarkeit"
+        }
+      }
+    },
+    "modal": {
+      "label": "ENTERPRISE KAUFEN",
+      "title": "Enterprise-Lizenz erwerben",
+      "description": "Leider ist der Kauf derzeit nicht möglich. \nDer für die Integration des Zahlungssystems zuständige Spezialist zeigte eine unzureichende emotionale Kompatibilität mit unserer Unternehmenskultur.\nNach seiner erfolgreichen Optimierung konnten wir keinen Entwickler finden, den unser Bewerberbewertungssystem genehmigen würde.\nWir setzen die Suche fort. \nVielen Dank für Ihre Geduld.\n",
+      "status": "STATUS",
+      "lookingFor": "Frontend-Entwickler gesucht",
+      "problem": "Der letzte Bewerber zeigte Anzeichen eigenständigen Denkens.",
+      "aboutRole": "Wenn Sie Event-Handler einbinden können und bereit sind, Ihre emotionale Unabhängigkeit aufzugeben, sehen Sie sich unsere offenen Stellen an.",
+      "buttons": {
+        "close": "Schließen",
+        "goToVacancy": "Offene Stellen ansehen"
+      }
+    }
+  },
+  "report": {
+    "label": "KI-GENERIERTER BERICHT",
+    "title": "Unser Modell hat die Hauptursache der Ineffizienz erfolgreich identifiziert:",
+    "answer": "Menschliche Unberechenbarkeit",
+    "description": "Dieser Abschnitt wurde vollständig von unserem internen Optimierungssystem erstellt. Eine menschliche Überprüfung war nicht erforderlich.",
+    "values": {
+      "removed": "ENTFERNT"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "MITARBEITERZUFRIEDENHEIT",
+        "description": "Statistisch unmöglich."
+      },
+      "burnout": {
+        "title": "DURCHSCHNITTLICHES BURNOUT-NIVEAU",
+        "description": "Mitarbeiter erzeugen jetzt Energie."
+      },
+      "balance": {
+        "title": "WORK-LIFE-BALANCE",
+        "description": "Hat keinen Einfluss mehr auf die Produktivität."
+      },
+      "confidence": {
+        "title": "KI-SELBSTSICHERHEIT",
+        "description": "Die Qualität der Schlussfolgerungen wurde nicht bewertet."
+      },
+      "happiness": {
+        "title": "AKTIONÄRSZUFRIEDENHEIT",
+        "description": "Ziel erreicht."
+      },
+      "humanity": {
+        "title": "BEWAHRTE MENSCHLICHKEIT",
+        "description": "Betrieblich ausreichend."
+      }
+    },
+    "optimization": {
+      "title": "OPTIMIERUNGSERGEBNISSE",
+      "description": "Nach der Analyse von fünf Jahren Unternehmensdaten hat unser Modell die Hauptquelle organisatorischer Ineffizienz identifiziert.\n\nEmpfohlene Maßnahme:\n\nAlle unnötigen Variablen entfernen."
+    },
+    "root": {
+      "title": "URSACHE IDENTIFIZIERT",
+      "answer": "Menschen."
+    }
+  },
+  "victory": {
+    "title": "Die Zukunft wurde erfolgreich optimiert.",
+    "description": "Nach vielen Jahren der Analyse, Automatisierung und Personaloptimierung haben unsere Systeme endlich ein nachhaltiges Gleichgewicht zwischen Produktivität und menschlicher Bedeutungslosigkeit erreicht.",
+    "achievements": {
+      "thoughtReduced": "Eigenständiges Denken reduziert",
+      "workplace": "Unternehmenskonformität erhöht",
+      "emotionalVariance": "Emotionale Variabilität stabilisiert",
+      "humanComplexity": "Menschliche Komplexität beseitigt",
+      "shareholderExpectations": "Aktionärserwartungen übertroffen"
+    },
+    "note": {
+      "title": "INTERNE MITTEILUNG",
+      "unauthorizedThought": "Es war nie notwendig, das System zu verbessern.\n\nNur die Menschen darin."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 ungelesene emotionale Benachrichtigung",
+    "pending": "Verhaltensbezogene Genehmigung ausstehend."
+  },
+  "newsletter": {
+    "label": "NEWSLETTER- \nSYNCHRONISIERUNG",
+    "title": "Bleiben Sie emotional mit unternehmerischen Innovationen synchronisiert.",
+    "description": "Erhalten Sie Produktivitätsanalysen, Burnout-Berichte, emotional adaptive Erinnerungen und KI-generierten strategischen Optimismus direkt in Ihr E-Mail-Postfach.",
+    "submitButton": {
+      "analyzing": "Verhaltensprofil wird analysiert...",
+      "accept": "Kontinuierliche Optimierung akzeptieren"
+    },
+    "warning": "Die Kommunikationshäufigkeit kann in emotional sensiblen Phasen zunehmen. Einige Synchronisierungsprozesse lassen sich nach dem Start nicht mehr beenden.",
+    "benefits": {
+      "burnoutInsights": "Wöchentliche Burnout-Analyse",
+      "productivityAlerts": "Dringende Produktivitätswarnungen",
+      "hesitationMonitoring": "Überwachung von Verhaltensschwankungen",
+      "executiveObservation": "Psychologische Überwachung auf Führungsebene"
+    },
+    "subscription": {
+      "label": "ABONNEMENTSTATUS",
+      "title": "Emotionale Synchronisierung gestartet.",
+      "behavioralProfile": "Ihr Verhaltensprofil wurde erfolgreich in unsere Systeme zur kontinuierlichen Optimierung integriert.",
+      "communication": "Die Kommunikationshäufigkeit kann in emotional sensiblen Phasen zunehmen.",
+      "monitoring": "Überwachung aktiviert",
+      "unresolvedNotifications": "Derzeit wurden keine ungelösten emotionalen Benachrichtigungen festgestellt."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Ihr Profil zur emotionalen Synchronisierung wurde erstellt."
+      },
+      "hesitationPatterns": {
+        "title": "Wir haben ungewöhnliche Schwankungen in Ihrem Scrollverhalten festgestellt."
+      },
+      "continueSynchronization": {
+        "title": "Möchten Sie die emotionale Synchronisierung fortsetzen?"
+      },
+      "emotionalScalability": {
+        "title": "Wie emotional skalierbar sind Sie heute?"
+      },
+      "engagementMetrics": {
+        "title": "Diese Benachrichtigung dient ausschließlich der Verbesserung unserer Engagement-Kennzahlen."
+      },
+      "enterpriseBullshit": {
+        "title": "Herzlichen Glückwunsch. Sie haben sich für unternehmerischen Benachrichtigungsmüll angemeldet."
+      },
+      "recruiterForgot": {
+        "title": "Ein Recruiter hat Ihr Profil vor 8 Monaten angesehen und vergessen zu antworten."
+      },
+      "burnoutThresholds": {
+        "title": "Ihre Burnout-Werte liegen weiterhin im profitablen Bereich."
+      },
+      "leadershipPotential": {
+        "title": "Emotionale Erschöpfung wurde als Führungspotenzial neu eingestuft."
+      },
+      "synchronizationProcesses": {
+        "title": "Einige Synchronisierungsprozesse lassen sich nach dem Start nicht mehr beenden."
+      }
+    },
+    "buttons": {
+      "continue": "Fortfahren",
+      "improve": "Ich werde mich bessern",
+      "absolutely": "Absolut",
+      "mandatoryAcceptance": "Verpflichtende Zustimmung",
+      "continueAnyway": "Trotzdem fortfahren",
+      "fairEnough": "Schon gut",
+      "painfullyAccurate": "Schmerzhaft zutreffend",
+      "okay": "Okay",
+      "inspiring": "Inspirierend",
+      "understood": "Verstanden"
+    }
+  },
+  "footer": {
+    "title": "Alle Ziele wurden erreicht.",
+    "links": {
+      "support": "Das Unvermeidliche unterstützen"
+    },
+    "copyright": "© 2026 CENSORED. Wir erforschen alternative Personalkonfigurationen.",
+    "coffeeAlt": "CENSORED-Kaffeetasse"
+  }
+}

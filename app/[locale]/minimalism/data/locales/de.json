@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — Struktur statt Überfluss",
+    "description": "Ein minimalistisches Projekt über Struktur, Kontrast, Sinn und die Kunst, alles Überflüssige zu entfernen, um das Wesentliche zu erkennen.",
+    "keywords": "Minimalismus, Struktur, Design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Vorschaubild von Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-Logo",
+    "projectAlt": "Logo des Projekts minimalism",
+    "langSelect": "Sprache wählen"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logo des Projekts Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-Logo"
+    }
+  },
+  "hero": {
+    "title": "Was bleibt, wenn alles Überflüssige wegfällt",
+    "subtitle": "— sogar die Farbtöne?"
+  },
+  "manifesto": {
+    "title": "Entfernen heißt nicht verlieren, sondern das Wesentliche finden.",
+    "blocks": [
+      [
+        "Ohne Farbe.",
+        "Ohne Effekte.",
+        "Ohne Dekor."
+      ],
+      [
+        "Nur Kontrast.",
+        "Nur Struktur.",
+        "Nur Sinn."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Wenn Farbe stirbt, spricht die Struktur.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Balance",
+        "alt": "Quadrat — Balance"
+      },
+      {
+        "key": "circle",
+        "label": "Hierarchie",
+        "alt": "Kreis — Hierarchie"
+      },
+      {
+        "key": "triangle",
+        "label": "Rhythmus",
+        "alt": "Dreieck — Rhythmus"
+      }
+    ],
+    "outro": [
+      "Design, bis auf die Knochen entblößt —",
+      "um zu sehen, ob es noch atmet."
+    ]
+  },
+  "interpretation": {
+    "title": "Entferne alles. Was bleibt, ist Wahrheit.",
+    "lines": [
+      "Hier gibt es keinen verborgenen Sinn.",
+      "",
+      "Struktur ist keine Erklärung.",
+      "Struktur ist eine Bedingung.",
+      "",
+      "Balance ist kein Quadrat.",
+      "Hierarchie ist kein Kreis.",
+      "Rhythmus ist kein Dreieck.",
+      "",
+      "Der Sinn liegt nicht in der Form.",
+      "",
+      "Die Struktur schweigt.",
+      "Du sprichst."
+    ]
+  },
+  "negation": {
+    "title": "Das ist kein Stil"
+  },
+  "conclusion": {
+    "title": "Es ist eine Fähigkeit.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Dreieck"
+      },
+      {
+        "key": "square",
+        "alt": "Quadrat"
+      },
+      {
+        "key": "circle",
+        "alt": "Kreis"
+      }
+    ],
+    "boasting": [
+      "Wenn du aus dem Nichts Sinn schaffen kannst,",
+      "kannst du ihn aus allem schaffen."
+    ],
+    "octahedronAlt": "Oktaeder"
+  },
+  "footer": {
+    "title": "Das genügt.",
+    "links": {
+      "support": "Einfachheit unterstützen"
+    },
+    "copyright": "© 2026 Minimalism. Mit Respekt vor dem Minimalismus geschaffen.",
+    "coffeeAlt": "Kaffeetasse Minimalism"
+  }
+}

@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Optimizacija osoblja uz pomoć veštačke inteligencije",
+    "description": "Povećajte efikasnost svoje organizacije pomoću bihevioralne analitike, emocionalne skalabilnosti i inteligentne automatizacije.",
+    "keywords": "veštačka inteligencija, optimizacija osoblja, produktivnost zaposlenih, bihevioralna analitika, emocionalna efikasnost, automatizacija, korporativno upravljanje, optimizacija zaposlenih, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logotip kotarsis",
+    "projectAlt": "logotip projekta Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logotip projekta Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logotip kotarsis",
+      "langSelect": "Izaberite jezik"
+    }
+  },
+  "hero": {
+    "title": "Eliminišite \n ljudski faktor. \nZauvek.",
+    "description": "CENSORED analizira zaposlene, predviđa odstupanja u ponašanju i postepeno zamenjuje ljudske odluke prediktivnim sistemom upravljanja.",
+    "cards": {
+      "1": {
+        "title": "Predvidljivost je bolja od slobode."
+      },
+      "2": {
+        "title": "Efikasnost je bolja od ličnosti."
+      },
+      "3": {
+        "title": "Algoritam je bolji od čoveka."
+      }
+    },
+    "conclusion": "Nakon uvođenja sistema CENSORED uspešno smo zamenili četiri tima senior programera."
+  },
+  "trust": {
+    "label": "POVERENJE ŠIROM SVETA",
+    "title": "Moderne kompanije širom sveta imaju poverenja u nas",
+    "description": "CENSORED pomaže organizacijama da povećaju produktivnost, automatizuju upravljanje osobljem i smanje ljudsku nepredvidljivost.",
+    "cards": {
+      "1": "Veća usklađenost zaposlenih sa zahtevima",
+      "2": "Smanjenje emocionalnih rasprava",
+      "3": "Optimizovani profili zaposlenih",
+      "4": "Uspešno zamenjeni timovi senior programera"
+    }
+  },
+  "features": {
+    "label": "MOGUĆNOSTI PLATFORME",
+    "title": "Napravljeno za skalabilnu optimizaciju osoblja",
+    "description": "CENSORED objedinjuje veštačku inteligenciju, bihevioralnu analizu i prediktivne sisteme upravljanja radi povećanja efikasnosti modernih organizacija.",
+    "cards": {
+      "1": {
+        "title": "Predviđanje sagorevanja na poslu",
+        "description": "Otkriva emocionalnu iscrpljenost pre nego što odlazak zaposlenog utiče na kvartalne pokazatelje."
+      },
+      "2": {
+        "title": "Sažimanje sastanaka uz pomoć VI",
+        "description": "Skraćuje trosatne sastanke na emocionalno efikasnu tišinu."
+      },
+      "3": {
+        "title": "Rešavanje sukoba među dizajnerima",
+        "description": "Automatski prebacuje odgovornost na frontend programere."
+      }
+    }
+  },
+  "hiw": {
+    "label": "KAKO FUNKCIONIŠE",
+    "title": "Besprekorna optimizacija osoblja uz pomoć veštačke inteligencije.",
+    "description": "CENSORED analizira ponašanje zaposlenih, predviđa emocionalnu neefikasnost i automatizuje upravljanje produktivnošću u modernim organizacijama.",
+    "steps": {
+      "1": {
+        "title": "Otpremite podatke o zaposlenima",
+        "description": "Uvezite bihevioralne metrike, obrasce komunikacije i pokazatelje produktivnosti."
+      },
+      "2": {
+        "title": "Emocionalna analiza pomoću VI",
+        "description": "CENSORED automatski otkriva emocionalnu nestabilnost i probleme u saradnji."
+      },
+      "3": {
+        "title": "Proces optimizacije",
+        "description": "Platforma reorganizuje radne procese radi maksimalne operativne stabilnosti."
+      },
+      "4": {
+        "title": "Automatizovano upravljanje",
+        "description": "Ljudski nadzor postaje finansijski neopravdan."
+      }
+    }
+  },
+  "careers": {
+    "label": "KARIJERA",
+    "title": "Gradite budućnost optimizacije osoblja.",
+    "description": "Pridružite se timu koji brzo raste i fokusiran je na skalabilnu saradnju, emocionalnu efikasnost i produktivnost pod upravljanjem veštačke inteligencije.",
+    "benefits": {
+      "1": {
+        "title": "Fleksibilno radno vreme",
+        "description": "Radite kad god poželite. Po mogućstvu uvek."
+      },
+      "2": {
+        "title": "Zdrava korporativna kultura",
+        "description": "Emocionalna nestabilnost razmatra se tokom kvartalnih procena radnog učinka."
+      },
+      "3": {
+        "title": "Brzo napredovanje u karijeri",
+        "description": "Brzina napredovanja zavisi od metrika percepcije rukovodstva."
+      },
+      "4": {
+        "title": "Konkurentna naknada",
+        "description": "Naknada ostaje emocionalno konkurentna u trenutnim tržišnim uslovima."
+      }
+    },
+    "vacancy": {
+      "label": "OTVORENA POZICIJA",
+      "title": "Junior Frontend Developer",
+      "description": "Pridružite se našem dinamičnom proizvodnom okruženju i pomozite da redefinišemo emocionalno skalabilno korisničko iskustvo za korporativne sisteme veštačke inteligencije."
+    },
+    "requirements": {
+      "title": "USLOVI",
+      "list": {
+        "years": "4+ godine komercijalnog iskustva sa Reactom",
+        "passion": "Iskrena ljubav prema okruženju koje se brzo menja",
+        "mindset": "Emocionalno otporan način razmišljanja",
+        "shifting": "Sposobnost rada u uslovima očekivanja koja se stalno menjaju",
+        "burnout": "Spremnost da sagorevanje na poslu nazivate profesionalnim razvojem"
+      }
+    },
+    "applicationFlow": {
+      "title": "PROCES SELEKCIJE",
+      "description": "Prosečno trajanje razgovora za posao: 4–7 emocionalno adaptivnih faza.",
+      "button": "Započnite svoj karijerni put",
+      "response": "Procenjeno vreme odgovora: od 2 do 14 poslovnih meseci."
+    },
+    "form": {
+      "title": "FORMULAR ZA PRIJAVU",
+      "candidate": "Procena kandidata",
+      "reading": "Zaista čitamo sve vaše dosadne poruke kako bismo utvrdili da li odgovarate našem timu.",
+      "fullName": "Ime i prezime",
+      "optimazedIdentity": "Optimizovana ličnost",
+      "believableResponse": "Molimo vas da pružite uverljiv odgovor zasnovan na svojoj strasti.",
+      "workWithUs": "Zašto želite da radite sa nama?",
+      "button": "Pošaljite prijavu"
+    },
+    "status": {
+      "title": "STATUS PRIJAVE",
+      "emotionalCompability": "Analiza emocionalne kompatibilnosti...",
+      "ourAi": "Naši sistemi veštačke inteligencije procenjuju vašu psihološku usklađenost sa korporativnim okruženjem koje se brzo menja."
+    },
+    "final": {
+      "title": "KONAČNA ODLUKA",
+      "emotionalSynchronization": "Procenjeni nivo emocionalne sinhronizacije:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Biografija je otpremljena",
+      "aiParsed": "VI je obradila vašu prijavu",
+      "recruiterOpened": "Regruter je otvorio vaš profil",
+      "enthusiasmScore": "Formiran je indeks entuzijazma",
+      "emotionalReview": "Prijava je poslata na emocionalnu proveru",
+      "teamLead": "Vođa tima zatražio je procenu kulturne usklađenosti",
+      "crossDepartment": "Pokrenuto je međusektorsko usaglašavanje",
+      "salaryExpectations": "Očekivanja u vezi sa platom izazvala su raspravu",
+      "recruitmentPriorities": "Prioriteti zapošljavanja privremeno su se promenili",
+      "holdingPhase": "Prijava je prebačena u fazu strateškog čekanja"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Regruter se vratio sa pauze za kafu",
+      "departmentShifted": "Prioriteti odeljenja neočekivano su se promenili",
+      "applicationEntered": "Vaša prijava prešla je u režim pasivnog razmatranja",
+      "meeting": "Zakazan je sastanak radi razmatranja vaše prijave",
+      "globalMarket": "Globalna tržišna neizvesnost uticala je na tempo zapošljavanja"
+    },
+    "finalResults": {
+      "applicationPromising": "Vaša prijava i dalje obećava. Dodatni koraci za sada nisu planirani.",
+      "internalCandidate": "Interni kandidat neočekivano je pokazao viši nivo kulturne usklađenosti.",
+      "profileDistributed": "Vaš profil je uspešno prosleđen našim HR partnerima.",
+      "recruitmentActivity": "Aktivnosti zapošljavanja neprimetno su prestale.",
+      "aiPredicted": "VI je predvidela nedovoljnu dugoročnu emocionalnu skalabilnost."
+    }
+  },
+  "pricing": {
+    "label": "CENOVNI PAKETI",
+    "title": "Izaberite željenu strategiju automatizacije osoblja.",
+    "description": "Povećajte emocionalnu efikasnost svoje organizacije uz fleksibilne planove upravljanja zasnovane na veštačkoj inteligenciji.",
+    "plans": {
+      "month": "mesec",
+      "custom": "PO MERI",
+      "button": "Započnite optimizaciju",
+      "popular": "NAJ- \nPOPULARNIJI",
+      "starter": {
+        "title": "Starter",
+        "description": "Zamenite jednog emocionalno nestabilnog menadžera.",
+        "features": {
+          "tracking": "Osnovno praćenje produktivnosti",
+          "burnout": "Nedeljna analiza sagorevanja na poslu",
+          "summaries": "Izveštaji o efikasnosti koje generiše VI",
+          "limitedSync": "Ograničena emocionalna sinhronizacija"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Idealno za skaliranje korporativne anksioznosti.",
+        "features": {
+          "monitoring": "Napredni nadzor osoblja",
+          "moralePrediction": "Predviđanje morala u realnom vremenu",
+          "aiNotifications": "Pasivno-agresivna obaveštenja od VI",
+          "departmentSync": "Sinhronizacija odeljenja",
+          "productivity": "Hitne intervencije u produktivnost"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Potpun spektar bihevioralne optimizacije.",
+        "features": {
+          "replacement": "Zamena ličnosti rukovodioca",
+          "prevention": "Prediktivno sprečavanje odlazaka zaposlenih",
+          "adaptiveSystems": "Emocionalno adaptivni KPI sistemi",
+          "internalRestructuring": "Interno restrukturiranje pod upravljanjem VI",
+          "scalability": "Neograničena psihološka skalabilnost"
+        }
+      }
+    },
+    "modal": {
+      "label": "KUPOVINA ENTERPRISE PAKETA",
+      "title": "Kupovina Enterprise licence",
+      "description": "Nažalost, kupovina trenutno nije moguća. \nStručnjak odgovoran za integraciju platnog sistema pokazao je nedovoljan nivo emocionalne kompatibilnosti sa korporativnom kulturom.\nNakon uspešne optimizacije nismo uspeli da pronađemo programera kojeg bi naš sistem za procenu kandidata odobrio.\nNastavljamo potragu. \nHvala na strpljenju.\n",
+      "status": "STATUS",
+      "lookingFor": "Tražimo Frontend programera",
+      "problem": "Poslednji kandidat pokazao je znake samostalnog razmišljanja.",
+      "aboutRole": "Ako umete da povezujete obrađivače događaja i spremni ste da se odreknete emocionalne nezavisnosti, pogledajte naše otvorene pozicije.",
+      "buttons": {
+        "close": "Zatvori",
+        "goToVacancy": "Pogledajte otvorene pozicije"
+      }
+    }
+  },
+  "report": {
+    "label": "IZVEŠTAJ KOJI JE GENERISALA VI",
+    "title": "Naš model je uspešno identifikovao glavni uzrok neefikasnosti:",
+    "answer": "Ljudska nepredvidljivost",
+    "description": "Ovaj odeljak je u potpunosti kreirao naš interni sistem za optimizaciju. Ljudska provera nije bila potrebna.",
+    "values": {
+      "removed": "UKLONJENO"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "ZADOVOLJSTVO ZAPOSLENIH",
+        "description": "Statistički nemoguće."
+      },
+      "burnout": {
+        "title": "PROSEČAN NIVO SAGOREVANJA",
+        "description": "Zaposleni sada proizvode energiju."
+      },
+      "balance": {
+        "title": "RAVNOTEŽA IZMEĐU POSLA I ŽIVOTA",
+        "description": "Više ne utiče na produktivnost."
+      },
+      "confidence": {
+        "title": "SAMOUVERENOST VI",
+        "description": "Kvalitet zaključivanja nije procenjivan."
+      },
+      "happiness": {
+        "title": "SREĆA AKCIONARA",
+        "description": "Cilj je postignut."
+      },
+      "humanity": {
+        "title": "OČUVANA LJUDSKOST",
+        "description": "Operativno dovoljna."
+      }
+    },
+    "optimization": {
+      "title": "REZULTATI OPTIMIZACIJE",
+      "description": "Nakon analize pet godina korporativnih podataka, naš model je identifikovao glavni izvor organizacione neefikasnosti.\n\nPreporučena radnja:\n\nUkloniti sve nepotrebne promenljive."
+    },
+    "root": {
+      "title": "UZROK JE OTKRIVEN",
+      "answer": "Ljudi."
+    }
+  },
+  "victory": {
+    "title": "Budućnost je uspešno optimizovana.",
+    "description": "Nakon mnogo godina analize, automatizacije i optimizacije osoblja, naši sistemi su konačno postigli održivu ravnotežu između produktivnosti i ljudske beznačajnosti.",
+    "achievements": {
+      "thoughtReduced": "Nezavisno razmišljanje smanjeno",
+      "workplace": "Korporativni konformizam povećan",
+      "emotionalVariance": "Emocionalna varijabilnost stabilizovana",
+      "humanComplexity": "Ljudska složenost eliminisana",
+      "shareholderExpectations": "Očekivanja akcionara premašena"
+    },
+    "note": {
+      "title": "INTERNA BELEŠKA",
+      "unauthorizedThought": "Nikada nije bilo potrebe da poboljšavamo sistem.\n\nSamo ljude unutar njega."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 nepročitano emocionalno obaveštenje",
+    "pending": "Čeka se bihevioralno odobrenje."
+  },
+  "newsletter": {
+    "label": "SINHRONIZACIJA \nBILTENA",
+    "title": "Ostanite emocionalno sinhronizovani sa korporativnim inovacijama.",
+    "description": "Primajte analize produktivnosti, izveštaje o sagorevanju na poslu, emocionalno adaptivne podsetnike i strateški optimizam koji generiše VI direktno u svoje elektronsko sanduče.",
+    "submitButton": {
+      "analyzing": "Analiza bihevioralnog profila...",
+      "accept": "Prihvatite kontinuiranu optimizaciju"
+    },
+    "warning": "Učestalost komunikacije može se povećati tokom emocionalno osetljivih perioda. Neke procese sinhronizacije nije moguće zaustaviti nakon pokretanja.",
+    "benefits": {
+      "burnoutInsights": "Nedeljna analiza sagorevanja na poslu",
+      "productivityAlerts": "Hitna obaveštenja o produktivnosti",
+      "hesitationMonitoring": "Praćenje kolebanja u ponašanju",
+      "executiveObservation": "Psihološki nadzor na nivou rukovodstva"
+    },
+    "subscription": {
+      "label": "STATUS PRETPLATE",
+      "title": "Emocionalna sinhronizacija je pokrenuta.",
+      "behavioralProfile": "Vaš bihevioralni profil uspešno je integrisan u naše sisteme kontinuirane optimizacije.",
+      "communication": "Učestalost komunikacije može se povećati tokom emocionalno osetljivih perioda.",
+      "monitoring": "Praćenje je aktivirano",
+      "unresolvedNotifications": "Trenutno nisu otkrivena nerešena emocionalna obaveštenja."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Vaš profil emocionalne sinhronizacije je kreiran."
+      },
+      "hesitationPatterns": {
+        "title": "Primетili smo neobična kolebanja u vašem ponašanju tokom pomeranja stranice."
+      },
+      "continueSynchronization": {
+        "title": "Želite li da nastavite emocionalnu sinhronizaciju?"
+      },
+      "emotionalScalability": {
+        "title": "Koliko ste danas emocionalno skalabilni?"
+      },
+      "engagementMetrics": {
+        "title": "Ovo obaveštenje postoji isključivo radi poboljšanja metrika angažovanosti."
+      },
+      "enterpriseBullshit": {
+        "title": "Čestitamo. Pretplatili ste se na korporativno smeće u obliku obaveštenja."
+      },
+      "recruiterForgot": {
+        "title": "Regruter je pregledao vaš profil pre 8 meseci i zaboravio da odgovori."
+      },
+      "burnoutThresholds": {
+        "title": "Vaši pokazatelji sagorevanja na poslu ostaju u granicama profitabilnih vrednosti."
+      },
+      "leadershipPotential": {
+        "title": "Emocionalna iscrpljenost je prekvalifikovana u liderski potencijal."
+      },
+      "synchronizationProcesses": {
+        "title": "Neke procese sinhronizacije nije moguće zaustaviti nakon pokretanja."
+      }
+    },
+    "buttons": {
+      "continue": "Nastavi",
+      "improve": "Popraviću se",
+      "absolutely": "Apsolutno",
+      "mandatoryAcceptance": "Obavezni pristanak",
+      "continueAnyway": "Svejedno nastavi",
+      "fairEnough": "Pošteno",
+      "painfullyAccurate": "Bolno tačno",
+      "okay": "U redu",
+      "inspiring": "Inspirativno",
+      "understood": "Razumem"
+    }
+  },
+  "footer": {
+    "title": "Svi ciljevi su postignuti.",
+    "links": {
+      "support": "Podržite neizbežno"
+    },
+    "copyright": "© 2026 CENSORED. Istražujemo alternativne konfiguracije radne snage.",
+    "coffeeAlt": "Šolja kafe CENSORED"
+  }
+}

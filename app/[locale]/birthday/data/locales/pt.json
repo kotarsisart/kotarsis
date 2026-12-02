@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — crie um cartão de aniversário!",
+    "description": "Um lugar onde você pode criar um cartão de aniversário para alguém especial e desejar um feliz aniversário!",
+    "keywords": "aniversário, parabéns, cartão de aniversário, comemoração, presente, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Imagem de prévia do Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logo do kotarsis",
+    "projectAlt": "Logo do projeto Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logo do projeto Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo do kotarsis",
+      "langSelect": "Selecione um idioma"
+    }
+  },
+  "input": {
+    "title": "Quem você quer parabenizar?",
+    "name": "Nome (ou apelido)",
+    "from": "De quem",
+    "birthday": "Data de nascimento",
+    "age": "Idade",
+    "message": "Mensagem",
+    "submit": "Criar mensagem de aniversário",
+    "resultTitle": "Seu link está pronto!",
+    "copy": "Copiar",
+    "preview": "Prévia",
+    "error": {
+      "failAlt": "Ícone de aviso",
+      "invalidAge": "Por favor, informe uma idade válida",
+      "required": "Informe a idade ou a data de nascimento"
+    }
+  },
+  "hero": {
+    "title": "Feliz aniversário!",
+    "subtitle": "Esta mensagem de aniversário foi feita especialmente para você 🎂",
+    "from": "{{name}} deseja um feliz aniversário para você",
+    "messageTitle": "{{name}} quer dizer algo para você:",
+    "defaultFrom": "Alguém especial",
+    "defaultMessage": "Desejo tudo de melhor para você!",
+    "altCelebratingIcon": "Ícone de comemoração"
+  },
+  "facts": {
+    "title": "Aliás, caso você tenha curiosidade:",
+    "liveAlready": "Você já viveu",
+    "days": "dias",
+    "hoursApprox": "Isso equivale a aproximadamente",
+    "hours": "horas",
+    "heartbeats": "Seu coração já bateu",
+    "beats": "vezes",
+    "populationBorn": "Desde que você nasceu, vieram ao mundo",
+    "people": "pessoas",
+    "stage": "Você está atualmente na fase da",
+    "stages": {
+      "childhood": "infância",
+      "teen": "adolescência",
+      "youth": "juventude",
+      "maturity": "maturidade",
+      "experience": "experiência"
+    },
+    "outro": {
+      "line1": "E isso é só o começo,",
+      "line2": "ainda há muitos anos pela frente"
+    },
+    "altBirthdayStar": "Estrela de aniversário"
+  },
+  "footer": {
+    "title": "Feliz aniversário!",
+    "links": {
+      "support": "Apoie momentos como este"
+    },
+    "copyright": "© 2026 Birthday Capsule. Você é muito mais do que apenas uma data.",
+    "coffeeAlt": "Xícara de café do Birthday Capsule"
+  }
+}

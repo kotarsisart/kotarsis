@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 razões para amar ruivos",
+    "description": "1000 razões. De bruxas e fogo a cobertores e momentos fofos. Um manifesto linear sobre ruivos e por que é impossível ignorá-los.",
+    "keywords": "ruiva, cabelo ruivo, 1000 razões, manifesto, amor, ruivos, raridade, personalidade, calor, outono, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Imagem de prévia do Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo do kotarsis",
+    "projectAlt": "logo do projeto redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo do projeto Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo do kotarsis",
+      "langSelect": "Escolha o idioma"
+    }
+  },
+  "hero": {
+    "title": "1000\nRazões para amar ruivos"
+  },
+  "reasons": {
+    "hint": "Você já me convenceu."
+  },
+  "footer": {
+    "title": "Amem uns aos outros.",
+    "links": {
+      "support": "Apoie o amor"
+    },
+    "copyright": "© 2026 Redheart. Feito com amor pelos ruivos.",
+    "coffeeAlt": "Xícara de café Redheart"
+  }
+}

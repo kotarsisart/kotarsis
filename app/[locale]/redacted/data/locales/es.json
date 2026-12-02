@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Redacted — Este error no tiene arreglo",
+    "description": "Una experiencia digital sobre perder el control. Pulsa más fuerte. Haz clic más rápido. Inténtalo otra vez. Redacted explora el caos tras un fallo del sistema.",
+    "keywords": "redacted, error, aceptación, negación, ira, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Vista previa de Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo de kotarsis",
+    "projectAlt": "logo del proyecto Redacted"
+  },
+  "entry": {
+    "title": "Ups, algo ha salido mal.",
+    "subline": "Esto debía empezar de otro modo.",
+    "paragraph": "Pero ya que estás aquí, quizá puedas ayudar a arreglarlo.",
+    "button": "Continuar"
+  },
+  "contrast": {
+    "title": "La página se ve mal",
+    "text": "Intenta corregir el contraste",
+    "button": "Siguiente"
+  },
+  "focus": {
+    "title": "Ups. Nuestro botón main desapareció",
+    "subline": "Elige cuál lo sustituirá",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Todo bajo control",
+    "hint": "MANTÉN LA REALIDAD",
+    "subHint": "(pulsa y mantén)"
+  },
+  "ship": {
+    "text": "Así vale",
+    "cupHintAlt": "posición objetivo",
+    "cupMoveAlt": "taza móvil"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "Logo del proyecto Redacted",
+      "kotarsisAlt": "logo de kotarsis",
+      "languageIconAlt": "Elegir idioma"
+    }
+  },
+  "hero": {
+    "projectAlt": "Símbolo del proyecto Redacted",
+    "title": "Redacted?",
+    "subline": "Fallo previsto.",
+    "button": {
+      "default": "aceptar",
+      "hover": "¿aceptar?",
+      "accepted": "aceptado"
+    },
+    "errors": [
+      "UN ERROR NO ES UN FRACASO",
+      "UN ERROR ES INFORMACIÓN",
+      "UN ERROR ES UN PASO"
+    ]
+  },
+  "denial": {
+    "title": "Todo está bien",
+    "checks": [
+      {
+        "id": "system",
+        "title": "revisión del sistema",
+        "result": "El sistema funciona"
+      },
+      {
+        "id": "issues",
+        "title": "revisión de fallos",
+        "result": "No se detectaron problemas críticos"
+      },
+      {
+        "id": "loading",
+        "title": "revisión de carga",
+        "result": "La carga es estable"
+      }
+    ],
+    "outro": "Todas las pruebas superadas.\n(1 advertencia ignorada)"
+  },
+  "anger": {
+    "title": "TOMA EL CONTROL",
+    "subline": "Arréglalo todo. Sabes cómo hacerlo.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "¡ARRÉGLALO YA!",
+      "second": "Todo está bien",
+      "third": "¿Y de qué sirve?",
+      "fourth": "Esto no es arreglarlo.\nEs ira."
+    }
+  },
+  "bargaining": {
+    "title": "Casi funciona",
+    "subline": "¿Y si hubiera una forma segura?",
+    "select": "Elige lo que pueda ayudar.",
+    "press": "Pulsa apply si crees que cambiará algo.",
+    "button": "apply changes",
+    "loading": "Aplicando opciones seleccionadas…",
+    "processing": "procesando…",
+    "options": {
+      "enableFallback": "activar fallback",
+      "reduceLoad": "reducir la carga",
+      "safeMode": "modo seguro",
+      "retryGently": "reintentar con cuidado"
+    },
+    "altCheck": "indicador de selección"
+  },
+  "overflow": {
+    "title": [
+      "¿De verdad hace falta siempre",
+      "tenerlo todo bajo control?"
+    ],
+    "square": "Deseamos tanto ser perfectos.",
+    "triangle": [
+      "Nos encogemos,",
+      "todo lo posible,",
+      "incluso si",
+      "es incómodo",
+      "˚"
+    ],
+    "triangleAlt": "triángulo",
+    "circle": [
+      "Pero ¿no podemos a veces",
+      "salir de los límites?"
+    ]
+  },
+  "depression": {
+    "title": "Sin respuesta",
+    "text1": "sin respuesta",
+    "text2": "no tienes que esperar",
+    "text3": "todo sigue igual",
+    "text4": "esto no cambia nada",
+    "text5": "esto no importa",
+    "text6": "ninguna diferencia",
+    "text7": "esto no lleva a nada",
+    "text8": "nada cambia",
+    "text9": "sin efecto",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Sigue funcionando",
+    "factsLeft": [
+      "Es aceptable",
+      "Todavía funciona"
+    ],
+    "factsRight": [
+      "Quedan algunos errores",
+      "No se requieren más acciones"
+    ],
+    "note": [
+      "Este proyecto falló más de una vez.",
+      "No funcionó según lo previsto.",
+      "Ese era el sentido."
+    ],
+    "conclusion": {
+      "crossed": "Arreglar no es eliminar.",
+      "underline": "Arreglar es integrar."
+    },
+    "restart": "Siempre puedes volver al principio. Nada es definitivo"
+  },
+  "footer": {
+    "title": "Fin del informe.",
+    "links": {
+      "support": "Apoyar la imperfección"
+    },
+    "copyright": "© 2026 Redacted. Creado en torno a un error.",
+    "coffeeAlt": "taza de Redacted"
+  }
+}

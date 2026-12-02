@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Redacted — Eroarea asta nu se repară",
+    "description": "O experiență digitală despre pierderea controlului. Apasă mai tare. Dă clic mai repede. Încearcă din nou. Redacted explorează haosul ascuns în spatele unei erori de sistem.",
+    "keywords": "redacted, eroare, acceptare, negare, furie, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Imagine de previzualizare Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "sigla kotarsis",
+    "projectAlt": "sigla proiectului Redacted"
+  },
+  "entry": {
+    "title": "Ups, ceva nu a mers bine.",
+    "subline": "Trebuia să înceapă altfel.",
+    "paragraph": "Dar dacă tot ești aici, poate ne ajuți să reparăm asta.",
+    "button": "Continuă"
+  },
+  "contrast": {
+    "title": "Pagina arată greșit",
+    "text": "Încearcă să corectezi contrastul",
+    "button": "Mai departe"
+  },
+  "focus": {
+    "title": "Ups. Butonul nostru main a dispărut",
+    "subline": "Alege ce îl va înlocui",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Totul sub control",
+    "hint": "ȚINE REALITATEA",
+    "subHint": "(apasă și ține apăsat)"
+  },
+  "ship": {
+    "text": "Merge și așa",
+    "cupHintAlt": "poziția țintă",
+    "cupMoveAlt": "ceașcă mobilă"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "Sigla proiectului Redacted",
+      "kotarsisAlt": "sigla kotarsis",
+      "languageIconAlt": "Alege limba"
+    }
+  },
+  "hero": {
+    "projectAlt": "Simbolul proiectului Redacted",
+    "title": "Redacted?",
+    "subline": "Eșec așteptat.",
+    "button": {
+      "default": "acceptă",
+      "hover": "acceptă?",
+      "accepted": "acceptat"
+    },
+    "errors": [
+      "EROAREA NU E UN EȘEC",
+      "EROAREA E INFORMAȚIE",
+      "EROAREA E UN PAS"
+    ]
+  },
+  "denial": {
+    "title": "Totul e în regulă",
+    "checks": [
+      {
+        "id": "system",
+        "title": "verificarea sistemului",
+        "result": "Sistemul funcționează"
+      },
+      {
+        "id": "issues",
+        "title": "verificarea erorilor",
+        "result": "Nu s-au găsit probleme critice"
+      },
+      {
+        "id": "loading",
+        "title": "verificarea încărcării",
+        "result": "Încărcare stabilă"
+      }
+    ],
+    "outro": "Toate verificările au trecut.\n(1 avertisment ignorat)"
+  },
+  "anger": {
+    "title": "PREIA CONTROLUL",
+    "subline": "Repară totul. Doar știi cum.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "REPARĂ ACUM!",
+      "second": "Totul e în regulă",
+      "third": "Și la ce ajută?",
+      "fourth": "Asta nu e o reparație.\nE furie."
+    }
+  },
+  "bargaining": {
+    "title": "Aproape funcționează",
+    "subline": "Dar dacă există o cale sigură?",
+    "select": "Alege ce ar putea ajuta.",
+    "press": "Apasă apply dacă crezi că va schimba ceva.",
+    "button": "apply changes",
+    "loading": "Se aplică opțiunile alese…",
+    "processing": "se procesează…",
+    "options": {
+      "enableFallback": "activează fallback",
+      "reduceLoad": "redu încărcarea",
+      "safeMode": "mod de siguranță",
+      "retryGently": "încearcă cu grijă"
+    },
+    "altCheck": "indicator de selecție"
+  },
+  "overflow": {
+    "title": [
+      "Chiar trebuie mereu",
+      "să încercăm să controlăm totul?"
+    ],
+    "square": "Ne dorim atât de mult să fim perfecți.",
+    "triangle": [
+      "Ne comprimăm,",
+      "cât de mult",
+      "putem, chiar dacă",
+      "e incomod",
+      "˚"
+    ],
+    "triangleAlt": "triunghi",
+    "circle": [
+      "Dar oare uneori nu",
+      "putem depăși limitele?"
+    ]
+  },
+  "depression": {
+    "title": "Niciun răspuns",
+    "text1": "niciun răspuns",
+    "text2": "nu trebuie să aștepți",
+    "text3": "tot la fel",
+    "text4": "asta nu schimbă nimic",
+    "text5": "asta nu contează",
+    "text6": "nicio diferență",
+    "text7": "asta nu duce nicăieri",
+    "text8": "nimic nu se schimbă",
+    "text9": "fără efect",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Încă funcționează",
+    "factsLeft": [
+      "Este acceptabil",
+      "Încă funcționează"
+    ],
+    "factsRight": [
+      "Unele erori au rămas",
+      "Nu sunt necesare alte acțiuni"
+    ],
+    "note": [
+      "Proiectul acesta s-a stricat de mai multe ori.",
+      "Nu a mers conform planului.",
+      "Tocmai asta era ideea."
+    ],
+    "conclusion": {
+      "crossed": "A repara nu înseamnă a elimina.",
+      "underline": "A repara înseamnă a integra."
+    },
+    "restart": "Poți reveni oricând la început. Nimic nu e definitiv"
+  },
+  "footer": {
+    "title": "Sfârșitul raportului.",
+    "links": {
+      "support": "Susține imperfecțiunea"
+    },
+    "copyright": "© 2026 Redacted. Creat în jurul unei erori.",
+    "coffeeAlt": "ceașcă Redacted"
+  }
+}

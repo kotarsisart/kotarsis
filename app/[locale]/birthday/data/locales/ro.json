@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — creează o felicitare de ziua de naștere!",
+    "description": "Un loc unde poți crea o felicitare pentru cineva drag și îi poți ura la mulți ani de ziua de naștere!",
+    "keywords": "zi de naștere, felicitare, urări, sărbătoare, cadou, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Imagine de previzualizare pentru Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "Logo-ul kotarsis",
+    "projectAlt": "Logo-ul proiectului Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logo-ul proiectului Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo-ul kotarsis",
+      "langSelect": "Alege limba"
+    }
+  },
+  "input": {
+    "title": "Pe cine vrei să feliciți?",
+    "name": "Nume (sau poreclă)",
+    "from": "Din partea cui",
+    "birthday": "Data nașterii",
+    "age": "Vârstă",
+    "message": "Mesaj",
+    "submit": "Creează felicitarea",
+    "resultTitle": "Linkul tău este gata!",
+    "copy": "Copiază",
+    "preview": "Previzualizare",
+    "error": {
+      "failAlt": "Pictogramă de avertizare",
+      "invalidAge": "Te rugăm să introduci o vârstă validă",
+      "required": "Introdu vârsta sau data nașterii"
+    }
+  },
+  "hero": {
+    "title": "La mulți ani!",
+    "subtitle": "Această felicitare este special pentru tine 🎂",
+    "from": "{{name}} îți urează la mulți ani",
+    "messageTitle": "{{name}} vrea să-ți spună ceva:",
+    "defaultFrom": "Cineva special",
+    "defaultMessage": "Îți doresc tot ce e mai bun!",
+    "altCelebratingIcon": "Pictogramă de sărbătoare"
+  },
+  "facts": {
+    "title": "Apropo, dacă ești curios:",
+    "liveAlready": "Ai trăit deja",
+    "days": "zile",
+    "hoursApprox": "Asta înseamnă aproximativ",
+    "hours": "ore",
+    "heartbeats": "Inima ta a bătut de",
+    "beats": "ori",
+    "populationBorn": "De când te-ai născut, au venit pe lume",
+    "people": "de oameni",
+    "stage": "Acum te afli în etapa de",
+    "stages": {
+      "childhood": "copilărie",
+      "teen": "adolescență",
+      "youth": "tinerețe",
+      "maturity": "maturitate",
+      "experience": "experiență de viață"
+    },
+    "outro": {
+      "line1": "Și acesta este doar începutul,",
+      "line2": "mai ai mulți ani frumoși înainte"
+    },
+    "altBirthdayStar": "Stea aniversară"
+  },
+  "footer": {
+    "title": "La mulți ani!",
+    "links": {
+      "support": "Susține astfel de momente"
+    },
+    "copyright": "© 2026 Birthday Capsule. Ești mai mult decât o simplă dată.",
+    "coffeeAlt": "Ceașcă de cafea Birthday Capsule"
+  }
+}

@@ -10,6 +10,16 @@ import mk from "./mk.json";
 import sr from "./sr.json";
 import hr from "./hr.json";
 import sl from "./sl.json";
+import de from "./de.json";
+import nl from "./nl.json";
+import nb from "./nb.json";
+import sv from "./sv.json";
+import es from "./es.json";
+import fr from "./fr.json";
+import it from "./it.json";
+import pt from "./pt.json";
+import ro from "./ro.json";
+
 
 export const reasonsMessages = {
   en,
@@ -24,6 +34,15 @@ export const reasonsMessages = {
   sr,
   hr,
   sl,
+  de,
+  nl,
+  nb,
+  sv,
+  es,
+  fr,
+  it,
+  pt,
+  ro,
 } as const;
 
 export type ReasonsLocale = keyof typeof reasonsMessages;

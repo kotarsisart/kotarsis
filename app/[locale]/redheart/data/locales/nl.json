@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 redenen om van roodharigen te houden",
+    "description": "1000 redenen. Van heksen en vuur tot dekens en lieve momenten. Een lineair manifest over roodharigen en waarom je ze niet kunt negeren.",
+    "keywords": "roodharige, rood haar, 1000 redenen, manifest, liefde, roodharigen, zeldzaamheid, karakter, warmte, herfst, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Voorbeeldafbeelding van Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo van kotarsis",
+    "projectAlt": "logo van project redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo van project Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo van kotarsis",
+      "langSelect": "Kies een taal"
+    }
+  },
+  "hero": {
+    "title": "1000\nRedenen om van roodharigen te houden"
+  },
+  "reasons": {
+    "hint": "Je hebt me al overtuigd."
+  },
+  "footer": {
+    "title": "Heb elkaar lief.",
+    "links": {
+      "support": "Steun de liefde"
+    },
+    "copyright": "© 2026 Redheart. Gemaakt met liefde voor roodharigen.",
+    "coffeeAlt": "Kopje koffie van Redheart"
+  }
+}

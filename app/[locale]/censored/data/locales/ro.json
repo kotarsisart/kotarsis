@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Optimizarea personalului cu ajutorul IA",
+    "description": "Creșteți eficiența organizației prin analiză comportamentală, scalabilitate emoțională și automatizare inteligentă.",
+    "keywords": "IA, optimizarea personalului, productivitatea angajaților, analiză comportamentală, eficiență emoțională, automatizare, management corporativ, optimizarea resurselor umane, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "sigla kotarsis",
+    "projectAlt": "sigla proiectului Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Sigla proiectului Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Sigla kotarsis",
+      "langSelect": "Selectați limba"
+    }
+  },
+  "hero": {
+    "title": "Eliminați \n factorul uman. \nPentru totdeauna.",
+    "description": "CENSORED analizează angajații, anticipează abaterile comportamentale și înlocuiește treptat deciziile umane cu un sistem de management predictiv.",
+    "cards": {
+      "1": {
+        "title": "Predictibilitatea este mai bună decât libertatea."
+      },
+      "2": {
+        "title": "Eficiența este mai bună decât personalitatea."
+      },
+      "3": {
+        "title": "Un algoritm este mai bun decât un om."
+      }
+    },
+    "conclusion": "După implementarea CENSORED, am înlocuit cu succes patru echipe de dezvoltatori seniori."
+  },
+  "trust": {
+    "label": "ÎNCREDERE LA NIVEL MONDIAL",
+    "title": "Companiile moderne din întreaga lume au încredere în noi",
+    "description": "CENSORED ajută organizațiile să crească productivitatea, să automatizeze managementul personalului și să reducă imprevizibilitatea umană.",
+    "cards": {
+      "1": "Creșterea conformității angajaților cu cerințele",
+      "2": "Reducerea discuțiilor emoționale",
+      "3": "Profiluri optimizate ale angajaților",
+      "4": "Echipe de dezvoltatori seniori înlocuite cu succes"
+    }
+  },
+  "features": {
+    "label": "FUNCȚIONALITĂȚILE PLATFORMEI",
+    "title": "Creată pentru optimizarea scalabilă a personalului",
+    "description": "CENSORED combină inteligența artificială, analiza comportamentală și sistemele de management predictiv pentru a crește eficiența organizațiilor moderne.",
+    "cards": {
+      "1": {
+        "title": "Predicția epuizării profesionale",
+        "description": "Detectează epuizarea emoțională înainte ca plecarea unui angajat să afecteze indicatorii trimestriali."
+      },
+      "2": {
+        "title": "Comprimarea ședințelor cu ajutorul IA",
+        "description": "Reduce ședințele de trei ore la o tăcere eficientă din punct de vedere emoțional."
+      },
+      "3": {
+        "title": "Soluționarea conflictelor dintre designeri",
+        "description": "Transferă automat responsabilitatea către dezvoltatorii frontend."
+      }
+    }
+  },
+  "hiw": {
+    "label": "CUM FUNCȚIONEAZĂ",
+    "title": "Optimizarea fără întreruperi a personalului cu ajutorul IA.",
+    "description": "CENSORED analizează comportamentul angajaților, anticipează ineficiența emoțională și automatizează managementul productivității în organizațiile moderne.",
+    "steps": {
+      "1": {
+        "title": "Încărcați datele angajaților",
+        "description": "Importați indicatori comportamentali, tipare de comunicare și indicatori de productivitate."
+      },
+      "2": {
+        "title": "Analiză emoțională cu IA",
+        "description": "CENSORED identifică automat instabilitatea emoțională și problemele de colaborare."
+      },
+      "3": {
+        "title": "Fluxul de optimizare",
+        "description": "Platforma reorganizează procesele de lucru pentru o stabilitate operațională maximă."
+      },
+      "4": {
+        "title": "Management automatizat",
+        "description": "Supravegherea umană devine nejustificată din punct de vedere financiar."
+      }
+    }
+  },
+  "careers": {
+    "label": "CARIERE",
+    "title": "Construiți viitorul optimizării personalului.",
+    "description": "Alăturați-vă unei echipe în plină dezvoltare, axată pe colaborare scalabilă, eficiență emoțională și productivitate gestionată de IA.",
+    "benefits": {
+      "1": {
+        "title": "Program de lucru flexibil",
+        "description": "Lucrați oricând doriți. De preferat, tot timpul."
+      },
+      "2": {
+        "title": "Cultură corporativă sănătoasă",
+        "description": "Instabilitatea emoțională este analizată în cadrul evaluărilor trimestriale de performanță."
+      },
+      "3": {
+        "title": "Avansare rapidă în carieră",
+        "description": "Viteza promovării depinde de indicatorii privind percepția conducerii."
+      },
+      "4": {
+        "title": "Remunerație competitivă",
+        "description": "Remunerația rămâne competitivă din punct de vedere emoțional în condițiile actuale ale pieței."
+      }
+    },
+    "vacancy": {
+      "label": "POST DISPONIBIL",
+      "title": "Junior Frontend Developer",
+      "description": "Alăturați-vă mediului nostru dinamic de dezvoltare a produselor și contribuiți la redefinirea unei experiențe de utilizare scalabile emoțional pentru sistemele corporative de IA."
+    },
+    "requirements": {
+      "title": "CERINȚE",
+      "list": {
+        "years": "Peste 4 ani de experiență profesională cu React",
+        "passion": "Pasiune sinceră pentru mediile aflate în continuă schimbare",
+        "mindset": "Mentalitate rezilientă emoțional",
+        "shifting": "Capacitatea de a lucra în condițiile unor așteptări care se schimbă permanent",
+        "burnout": "Disponibilitatea de a numi epuizarea profesională dezvoltare în carieră"
+      }
+    },
+    "applicationFlow": {
+      "title": "PROCESUL DE SELECȚIE",
+      "description": "Durata medie a interviului: 4–7 etape adaptative emoțional.",
+      "button": "Începeți-vă parcursul profesional",
+      "response": "Timp estimat de răspuns: între 2 și 14 luni corporative."
+    },
+    "form": {
+      "title": "FORMULAR DE CANDIDATURĂ",
+      "candidate": "Evaluarea candidatului",
+      "reading": "Chiar citim toate mesajele dumneavoastră plictisitoare pentru a stabili dacă vă potriviți echipei noastre.",
+      "fullName": "Nume complet",
+      "optimazedIdentity": "Personalitate optimizată",
+      "believableResponse": "Vă rugăm să oferiți un răspuns convingător, bazat pe pasiunea dumneavoastră.",
+      "workWithUs": "De ce doriți să lucrați cu noi?",
+      "button": "Trimiteți candidatura"
+    },
+    "status": {
+      "title": "STAREA CANDIDATURII",
+      "emotionalCompability": "Se analizează compatibilitatea emoțională...",
+      "ourAi": "Sistemele noastre de IA evaluează compatibilitatea dumneavoastră psihologică cu un mediu corporativ aflat în continuă schimbare."
+    },
+    "final": {
+      "title": "DECIZIA FINALĂ",
+      "emotionalSynchronization": "Nivelul estimat de sincronizare emoțională:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "CV încărcat",
+      "aiParsed": "IA a procesat candidatura dumneavoastră",
+      "recruiterOpened": "Recrutorul v-a deschis profilul",
+      "enthusiasmScore": "Indicele de entuziasm a fost calculat",
+      "emotionalReview": "Candidatura a fost trimisă pentru evaluare emoțională",
+      "teamLead": "Liderul echipei a solicitat o evaluare a compatibilității culturale",
+      "crossDepartment": "A fost inițiat procesul de coordonare între departamente",
+      "salaryExpectations": "Așteptările salariale au provocat o discuție",
+      "recruitmentPriorities": "Prioritățile de recrutare s-au schimbat temporar",
+      "holdingPhase": "Candidatura a fost transferată în etapa de așteptare strategică"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Recrutorul s-a întors din pauza de cafea",
+      "departmentShifted": "Prioritățile departamentului s-au schimbat în mod neașteptat",
+      "applicationEntered": "Candidatura dumneavoastră a intrat în modul de evaluare pasivă",
+      "meeting": "A fost programată o ședință pentru discutarea candidaturii dumneavoastră",
+      "globalMarket": "Incertitudinea pieței globale a influențat ritmul recrutării"
+    },
+    "finalResults": {
+      "applicationPromising": "Candidatura dumneavoastră rămâne promițătoare. Momentan nu sunt planificate acțiuni suplimentare.",
+      "internalCandidate": "Un candidat intern a demonstrat în mod neașteptat un nivel mai ridicat de compatibilitate culturală.",
+      "profileDistributed": "Profilul dumneavoastră a fost distribuit cu succes partenerilor noștri de resurse umane.",
+      "recruitmentActivity": "Activitatea de recrutare a încetat pe nesimțite.",
+      "aiPredicted": "IA a anticipat o scalabilitate emoțională insuficientă pe termen lung."
+    }
+  },
+  "pricing": {
+    "label": "PREȚURI",
+    "title": "Alegeți strategia preferată de automatizare a personalului.",
+    "description": "Scalați eficiența emoțională a organizației dumneavoastră cu planuri flexibile de management bazate pe IA.",
+    "plans": {
+      "month": "lună",
+      "custom": "PERSONALIZAT",
+      "button": "Începeți optimizarea",
+      "popular": "CEL MAI \nPOPULAR",
+      "starter": {
+        "title": "Starter",
+        "description": "Înlocuiți un manager instabil emoțional.",
+        "features": {
+          "tracking": "Monitorizarea de bază a productivității",
+          "burnout": "Analiză săptămânală a epuizării profesionale",
+          "summaries": "Rapoarte de performanță generate de IA",
+          "limitedSync": "Sincronizare emoțională limitată"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Ideal pentru scalarea anxietății corporative.",
+        "features": {
+          "monitoring": "Monitorizare avansată a personalului",
+          "moralePrediction": "Predicția moralului angajaților în timp real",
+          "aiNotifications": "Notificări pasiv-agresive de la IA",
+          "departmentSync": "Sincronizarea departamentelor",
+          "productivity": "Intervenții de urgență asupra productivității"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Întregul spectru al optimizării comportamentale.",
+        "features": {
+          "replacement": "Înlocuirea personalității manageriale",
+          "prevention": "Prevenirea predictivă a demisiilor",
+          "adaptiveSystems": "Sisteme KPI adaptative emoțional",
+          "internalRestructuring": "Restructurare internă gestionată de IA",
+          "scalability": "Scalabilitate psihologică nelimitată"
+        }
+      }
+    },
+    "modal": {
+      "label": "ACHIZIȚIE ENTERPRISE",
+      "title": "Achiziționarea unei licențe Enterprise",
+      "description": "Din păcate, momentan nu este posibilă finalizarea achiziției. \nSpecialistul responsabil de integrarea sistemului de plăți a demonstrat un nivel insuficient de compatibilitate emoțională cu cultura corporativă.\nDupă optimizarea sa reușită, nu am reușit să găsim un dezvoltator pe care sistemul nostru de evaluare a candidaților să îl aprobe.\nContinuăm căutările. \nVă mulțumim pentru răbdare.\n",
+      "status": "STARE",
+      "lookingFor": "Căutăm un dezvoltator frontend",
+      "problem": "Ultimul candidat a prezentat semne de gândire independentă.",
+      "aboutRole": "Dacă știți să conectați gestionari de evenimente și sunteți dispuși să renunțați la independența emoțională, consultați posturile noastre disponibile.",
+      "buttons": {
+        "close": "Închideți",
+        "goToVacancy": "Vedeți posturile disponibile"
+      }
+    }
+  },
+  "report": {
+    "label": "RAPORT GENERAT DE IA",
+    "title": "Modelul nostru a identificat cu succes principala cauză a ineficienței:",
+    "answer": "Imprevizibilitatea umană",
+    "description": "Această secțiune a fost creată integral de sistemul nostru intern de optimizare. Verificarea umană nu a fost necesară.",
+    "values": {
+      "removed": "ELIMINAT"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "SATISFACȚIA ANGAJAȚILOR",
+        "description": "Imposibil din punct de vedere statistic."
+      },
+      "burnout": {
+        "title": "NIVELUL MEDIU DE EPUIZARE PROFESIONALĂ",
+        "description": "Angajații generează acum energie."
+      },
+      "balance": {
+        "title": "ECHILIBRUL DINTRE VIAȚA PROFESIONALĂ ȘI CEA PERSONALĂ",
+        "description": "Nu mai influențează productivitatea."
+      },
+      "confidence": {
+        "title": "ÎNCREDEREA IA ÎN PROPRIILE CONCLUZII",
+        "description": "Calitatea raționamentului nu a fost evaluată."
+      },
+      "happiness": {
+        "title": "FERICIREA ACȚIONARILOR",
+        "description": "Obiectiv atins."
+      },
+      "humanity": {
+        "title": "UMANITATE PĂSTRATĂ",
+        "description": "Suficientă din punct de vedere operațional."
+      }
+    },
+    "optimization": {
+      "title": "REZULTATELE OPTIMIZĂRII",
+      "description": "După analizarea a cinci ani de date corporative, modelul nostru a identificat principala sursă a ineficienței organizaționale.\n\nAcțiune recomandată:\n\nEliminați toate variabilele inutile."
+    },
+    "root": {
+      "title": "CAUZĂ IDENTIFICATĂ",
+      "answer": "Oamenii."
+    }
+  },
+  "victory": {
+    "title": "Viitorul a fost optimizat cu succes.",
+    "description": "După mulți ani de analiză, automatizare și optimizare a personalului, sistemele noastre au atins în sfârșit un echilibru durabil între productivitate și insignifianța umană.",
+    "achievements": {
+      "thoughtReduced": "Gândirea independentă redusă",
+      "workplace": "Conformismul corporativ crescut",
+      "emotionalVariance": "Variabilitatea emoțională stabilizată",
+      "humanComplexity": "Complexitatea umană eliminată",
+      "shareholderExpectations": "Așteptările acționarilor depășite"
+    },
+    "note": {
+      "title": "NOTĂ INTERNĂ",
+      "unauthorizedThought": "Nu a fost niciodată necesar să îmbunătățim sistemul.\n\nDoar oamenii din interiorul lui."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 notificare emoțională necitită",
+    "pending": "Se așteaptă aprobarea comportamentală."
+  },
+  "newsletter": {
+    "label": "SINCRONIZAREA \nNEWSLETTERULUI",
+    "title": "Rămâneți sincronizați emoțional cu inovațiile corporative.",
+    "description": "Primiți analize de productivitate, rapoarte despre epuizarea profesională, mementouri adaptative emoțional și optimism strategic generat de IA direct în căsuța de e-mail.",
+    "submitButton": {
+      "analyzing": "Se analizează profilul comportamental...",
+      "accept": "Acceptați optimizarea continuă"
+    },
+    "warning": "Frecvența comunicărilor poate crește în perioadele sensibile din punct de vedere emoțional. Unele procese de sincronizare nu pot fi oprite după pornire.",
+    "benefits": {
+      "burnoutInsights": "Analiză săptămânală a epuizării profesionale",
+      "productivityAlerts": "Alerte urgente privind productivitatea",
+      "hesitationMonitoring": "Monitorizarea fluctuațiilor comportamentale",
+      "executiveObservation": "Supraveghere psihologică la nivel de conducere"
+    },
+    "subscription": {
+      "label": "STAREA ABONAMENTULUI",
+      "title": "Sincronizarea emoțională a fost inițiată.",
+      "behavioralProfile": "Profilul dumneavoastră comportamental a fost integrat cu succes în sistemele noastre de optimizare continuă.",
+      "communication": "Frecvența comunicărilor poate crește în perioadele sensibile din punct de vedere emoțional.",
+      "monitoring": "Monitorizare activată",
+      "unresolvedNotifications": "Momentan nu au fost identificate notificări emoționale nerezolvate."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Profilul dumneavoastră de sincronizare emoțională a fost creat."
+      },
+      "hesitationPatterns": {
+        "title": "Am observat fluctuații neobișnuite în comportamentul dumneavoastră la derularea paginii."
+      },
+      "continueSynchronization": {
+        "title": "Doriți să continuați sincronizarea emoțională?"
+      },
+      "emotionalScalability": {
+        "title": "Cât de scalabili sunteți din punct de vedere emoțional astăzi?"
+      },
+      "engagementMetrics": {
+        "title": "Această notificare există exclusiv pentru a îmbunătăți indicatorii noștri de implicare."
+      },
+      "enterpriseBullshit": {
+        "title": "Felicitări. V-ați abonat la gunoi corporativ sub formă de notificări."
+      },
+      "recruiterForgot": {
+        "title": "Un recrutor v-a vizualizat profilul acum 8 luni și a uitat să răspundă."
+      },
+      "burnoutThresholds": {
+        "title": "Indicatorii dumneavoastră de epuizare profesională rămân în limite profitabile."
+      },
+      "leadershipPotential": {
+        "title": "Epuizarea emoțională a fost reclasificată drept potențial de leadership."
+      },
+      "synchronizationProcesses": {
+        "title": "Unele procese de sincronizare nu pot fi oprite după pornire."
+      }
+    },
+    "buttons": {
+      "continue": "Continuați",
+      "improve": "Mă voi îndrepta",
+      "absolutely": "Absolut",
+      "mandatoryAcceptance": "Consimțământ obligatoriu",
+      "continueAnyway": "Continuați oricum",
+      "fairEnough": "Corect",
+      "painfullyAccurate": "Dureros de exact",
+      "okay": "Bine",
+      "inspiring": "Inspirațional",
+      "understood": "Am înțeles"
+    }
+  },
+  "footer": {
+    "title": "Toate obiectivele au fost atinse.",
+    "links": {
+      "support": "Susțineți inevitabilul"
+    },
+    "copyright": "© 2026 CENSORED. Explorăm configurații alternative ale forței de muncă.",
+    "coffeeAlt": "Cană de cafea CENSORED"
+  }
+}

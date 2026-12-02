@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Toda opinião tem um outro lado",
+    "description": "Um projeto filosófico interativo sobre opiniões, opostos e escolhas. Vire os lados, explore diferentes pontos de vista e tente enxergar além do óbvio.",
+    "keywords": "OPINION, opinião, ponto de vista, filosofia, projeto interativo, perspectivas, pessimismo, otimismo, cubo 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Imagem de prévia do OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo do kotarsis",
+    "projectAlt": "logo do projeto OPINION",
+    "langSelect": "Escolha o idioma"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo do projeto OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo do kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "É melhor explorar este projeto\nsem buscar a resposta certa.",
+    "philosophy": "Toda opinião tem um outro lado.\nPara enxergar esse outro lado, vire a página.",
+    "swipe": "Deslize para qualquer lado, com o dedo ou mouse.",
+    "keyboard": "No computador, use também as setas e WASD.",
+    "keyboardAlt": "Teclado WASD",
+    "mouseAlt": "Mouse de controle",
+    "swipeAlt": "Deslizar o dedo",
+    "losung": "Deslize. Pense. Volte sempre.",
+    "start": "Começar"
+  },
+  "outro": {
+    "title": "Toda opinião tem um outro lado.",
+    "description": "Mas nenhum deles precisa ser o seu.",
+    "sides": "Talvez a questão não seja escolher um lado.",
+    "seen": "Mas aprender a enxergar todos eles.",
+    "button": "Ver mais uma vez",
+    "buttonAlt": "seta de retorno"
+  },
+  "front": {
+    "title": "O que é opinião?",
+    "subline": "Vire sua perspectiva"
+  },
+  "bottom": {
+    "title": "Como sempre, a humanidade achou um jeito simples.",
+    "subline": "Basta dividir as pessoas em duas categorias.",
+    "pessimists": "Pessimistas",
+    "optimists": "Otimistas"
+  },
+  "back": {
+    "title": "Você realmente escolheu um lado?",
+    "or": "Ou...",
+    "conclusion": "ele escolheu você?"
+  },
+  "top": {
+    "title": "Você percorreu o cubo.",
+    "subline": "Mas não escolheu",
+    "sublineSecond": "o lado correto.",
+    "outro": "E está tudo bem.",
+    "finish": "Concluir a\njornada"
+  },
+  "sides": {
+    "left": {
+      "title": "É melhor nunca dizer a maioria das opiniões.",
+      "arguments": {
+        "people": "As pessoas cuidam da própria vida. \nNão ligam para o que você pensa.",
+        "dispute": "A maioria das discussões não traz a verdade. \nSó produz um vencedor.",
+        "silence": "Às vezes, o silêncio é \na única opinião madura."
+      }
+    },
+    "right": {
+      "title": "Sem opiniões alheias, a humanidade nunca teria mudado.",
+      "arguments": {
+        "people": "Toda ideia começou \ncomo a opinião de alguém.",
+        "dispute": "Se as pessoas se calassem, \no mundo ainda estaria parado.",
+        "silence": "Mesmo que discordem de você, \nsuas palavras podem fazê-los pensar."
+      }
+    }
+  },
+  "footer": {
+    "title": "Talvez nunca tenha existido um lado certo.",
+    "links": {
+      "support": "Apoiar outro ponto de vista"
+    },
+    "copyright": "© 2026 OPINION. Talvez você ainda esteja dentro.",
+    "coffeeAlt": "Xícara de café OPINION"
+  }
+}

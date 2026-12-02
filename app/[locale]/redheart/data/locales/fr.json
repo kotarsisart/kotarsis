@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 raisons d'aimer les roux",
+    "description": "1000 raisons. Des sorcières et du feu aux plaids et aux instants tendres. Un manifeste linéaire sur les roux et pourquoi ils sont impossibles à ignorer.",
+    "keywords": "rousse, cheveux roux, 1000 raisons, manifeste, amour, roux, rareté, caractère, chaleur, automne, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Aperçu de Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo du projet redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo du projet Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo kotarsis",
+      "langSelect": "Choisir la langue"
+    }
+  },
+  "hero": {
+    "title": "1000\nRaisons d'aimer les roux"
+  },
+  "reasons": {
+    "hint": "Tu m'as déjà convaincu."
+  },
+  "footer": {
+    "title": "Aimez-vous les uns les autres.",
+    "links": {
+      "support": "Soutiens l'amour"
+    },
+    "copyright": "© 2026 Redheart. Fait avec amour pour les roux.",
+    "coffeeAlt": "Tasse de café Redheart"
+  }
+}

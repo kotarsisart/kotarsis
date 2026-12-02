@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 motivi per amare i rossi",
+    "description": "1000 motivi. Dalle streghe e dal fuoco alle coperte e ai momenti dolci. Un manifesto lineare sui rossi e sul perché sia impossibile ignorarli.",
+    "keywords": "ragazza rossa, capelli rossi, 1000 motivi, manifesto, amore, rossi, rarità, carattere, calore, autunno, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Anteprima di Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo del progetto redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logo del progetto Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo kotarsis",
+      "langSelect": "Scegli la lingua"
+    }
+  },
+  "hero": {
+    "title": "1000\nMotivi per amare i rossi"
+  },
+  "reasons": {
+    "hint": "Mi hai già convinto."
+  },
+  "footer": {
+    "title": "Amatevi a vicenda.",
+    "links": {
+      "support": "Sostieni l’amore"
+    },
+    "copyright": "© 2026 Redheart. Fatto con amore per i rossi.",
+    "coffeeAlt": "Tazza di caffè Redheart"
+  }
+}

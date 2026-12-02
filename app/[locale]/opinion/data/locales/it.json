@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Ogni opinione ha un altro lato",
+    "description": "Un progetto filosofico interattivo sulle opinioni, i loro opposti e le scelte. Gira le facce, esplora punti di vista differenti e prova a vedere più in là.",
+    "keywords": "OPINION, opinione, punto di vista, filosofia, progetto interattivo, visioni, pessimismo, ottimismo, cubo 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Anteprima immagine OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo di kotarsis",
+    "projectAlt": "logo del progetto OPINION",
+    "langSelect": "Scegli la lingua"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo del progetto OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo di kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Questo progetto va vissuto\nsenza cercare la risposta giusta.",
+    "philosophy": "Ogni opinione ha sempre un altro lato.\nPer vederlo, basta voltare la pagina.",
+    "swipe": "Scorri in ogni direzione, col dito o col mouse.",
+    "keyboard": "Su PC puoi usare anche le frecce e WASD.",
+    "keyboardAlt": "Tastiera WASD",
+    "mouseAlt": "Mouse per navigare",
+    "swipeAlt": "Scorri col dito",
+    "losung": "Scorri. Rifletti. Ritorna.",
+    "start": "Inizia"
+  },
+  "outro": {
+    "title": "Ogni opinione ha un altro lato.",
+    "description": "Ma nessuno dei due deve essere il tuo.",
+    "sides": "Forse non si tratta di scegliere una parte.",
+    "seen": "Ma di imparare a vederle entrambe.",
+    "button": "Guarda ancora una volta",
+    "buttonAlt": "freccia di ritorno"
+  },
+  "front": {
+    "title": "Cos’è un’opinione?",
+    "subline": "Ribalta la prospettiva"
+  },
+  "bottom": {
+    "title": "Come sempre, l’umanità ha trovato un modo semplice.",
+    "subline": "Basta dividere le persone in due categorie.",
+    "pessimists": "Pessimisti",
+    "optimists": "Ottimisti"
+  },
+  "back": {
+    "title": "Hai davvero scelto una parte?",
+    "or": "Oppure...",
+    "conclusion": "ha scelto lei te?"
+  },
+  "top": {
+    "title": "Hai finito il cubo.",
+    "subline": "Ma non hai scelto",
+    "sublineSecond": "la parte giusta.",
+    "outro": "E va bene così.",
+    "finish": "Termina il\nviaggio"
+  },
+  "sides": {
+    "left": {
+      "title": "È meglio non esprimere mai molte opinioni.",
+      "arguments": {
+        "people": "La gente è presa dalla propria vita.\nNon le importa cosa pensi.",
+        "dispute": "Molte discussioni non portano verità.\nProducono solo un vincitore.",
+        "silence": "A volte tacere è\nl’unica opinione matura."
+      }
+    },
+    "right": {
+      "title": "Senza le idee altrui, l’umanità non sarebbe mai cambiata.",
+      "arguments": {
+        "people": "Ogni idea è nata\ncome opinione di qualcuno.",
+        "dispute": "Se la gente tacesse,\nil mondo sarebbe ancora fermo.",
+        "silence": "Anche se non sono d’accordo con te,\nle tue parole possono far riflettere."
+      }
+    }
+  },
+  "footer": {
+    "title": "Forse la parte giusta non è mai esistita.",
+    "links": {
+      "support": "Sostieni un altro punto di vista"
+    },
+    "copyright": "© 2026 OPINION. Forse sei ancora dentro.",
+    "coffeeAlt": "Tazza di caffè OPINION"
+  }
+}

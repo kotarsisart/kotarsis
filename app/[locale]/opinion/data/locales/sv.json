@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Varje åsikt har en annan sida",
+    "description": "Ett interaktivt filosofiskt projekt om åsikter, motsatser och val. Vänd på sidorna, utforska olika perspektiv och försök se mer än det uppenbara.",
+    "keywords": "OPINION, åsikt, synvinkel, filosofi, interaktivt projekt, perspektiv, pessimism, optimism, 3D-kub, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Förhandsbild av OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis logotyp",
+    "projectAlt": "OPINION-projektets logotyp",
+    "langSelect": "Välj ett språk"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "OPINION-projektets logotyp",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis logotyp"
+    }
+  },
+  "instruction": {
+    "description": "Det här projektet upplevs bäst\nutan att söka efter rätt svar.",
+    "philosophy": "Varje åsikt har en annan sida.\nFör att se den måste du vända på sidan.",
+    "swipe": "Bläddra fritt – med fingret eller musen.",
+    "keyboard": "På datorn fungerar även piltangenter och WASD.",
+    "keyboardAlt": "WASD-tangenter",
+    "mouseAlt": "Mus för navigering",
+    "swipeAlt": "Svep med fingret",
+    "losung": "Bläddra. Tänk. Kom tillbaka.",
+    "start": "Starta"
+  },
+  "outro": {
+    "title": "Varje åsikt har en annan sida.",
+    "description": "Men ingen av dem måste vara din egen.",
+    "sides": "Kanske handlar det inte om att välja sida.",
+    "seen": "Utan om att lära sig se båda sidor.",
+    "button": "Se en gång till",
+    "buttonAlt": "tillbakapil"
+  },
+  "front": {
+    "title": "Vad är en åsikt?",
+    "subline": "Vänd på din uppfattning"
+  },
+  "bottom": {
+    "title": "Som alltid har mänskligheten hittat en enkel lösning.",
+    "subline": "Det räcker att dela in folk i två kategorier.",
+    "pessimists": "Pessimister",
+    "optimists": "Optimister"
+  },
+  "back": {
+    "title": "Har du verkligen valt en sida?",
+    "or": "Eller...",
+    "conclusion": "valde den dig?"
+  },
+  "top": {
+    "title": "Du klarade hela kuben.",
+    "subline": "Men du valde aldrig",
+    "sublineSecond": "den rätta sidan.",
+    "outro": "Och det är okej.",
+    "finish": "Avsluta\nresan"
+  },
+  "sides": {
+    "left": {
+      "title": "De flesta åsikter borde aldrig sägas högt.",
+      "arguments": {
+        "people": "Folk lever sina egna liv. \nDe bryr sig inte om vad du tycker.",
+        "dispute": "De flesta gräl leder inte till sanning. \nDe ger bara en vinnare.",
+        "silence": "Ibland är tystnad – \nden enda mogna åsikten."
+      }
+    },
+    "right": {
+      "title": "Utan andras åsikter hade mänskligheten aldrig förändrats.",
+      "arguments": {
+        "people": "Varje idé började \nsom någons åsikt.",
+        "dispute": "Om folk hade tigit, \nskulle världen ännu stå stilla.",
+        "silence": "Även om andra inte håller med dig, \nkan dina ord få dem att tänka efter."
+      }
+    }
+  },
+  "footer": {
+    "title": "Kanske fanns det aldrig någon rätt sida.",
+    "links": {
+      "support": "Stöd ett annat perspektiv"
+    },
+    "copyright": "© 2026 OPINION. Kanske är du ännu kvar där inne.",
+    "coffeeAlt": "OPINION kaffekopp"
+  }
+}

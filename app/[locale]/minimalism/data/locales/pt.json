@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — estrutura sem excessos",
+    "description": "Um projeto minimalista sobre estrutura, contraste, sentido e a arte de remover o supérfluo para enxergar o que realmente importa.",
+    "keywords": "minimalismo, estrutura, design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Imagem de prévia do Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo do kotarsis",
+    "projectAlt": "logo do projeto minimalism",
+    "langSelect": "Escolha o idioma"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logo do projeto Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo do kotarsis"
+    }
+  },
+  "hero": {
+    "title": "O que resta quando tiramos o excesso",
+    "subtitle": "— até mesmo os tons?"
+  },
+  "manifesto": {
+    "title": "Remover não é perder, é achar o essencial.",
+    "blocks": [
+      [
+        "Sem cor.",
+        "Sem efeitos.",
+        "Sem adornos."
+      ],
+      [
+        "Só contraste.",
+        "Só estrutura.",
+        "Só sentido."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Quando a cor morre, a estrutura fala.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Equilíbrio",
+        "alt": "Quadrado — equilíbrio"
+      },
+      {
+        "key": "circle",
+        "label": "Hierarquia",
+        "alt": "Círculo — hierarquia"
+      },
+      {
+        "key": "triangle",
+        "label": "Ritmo",
+        "alt": "Triângulo — ritmo"
+      }
+    ],
+    "outro": [
+      "Design reduzido ao osso —",
+      "para saber se ainda respira."
+    ]
+  },
+  "interpretation": {
+    "title": "Remova tudo. O que restar é a verdade.",
+    "lines": [
+      "Aqui não há sentido oculto.",
+      "",
+      "Estrutura não é explicação.",
+      "Estrutura é condição.",
+      "",
+      "Equilíbrio não é quadrado.",
+      "Hierarquia não é círculo.",
+      "Ritmo não é triângulo.",
+      "",
+      "O sentido não está na forma.",
+      "",
+      "A estrutura se cala.",
+      "Quem fala é você."
+    ]
+  },
+  "negation": {
+    "title": "Isto não é estilo"
+  },
+  "conclusion": {
+    "title": "É uma capacidade.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Triângulo"
+      },
+      {
+        "key": "square",
+        "alt": "Quadrado"
+      },
+      {
+        "key": "circle",
+        "alt": "Círculo"
+      }
+    ],
+    "boasting": [
+      "Se você pode criar sentido do nada,",
+      "pode criá-lo a partir de tudo."
+    ],
+    "octahedronAlt": "Octaedro"
+  },
+  "footer": {
+    "title": "Isso basta.",
+    "links": {
+      "support": "Apoie a simplicidade"
+    },
+    "copyright": "© 2026 Minimalism. Feito com respeito ao minimalismo.",
+    "coffeeAlt": "Xícara de café Minimalism"
+  }
+}

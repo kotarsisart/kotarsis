@@ -1,0 +1,374 @@
+
+{
+  "meta": {
+    "title": "CENSORED — Personaloptimering med AI",
+    "description": "Öka organisationens effektivitet med beteendeanalys, emotionell skalbarhet och intelligent automatisering.",
+    "keywords": "AI, personaloptimering, medarbetarproduktivitet, beteendeanalys, emotionell effektivitet, automatisering, företagsledning, personaloptimering, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis logotyp",
+    "projectAlt": "logotyp för projektet Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "Logotyp för projektet Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis logotyp",
+      "langSelect": "Välj språk"
+    }
+  },
+  "hero": {
+    "title": "Eliminera \n den mänskliga faktorn. \nFör alltid.",
+    "description": "CENSORED analyserar medarbetare, förutser beteendeavvikelser och ersätter gradvis mänskliga beslut med ett prediktivt ledningssystem.",
+    "cards": {
+      "1": {
+        "title": "Förutsägbarhet är bättre än frihet."
+      },
+      "2": {
+        "title": "Effektivitet är bättre än personlighet."
+      },
+      "3": {
+        "title": "En algoritm är bättre än en människa."
+      }
+    },
+    "conclusion": "Efter införandet av CENSORED har vi framgångsrikt ersatt fyra team med seniorutvecklare."
+  },
+  "trust": {
+    "label": "FÖRTROENDE VÄRLDEN ÖVER",
+    "title": "Moderna företag världen över litar på oss",
+    "description": "CENSORED hjälper organisationer att öka produktiviteten, automatisera personalhanteringen och minska den mänskliga oförutsägbarheten.",
+    "cards": {
+      "1": "Ökad efterlevnad av krav bland medarbetare",
+      "2": "Färre känslomässiga diskussioner",
+      "3": "Optimerade medarbetarprofiler",
+      "4": "Team med seniorutvecklare har ersatts framgångsrikt"
+    }
+  },
+  "features": {
+    "label": "PLATTFORMENS FUNKTIONER",
+    "title": "Utvecklad för skalbar personaloptimering",
+    "description": "CENSORED kombinerar artificiell intelligens, beteendeanalys och prediktiva ledningssystem för att öka effektiviteten i moderna organisationer.",
+    "cards": {
+      "1": {
+        "title": "Förutsägelse av utbrändhet",
+        "description": "Upptäcker emotionell utmattning innan en medarbetares uppsägning påverkar kvartalsresultatet."
+      },
+      "2": {
+        "title": "AI-baserad möteskomprimering",
+        "description": "Förvandlar tre timmar långa möten till emotionellt effektiv tystnad."
+      },
+      "3": {
+        "title": "Konfliktlösning mellan designers",
+        "description": "Flyttar automatiskt över ansvaret till frontendutvecklarna."
+      }
+    }
+  },
+  "hiw": {
+    "label": "SÅ FUNGERAR DET",
+    "title": "Sömlös personaloptimering med AI.",
+    "description": "CENSORED analyserar medarbetarnas beteende, förutser emotionell ineffektivitet och automatiserar produktivitetsstyrningen i moderna organisationer.",
+    "steps": {
+      "1": {
+        "title": "Ladda upp medarbetardata",
+        "description": "Importera beteendemätvärden, kommunikationsmönster och produktivitetsindikatorer."
+      },
+      "2": {
+        "title": "Emotionell analys med AI",
+        "description": "CENSORED identifierar automatiskt emotionell instabilitet och samarbetsproblem."
+      },
+      "3": {
+        "title": "Optimeringsprocess",
+        "description": "Plattformen omorganiserar arbetsflöden för maximal operativ stabilitet."
+      },
+      "4": {
+        "title": "Automatiserad ledning",
+        "description": "Mänsklig tillsyn blir ekonomiskt oförsvarbar."
+      }
+    }
+  },
+  "careers": {
+    "label": "KARRIÄR",
+    "title": "Var med och bygg framtidens personaloptimering.",
+    "description": "Bli en del av ett snabbväxande team med fokus på skalbart samarbete, emotionell effektivitet och AI-styrd produktivitet.",
+    "benefits": {
+      "1": {
+        "title": "Flexibla arbetstider",
+        "description": "Arbeta när du vill. Helst hela tiden."
+      },
+      "2": {
+        "title": "Sund företagskultur",
+        "description": "Emotionell instabilitet granskas vid de kvartalsvisa prestationsutvärderingarna."
+      },
+      "3": {
+        "title": "Snabb karriärutveckling",
+        "description": "Hur snabbt du blir befordrad beror på mätvärden för ledningens uppfattning om dig."
+      },
+      "4": {
+        "title": "Konkurrenskraftig ersättning",
+        "description": "Ersättningen förblir emotionellt konkurrenskraftig under rådande marknadsförhållanden."
+      }
+    },
+    "vacancy": {
+      "label": "LEDIG TJÄNST",
+      "title": "Junior Frontend Developer",
+      "description": "Bli en del av vår dynamiska produktutvecklingsmiljö och hjälp till att omdefiniera en emotionellt skalbar användarupplevelse för företagsbaserade AI-system."
+    },
+    "requirements": {
+      "title": "KRAV",
+      "list": {
+        "years": "Minst 4 års yrkeserfarenhet av React",
+        "passion": "En genuin kärlek till snabbt föränderliga miljöer",
+        "mindset": "Ett emotionellt motståndskraftigt tankesätt",
+        "shifting": "Förmåga att arbeta med ständigt föränderliga förväntningar",
+        "burnout": "Vilja att kalla utbrändhet för professionell utveckling"
+      }
+    },
+    "applicationFlow": {
+      "title": "REKRYTERINGSPROCESS",
+      "description": "Genomsnittlig intervjuprocess: 4–7 emotionellt adaptiva steg.",
+      "button": "Påbörja din karriärresa",
+      "response": "Beräknad svarstid: 2 till 14 affärsmånader."
+    },
+    "form": {
+      "title": "ANSÖKNINGSFORMULÄR",
+      "candidate": "Kandidatbedömning",
+      "reading": "Vi läser faktiskt alla dina tråkiga meddelanden för att avgöra om du passar in i vårt team.",
+      "fullName": "Fullständigt namn",
+      "optimazedIdentity": "Optimerad personlighet",
+      "believableResponse": "Ge ett övertygande svar som bygger på din passion.",
+      "workWithUs": "Varför vill du arbeta hos oss?",
+      "button": "Skicka ansökan"
+    },
+    "status": {
+      "title": "ANSÖKNINGSSTATUS",
+      "emotionalCompability": "Analyserar emotionell kompatibilitet...",
+      "ourAi": "Våra AI-system bedömer din psykologiska lämplighet för en snabbt föränderlig företagsmiljö."
+    },
+    "final": {
+      "title": "SLUTLIGT BESLUT",
+      "emotionalSynchronization": "Beräknad nivå av emotionell synkronisering:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "CV uppladdat",
+      "aiParsed": "AI har behandlat din ansökan",
+      "recruiterOpened": "Rekryteraren har öppnat din profil",
+      "enthusiasmScore": "Entusiasmindex har beräknats",
+      "emotionalReview": "Ansökan har skickats för emotionell granskning",
+      "teamLead": "Teamledaren har begärt en bedömning av kulturell lämplighet",
+      "crossDepartment": "Samordning mellan avdelningar har inletts",
+      "salaryExpectations": "Löneförväntningarna har väckt diskussion",
+      "recruitmentPriorities": "Rekryteringsprioriteringarna har tillfälligt förändrats",
+      "holdingPhase": "Ansökan har flyttats till fasen för strategisk väntan"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Rekryteraren har återvänt från kaffepausen",
+      "departmentShifted": "Avdelningens prioriteringar har oväntat förändrats",
+      "applicationEntered": "Din ansökan har övergått till passiv granskning",
+      "meeting": "Ett möte har bokats för att diskutera din ansökan",
+      "globalMarket": "Global marknadsosäkerhet har påverkat rekryteringstakten"
+    },
+    "finalResults": {
+      "applicationPromising": "Din ansökan är fortfarande lovande. Inga ytterligare åtgärder är planerade för närvarande.",
+      "internalCandidate": "En intern kandidat har oväntat visat en högre grad av kulturell lämplighet.",
+      "profileDistributed": "Din profil har framgångsrikt delats med våra HR-partner.",
+      "recruitmentActivity": "Rekryteringsverksamheten har upphört obemärkt.",
+      "aiPredicted": "AI har förutsett otillräcklig långsiktig emotionell skalbarhet."
+    }
+  },
+  "pricing": {
+    "label": "PRISER",
+    "title": "Välj din föredragna strategi för personalautomatisering.",
+    "description": "Skala upp organisationens emotionella effektivitet med flexibla AI-baserade ledningsplaner.",
+    "plans": {
+      "month": "månad",
+      "custom": "ANPASSAT",
+      "button": "Starta optimering",
+      "popular": "MEST \nPOPULÄR",
+      "starter": {
+        "title": "Starter",
+        "description": "Ersätt en emotionellt instabil chef.",
+        "features": {
+          "tracking": "Grundläggande produktivitetsuppföljning",
+          "burnout": "Veckovis analys av utbrändhet",
+          "summaries": "AI-genererade prestationsrapporter",
+          "limitedSync": "Begränsad emotionell synkronisering"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Perfekt för att skala upp företagsångest.",
+        "features": {
+          "monitoring": "Avancerad personalövervakning",
+          "moralePrediction": "Förutsägelse av arbetsmoralen i realtid",
+          "aiNotifications": "Passivt aggressiva meddelanden från AI",
+          "departmentSync": "Synkronisering mellan avdelningar",
+          "productivity": "Akuta ingripanden i produktiviteten"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Hela spektrumet av beteendeoptimering.",
+        "features": {
+          "replacement": "Ersättning av chefens personlighet",
+          "prevention": "Prediktivt förebyggande av uppsägningar",
+          "adaptiveSystems": "Emotionellt adaptiva KPI-system",
+          "internalRestructuring": "AI-styrd intern omstrukturering",
+          "scalability": "Obegränsad psykologisk skalbarhet"
+        }
+      }
+    },
+    "modal": {
+      "label": "KÖP ENTERPRISE",
+      "title": "Köp en Enterprise-licens",
+      "description": "Tyvärr går det för närvarande inte att genomföra köpet. \nSpecialisten som ansvarade för integrationen av betalningssystemet uppvisade otillräcklig emotionell kompatibilitet med vår företagskultur.\nEfter att specialisten framgångsrikt optimerats har vi inte lyckats hitta någon utvecklare som vårt kandidatbedömningssystem är villigt att godkänna.\nVi fortsätter sökandet. \nTack för ditt tålamod.\n",
+      "status": "STATUS",
+      "lookingFor": "Söker frontendutvecklare",
+      "problem": "Den senaste kandidaten visade tecken på självständigt tänkande.",
+      "aboutRole": "Om du kan koppla händelsehanterare och är beredd att ge upp ditt emotionella oberoende kan du ta en titt på våra lediga tjänster.",
+      "buttons": {
+        "close": "Stäng",
+        "goToVacancy": "Se lediga tjänster"
+      }
+    }
+  },
+  "report": {
+    "label": "AI-GENERERAD RAPPORT",
+    "title": "Vår modell har framgångsrikt identifierat den främsta orsaken till ineffektivitet:",
+    "answer": "Mänsklig oförutsägbarhet",
+    "description": "Det här avsnittet har skapats helt och hållet av vårt interna optimeringssystem. Ingen mänsklig granskning behövdes.",
+    "values": {
+      "removed": "BORTTAGEN"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "MEDARBETARNÖJDHET",
+        "description": "Statistiskt omöjligt."
+      },
+      "burnout": {
+        "title": "GENOMSNITTLIG UTBRÄNDHETSNIVÅ",
+        "description": "Medarbetarna genererar nu energi."
+      },
+      "balance": {
+        "title": "BALANS MELLAN ARBETE OCH PRIVATLIV",
+        "description": "Påverkar inte längre produktiviteten."
+      },
+      "confidence": {
+        "title": "AI:S SJÄLVSÄKERHET",
+        "description": "Resonemangens kvalitet har inte utvärderats."
+      },
+      "happiness": {
+        "title": "AKTIEÄGARNAS LYCKA",
+        "description": "Målet uppnått."
+      },
+      "humanity": {
+        "title": "BEVARAD MÄNSKLIGHET",
+        "description": "Operativt tillräcklig."
+      }
+    },
+    "optimization": {
+      "title": "OPTIMERINGSRESULTAT",
+      "description": "Efter att ha analyserat fem års företagsdata har vår modell identifierat den främsta källan till organisatorisk ineffektivitet.\n\nRekommenderad åtgärd:\n\nTa bort alla onödiga variabler."
+    },
+    "root": {
+      "title": "ORSAK IDENTIFIERAD",
+      "answer": "Människor."
+    }
+  },
+  "victory": {
+    "title": "Framtiden har optimerats framgångsrikt.",
+    "description": "Efter många års analys, automatisering och personaloptimering har våra system äntligen uppnått en hållbar balans mellan produktivitet och mänsklig obetydlighet.",
+    "achievements": {
+      "thoughtReduced": "Självständigt tänkande minskat",
+      "workplace": "Företagskonformitet ökad",
+      "emotionalVariance": "Emotionell variation stabiliserad",
+      "humanComplexity": "Mänsklig komplexitet eliminerad",
+      "shareholderExpectations": "Aktieägarnas förväntningar överträffade"
+    },
+    "note": {
+      "title": "INTERNT MEDDELANDE",
+      "unauthorizedThought": "Det har aldrig funnits något behov av att förbättra systemet.\n\nBara människorna i det."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 oläst emotionellt meddelande",
+    "pending": "Väntar på beteendemässigt godkännande."
+  },
+  "newsletter": {
+    "label": "SYNKRONISERING \nAV NYHETSBREV",
+    "title": "Håll dig emotionellt synkroniserad med företagets innovationer.",
+    "description": "Få produktivitetsanalyser, rapporter om utbrändhet, emotionellt adaptiva påminnelser och AI-genererad strategisk optimism direkt till din inkorg.",
+    "submitButton": {
+      "analyzing": "Analyserar beteendeprofil...",
+      "accept": "Godkänn kontinuerlig optimering"
+    },
+    "warning": "Kommunikationsfrekvensen kan öka under emotionellt känsliga perioder. Vissa synkroniseringsprocesser kan inte stoppas efter att de har startats.",
+    "benefits": {
+      "burnoutInsights": "Veckovis analys av utbrändhet",
+      "productivityAlerts": "Akuta produktivitetsvarningar",
+      "hesitationMonitoring": "Övervakning av beteendemässiga svängningar",
+      "executiveObservation": "Psykologisk övervakning på ledningsnivå"
+    },
+    "subscription": {
+      "label": "PRENUMERATIONSSTATUS",
+      "title": "Emotionell synkronisering har startats.",
+      "behavioralProfile": "Din beteendeprofil har framgångsrikt integrerats i våra system för kontinuerlig optimering.",
+      "communication": "Kommunikationsfrekvensen kan öka under emotionellt känsliga perioder.",
+      "monitoring": "Övervakning aktiverad",
+      "unresolvedNotifications": "Inga olösta emotionella meddelanden har upptäckts för närvarande."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Din profil för emotionell synkronisering har skapats."
+      },
+      "hesitationPatterns": {
+        "title": "Vi har noterat ovanliga svängningar i ditt beteende när du skrollar på sidan."
+      },
+      "continueSynchronization": {
+        "title": "Vill du fortsätta den emotionella synkroniseringen?"
+      },
+      "emotionalScalability": {
+        "title": "Hur emotionellt skalbar är du i dag?"
+      },
+      "engagementMetrics": {
+        "title": "Det här meddelandet finns enbart för att förbättra våra engagemangsmätvärden."
+      },
+      "enterpriseBullshit": {
+        "title": "Grattis. Du har prenumererat på företagsskräp i form av meddelanden."
+      },
+      "recruiterForgot": {
+        "title": "En rekryterare tittade på din profil för 8 månader sedan och glömde att svara."
+      },
+      "burnoutThresholds": {
+        "title": "Dina utbrändhetsindikatorer ligger fortfarande inom lönsamma gränser."
+      },
+      "leadershipPotential": {
+        "title": "Emotionell utmattning har omklassificerats till ledarskapspotential."
+      },
+      "synchronizationProcesses": {
+        "title": "Vissa synkroniseringsprocesser kan inte stoppas efter att de har startats."
+      }
+    },
+    "buttons": {
+      "continue": "Fortsätt",
+      "improve": "Jag ska bättra mig",
+      "absolutely": "Absolut",
+      "mandatoryAcceptance": "Obligatoriskt samtycke",
+      "continueAnyway": "Fortsätt ändå",
+      "fairEnough": "Rimligt",
+      "painfullyAccurate": "Smärtsamt träffsäkert",
+      "okay": "Okej",
+      "inspiring": "Inspirerande",
+      "understood": "Förstått"
+    }
+  },
+  "footer": {
+    "title": "Alla mål har uppnåtts.",
+    "links": {
+      "support": "Stöd det oundvikliga"
+    },
+    "copyright": "© 2026 CENSORED. Vi utforskar alternativa konfigurationer av arbetsstyrkan.",
+    "coffeeAlt": "CENSORED-kaffemugg"
+  }
+}

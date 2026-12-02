@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Chaque avis a son autre face",
+    "description": "Un projet philosophique interactif sur les avis, les contraires et les choix. Retourne les faces, explore divers points de vue et essaie de voir plus loin.",
+    "keywords": "OPINION, avis, point de vue, philosophie, projet interactif, perspectives, pessimisme, optimisme, cube 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Image d’aperçu OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo de kotarsis",
+    "projectAlt": "logo du projet OPINION",
+    "langSelect": "Choisir une langue"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo du projet OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo de kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Ce projet se découvre mieux\nsans chercher la bonne réponse.",
+    "philosophy": "Chaque opinion a toujours une autre face.\nPour la découvrir, tourne donc la page.",
+    "swipe": "Tourne de tous côtés, au doigt ou à la souris.",
+    "keyboard": "Sur PC, utilise aussi les flèches et WASD.",
+    "keyboardAlt": "Touches WASD",
+    "mouseAlt": "Souris de navigation",
+    "swipeAlt": "Glisser du doigt",
+    "losung": "Tourne. Réfléchis. Reviens.",
+    "start": "Commencer"
+  },
+  "outro": {
+    "title": "Chaque avis possède une autre face.",
+    "description": "Mais aucune ne doit forcément être la tienne.",
+    "sides": "Peut-être ne faut-il pas choisir de camp.",
+    "seen": "Mais apprendre à voir les deux côtés.",
+    "button": "Revoir une fois encore",
+    "buttonAlt": "flèche de retour"
+  },
+  "front": {
+    "title": "Qu’est-ce qu’un avis ?",
+    "subline": "Renverse tes idées"
+  },
+  "bottom": {
+    "title": "Comme toujours, l’humanité a trouvé un moyen simple.",
+    "subline": "Il suffit de répartir les gens en deux camps.",
+    "pessimists": "Pessimistes",
+    "optimists": "Optimistes"
+  },
+  "back": {
+    "title": "As-tu vraiment choisi ton camp ?",
+    "or": "Ou...",
+    "conclusion": "t’a-t-il choisi ?"
+  },
+  "top": {
+    "title": "Tu as parcouru le cube.",
+    "subline": "Mais sans choisir",
+    "sublineSecond": "le bon côté.",
+    "outro": "Et c’est normal.",
+    "finish": "Terminer\nle voyage"
+  },
+  "sides": {
+    "left": {
+      "title": "Mieux vaut ne jamais exprimer la plupart des avis.",
+      "arguments": {
+        "people": "Les gens ont leur propre vie.\nTon avis ne les intéresse pas.",
+        "dispute": "La plupart des débats ne révèlent rien.\nIls désignent un vainqueur.",
+        "silence": "Parfois, se taire est\nle seul avis vraiment mûr."
+      }
+    },
+    "right": {
+      "title": "Sans les avis des autres, l’humanité n’aurait pas changé.",
+      "arguments": {
+        "people": "Toute idée a commencé\npar l’avis de quelqu’un.",
+        "dispute": "Si les gens s’étaient tus,\nle monde serait resté figé.",
+        "silence": "Même si on n’est pas d’accord,\ntes mots peuvent faire réfléchir."
+      }
+    }
+  },
+  "footer": {
+    "title": "Peut-être que le bon côté n’existait pas.",
+    "links": {
+      "support": "Soutenir un autre point de vue"
+    },
+    "copyright": "© 2026 OPINION. Tu es peut-être encore dedans.",
+    "coffeeAlt": "Tasse de café OPINION"
+  }
+}

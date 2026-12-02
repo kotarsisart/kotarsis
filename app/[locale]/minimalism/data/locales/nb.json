@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — struktur fremfor overflod",
+    "description": "Et minimalistisk prosjekt om struktur, kontrast, mening og kunsten å fjerne alt overflødig for å se det som virkelig betyr noe.",
+    "keywords": "minimalisme, struktur, design, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Forhåndsvisning av Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "logo for prosjektet minimalism",
+    "langSelect": "Velg språk"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Logo for prosjektet Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-logo"
+    }
+  },
+  "hero": {
+    "title": "Hva blir igjen når alt overflødig fjernes",
+    "subtitle": "— selv nyansene?"
+  },
+  "manifesto": {
+    "title": "Å fjerne er ikke å miste, men å finne kjernen.",
+    "blocks": [
+      [
+        "Uten farger.",
+        "Uten effekter.",
+        "Uten dekor."
+      ],
+      [
+        "Bare kontrast.",
+        "Bare struktur.",
+        "Bare mening."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Når fargen dør, taler strukturen.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Balanse",
+        "alt": "Kvadrat — balanse"
+      },
+      {
+        "key": "circle",
+        "label": "Hierarki",
+        "alt": "Sirkel — hierarki"
+      },
+      {
+        "key": "triangle",
+        "label": "Rytme",
+        "alt": "Trekant — rytme"
+      }
+    ],
+    "outro": [
+      "Design, skrelt helt inn til beinet —",
+      "for å se om det ennå puster."
+    ]
+  },
+  "interpretation": {
+    "title": "Fjern alt. Det som står igjen, er sannheten.",
+    "lines": [
+      "Her finnes ingen skjult mening.",
+      "",
+      "Struktur er ingen forklaring.",
+      "Struktur er en forutsetning.",
+      "",
+      "Balanse er ikke et kvadrat.",
+      "Hierarki er ikke en sirkel.",
+      "Rytme er ikke en trekant.",
+      "",
+      "Meningen ligger ikke i formen.",
+      "",
+      "Strukturen tier.",
+      "Det er du som taler."
+    ]
+  },
+  "negation": {
+    "title": "Dette er ingen stil"
+  },
+  "conclusion": {
+    "title": "Det er en evne.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Trekant"
+      },
+      {
+        "key": "square",
+        "alt": "Kvadrat"
+      },
+      {
+        "key": "circle",
+        "alt": "Sirkel"
+      }
+    ],
+    "boasting": [
+      "Kan du skape mening av ingenting,",
+      "kan du skape den av hva som helst."
+    ],
+    "octahedronAlt": "Oktaeder"
+  },
+  "footer": {
+    "title": "Det er nok.",
+    "links": {
+      "support": "Støtt enkelheten"
+    },
+    "copyright": "© 2026 Minimalism. Skapt med respekt for minimalismen.",
+    "coffeeAlt": "Kaffekopp fra Minimalism"
+  }
+}

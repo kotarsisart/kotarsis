@@ -1,0 +1,81 @@
+
+{
+  "meta": {
+    "title": "Birthday Capsule — lag et bursdagskort!",
+    "description": "Et sted hvor du kan lage et personlig bursdagskort til noen du er glad i, og gratulere dem med dagen!",
+    "keywords": "bursdag, gratulasjon, bursdagskort, feiring, gave, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Forhåndsvisningsbilde av Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logo",
+    "projectAlt": "Logoen til Birthday Capsule-prosjektet"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Logoen til Birthday Capsule-prosjektet",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-logo",
+      "langSelect": "Velg språk"
+    }
+  },
+  "input": {
+    "title": "Hvem vil du gratulere?",
+    "name": "Navn (eller kallenavn)",
+    "from": "Fra",
+    "birthday": "Fødselsdato",
+    "age": "Alder",
+    "message": "Melding",
+    "submit": "Lag bursdagshilsen",
+    "resultTitle": "Lenken din er klar!",
+    "copy": "Kopier",
+    "preview": "Forhåndsvisning",
+    "error": {
+      "failAlt": "Advarselsikon",
+      "invalidAge": "Vennligst oppgi en gyldig alder",
+      "required": "Oppgi alder eller fødselsdato"
+    }
+  },
+  "hero": {
+    "title": "Gratulerer med dagen!",
+    "subtitle": "Denne bursdagshilsenen er spesielt til deg 🎂",
+    "from": "{{name}} gratulerer deg med dagen",
+    "messageTitle": "{{name}} vil si noe til deg:",
+    "defaultFrom": "En helt spesiell person",
+    "defaultMessage": "Jeg ønsker deg alt godt!",
+    "altCelebratingIcon": "Feiringsikon"
+  },
+  "facts": {
+    "title": "Forresten, hvis du er nysgjerrig:",
+    "liveAlready": "Du har allerede levd i",
+    "days": "dager",
+    "hoursApprox": "Det tilsvarer omtrent",
+    "hours": "timer",
+    "heartbeats": "Hjertet ditt har slått",
+    "beats": "ganger",
+    "populationBorn": "Siden du ble født, har det kommet",
+    "people": "mennesker til verden",
+    "stage": "Du er nå i livsfasen",
+    "stages": {
+      "childhood": "barndom",
+      "teen": "ungdomstid",
+      "youth": "tidlig voksenliv",
+      "maturity": "moden alder",
+      "experience": "livserfaring"
+    },
+    "outro": {
+      "line1": "Og dette er bare begynnelsen,",
+      "line2": "du har fortsatt mange år foran deg"
+    },
+    "altBirthdayStar": "Bursdagsstjerne"
+  },
+  "footer": {
+    "title": "Gratulerer med dagen!",
+    "links": {
+      "support": "Støtt slike øyeblikk"
+    },
+    "copyright": "© 2026 Birthday Capsule. Du er mer enn bare en dato.",
+    "coffeeAlt": "Birthday Capsule-kaffekopp"
+  }
+}

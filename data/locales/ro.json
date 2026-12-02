@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — acolo unde gândurile devin transparente",
+    "description": "Un loc unde gândurile devin transparente precum sticla. Intră și lasă lumina să treacă prin tine — așa începe catharsisul tău.",
+    "keywords": "kotarsis, catharsis, hub de proiecte, lumi digitale, filozofie, transparență, sticlă, iluminare, călătorie creativă, atmosferă, univers personal",
+    "siteName": "kotarsis",
+    "imgAlt": "Imagine de previzualizare kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Creația independentă ca drum spre catharsis",
+      "line2": "Să creăm lumi în care ne dorim să trăim — împreună"
+    },
+    "button": "Ajută-mă să cresc!"
+  },
+
+  "projects": {
+    "go": "→ mergi la pagină",
+    "comingSoon": "În curând",
+    "oraculux": {
+      "description": "Vrei puțină magie? Vrei să-ți afli destinul? Întreabă-l pe Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Îți este greu să te concentrezi? Știu soluția problemei tale:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Eroare acceptată. \nControl respins. \nAceastă eroare nu poate fi corectată."
+    },
+
+    "redheart": {
+      "description": "1000 de motive să iubești persoanele roșcate, pentru că unul singur nu este niciodată suficient."
+    },
+
+    "birthday": {
+      "description": "O surpriză personală de ziua de naștere, păstrată până la momentul potrivit."
+    },
+
+    "censored": {
+      "description": "Următorul tău\nșef va fi\nun algoritm."
+    },
+
+    "opinion": {
+      "description": "Dar ești sigur că aceasta este cu adevărat părerea ta?"
+    }
+  },
+
+  "about": {
+    "title": "Cine sunt — și de ce creez",
+    "subline": "Creator independent • Dezvoltator • Designer",
+    "description": "Sunt un creator independent care explorează intersecția dintre tehnologie, design și emoții. Munca mea înseamnă să creez produse care gândesc — și simt.\nCatharsisul este fundamentul ei: acel moment în care creația transformă emoția în claritate. Prin artă, cod și curiozitate, îmi doresc să construiesc lumi în care vrem să trăim — împreună.\nFiecare proiect face parte din această călătorie: o reflecție a sensului, a echilibrului și a căutării a ceva autentic."
+  },
+
+  "indie": {
+    "title": "Creație independentă de la început până la sfârșit",
+    "subline": "Un sistem unitar și coerent — de la idee la lansare",
+    "outro": "Toate acestea formează un întreg continuu. Așa înțeleg eu „creația independentă”.",
+
+    "alt": {
+      "chain": "lanț care conectează diferitele straturi",
+      "continuum": "simbol al continuumului creativ",
+
+      "brain": "pictogramă reprezentând un creier",
+      "light": "pictogramă reprezentând un bec",
+
+      "palette": "pictogramă reprezentând o paletă de culori",
+      "pencil": "pictogramă reprezentând un creion",
+
+      "laptop": "pictogramă reprezentând un laptop",
+      "gear": "pictogramă reprezentând o roată dințată",
+      "instruments": "pictogramă reprezentând instrumente de dezvoltare",
+
+      "loop": "pictogramă reprezentând o buclă infinită",
+      "world": "pictogramă reprezentând lumea",
+
+      "dna": "pictogramă ADN",
+      "hexa": "pictogramă reprezentând un hexagon",
+      "needle": "pictogramă reprezentând un ac"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Stratul de management",
+        "description": "Împreună, ele definesc ce creăm și de ce.",
+        "elements": [
+          "Viziunea produsului — definirea scopului și a direcției",
+          "Branding — transformarea viziunii într-un sentiment recognoscibil"
+        ]
+      },
+
+      "design": {
+        "title": "Stratul de design",
+        "description": "Împreună, ele creează claritate emoțională și fluiditate.",
+        "elements": [
+          "Design grafic — conturarea identității vizuale",
+          "UI/UX — modelarea senzațiilor și a interacțiunilor"
+        ]
+      },
+
+      "development": {
+        "title": "Stratul de dezvoltare",
+        "description": "Împreună, ele transformă gândurile în ceva tangibil.",
+        "elements": [
+          "Frontend — experiențe care prind formă prin cod",
+          "Backend — logică și structură",
+          "Fullstack — puntea dintre stratul vizual și cel logic"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Stratul de infrastructură",
+        "description": "Împreună, ele susțin și extind ceea ce a fost creat.",
+        "elements": [
+          "DevOps — sisteme care respiră",
+          "i18n — limbajul universalității"
+        ]
+      },
+
+      "meta": {
+        "title": "Metastratul",
+        "description": "Împreună, ele întruchipează spiritul creatorului independent.",
+        "elements": [
+          "Ciclu complet — de la idee la lansare",
+          "Sisteme de design — armonia dintre părți",
+          "Managementul produsului — împletirea sensului în structură"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — un sistem de creație independentă",
+    "philosophy1": "„Nu o companie — ci un tipar al creației.”",
+    "philosophy2": "∞ Creat independent · Distribuit liber",
+    "warm": "Îți mulțumesc că faci parte din toate acestea — prin interesul tău, sprijinul tău sau pur și simplu prin prezența ta.",
+    "support": {
+      "text": "Susține creația mea pe Buy Me A Coffee",
+      "alt": "cafea"
+    },
+    "copyright": "© 2026 kotarsis. Toate drepturile rezervate."
+  },
+
+  "notFound": {
+    "title": "Pagina s-a dizolvat în sticlă",
+    "description": "Ai părăsit căile cunoscute ale kotarsis. Dar unele cioburi încă pot fi puse laolaltă.",
+    "home": "Înapoi la pagina principală",
+    "worlds": "Lumi cunoscute",
+    "origin": "Nu toate drumurile sunt pierdute.",
+    "quotes": [
+      "Unele pagini dispar înainte să apucăm să le deschidem.",
+      "Sticla își amintește drumul mai bine decât oamenii.",
+      "Nu orice pierdere înseamnă sfârșitul călătoriei.",
+      "Uneori, o eroare este doar o altă intrare.",
+      "Ai găsit golul dintre lumi.",
+      "Nu toate drumurile au fost create pentru a fi străbătute.",
+      "Chiar și o pagină pierdută lasă în urmă o reflexie."
+    ]
+  }
+}

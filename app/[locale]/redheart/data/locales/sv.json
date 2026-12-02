@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 skäl att älska rödhåriga",
+    "description": "1000 skäl. Från häxor och eld till filtar och fina stunder. Ett linjärt manifest om rödhåriga och varför de är omöjliga att ignorera.",
+    "keywords": "rödhårig, rött hår, 1000 skäl, manifest, kärlek, rödhåriga, sällsynthet, karaktär, värme, höst, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Förhandsbild av Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis logotyp",
+    "projectAlt": "logotyp för projektet redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Logotyp för projektet Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis logotyp",
+      "langSelect": "Välj språk"
+    }
+  },
+  "hero": {
+    "title": "1000\nSkäl att älska rödhåriga"
+  },
+  "reasons": {
+    "hint": "Du har redan övertygat mig."
+  },
+  "footer": {
+    "title": "Älska varandra.",
+    "links": {
+      "support": "Stöd kärleken"
+    },
+    "copyright": "© 2026 Redheart. Skapad med kärlek till rödhåriga.",
+    "coffeeAlt": "Redheart kaffekopp"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Jede Meinung hat eine andere Seite",
+    "description": "Interaktives Philosophieprojekt über Meinungen, Gegensätze und Wahl. Wechsle die Seiten, erkunde andere Sichtweisen und versuche, mehr zu erkennen.",
+    "keywords": "OPINION, Meinung, Sicht, Philosophie, interaktives Projekt, Perspektiven, Pessimismus, Optimismus, 3D-Würfel, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Vorschaubild von OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-Logo",
+    "projectAlt": "Logo des Projekts OPINION",
+    "langSelect": "Sprache wählen"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "Logo des Projekts OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo von kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Erlebe das Projekt am besten,\nohne die richtige Antwort zu suchen.",
+    "philosophy": "Jede Meinung hat auch eine andere Seite.\nUm sie zu sehen, blättere einfach um.",
+    "swipe": "Blättere überallhin – mit Finger oder Maus.",
+    "keyboard": "Am Computer gehen auch Pfeiltasten und WASD.",
+    "keyboardAlt": "WASD-Tastatur",
+    "mouseAlt": "Maus zur Steuerung",
+    "swipeAlt": "Wischen mit Finger",
+    "losung": "Blättere. Denke. Komm zurück.",
+    "start": "Starten"
+  },
+  "outro": {
+    "title": "Jede Meinung hat auch eine andere Seite.",
+    "description": "Doch keine davon muss die deine sein.",
+    "sides": "Vielleicht geht es nicht ums Wählen einer Seite.",
+    "seen": "Sondern darum, sie alle sehen zu lernen.",
+    "button": "Noch einmal ansehen",
+    "buttonAlt": "Pfeil zurück"
+  },
+  "front": {
+    "title": "Was ist eine Meinung?",
+    "subline": "Ändere deine Sichtweise"
+  },
+  "bottom": {
+    "title": "Wie immer fand die Menschheit eine einfache Lösung.",
+    "subline": "Teile die Menschen einfach in zwei Gruppen ein.",
+    "pessimists": "Pessimisten",
+    "optimists": "Optimisten"
+  },
+  "back": {
+    "title": "Hast du wirklich eine Seite gewählt?",
+    "or": "Oder ...",
+    "conclusion": "hat sie dich gewählt?"
+  },
+  "top": {
+    "title": "Du kennst alle Seiten.",
+    "subline": "Doch du hast nicht",
+    "sublineSecond": "die richtige Seite.",
+    "outro": "Und das ist okay.",
+    "finish": "Reise\nbeenden"
+  },
+  "sides": {
+    "left": {
+      "title": "Die meisten Meinungen sollte man nie aussprechen.",
+      "arguments": {
+        "people": "Alle leben ihr eigenes Leben.\nWas du denkst, interessiert sie nicht.",
+        "dispute": "Die meisten Debatten bringen keine Wahrheit.\nNur einen Sieger.",
+        "silence": "Manchmal ist Schweigen\ndie einzig reife Meinung."
+      }
+    },
+    "right": {
+      "title": "Ohne andere Meinungen hätte sich die Welt nie verändert.",
+      "arguments": {
+        "people": "Jede Idee begann einst\nals Meinung von jemand.",
+        "dispute": "Hätten alle geschwiegen,\nstünde die Welt immer noch still.",
+        "silence": "Auch wenn andere dir widersprechen,\nkönnen deine Worte zum Denken anregen."
+      }
+    }
+  },
+  "footer": {
+    "title": "Vielleicht gab es nie die eine richtige Seite.",
+    "links": {
+      "support": "Andere Sichtweisen unterstützen"
+    },
+    "copyright": "© 2026 OPINION. Vielleicht bist du noch drin.",
+    "coffeeAlt": "OPINION-Kaffeetasse"
+  }
+}

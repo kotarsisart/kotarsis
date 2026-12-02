@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Redacted — Deze fout is niet te herstellen",
+    "description": "Een digitale ervaring over controleverlies. Druk harder. Klik sneller. Probeer opnieuw. Redacted onderzoekt de chaos achter een systeemfout.",
+    "keywords": "redacted, fout, acceptatie, ontkenning, woede, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Voorbeeldafbeelding van Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo van kotarsis",
+    "projectAlt": "logo van project Redacted"
+  },
+  "entry": {
+    "title": "Oeps, er ging iets mis.",
+    "subline": "Dit had anders moeten beginnen.",
+    "paragraph": "Maar nu je hier bent, kun je misschien helpen dit op te lossen.",
+    "button": "Doorgaan"
+  },
+  "contrast": {
+    "title": "De pagina ziet er niet goed uit",
+    "text": "Probeer het contrast te herstellen",
+    "button": "Verder"
+  },
+  "focus": {
+    "title": "Oeps. Onze main-knop is verdwenen",
+    "subline": "Kies wat hem moet vervangen",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Alles onder controle",
+    "hint": "HOUD DE REALITEIT VAST",
+    "subHint": "(klik en houd vast)"
+  },
+  "ship": {
+    "text": "Goed genoeg",
+    "cupHintAlt": "doelpositie",
+    "cupMoveAlt": "verplaatsbare beker"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "logo van project Redacted",
+      "kotarsisAlt": "logo van kotarsis",
+      "languageIconAlt": "Kies een taal"
+    }
+  },
+  "hero": {
+    "projectAlt": "symbool van project Redacted",
+    "title": "Redacted?",
+    "subline": "Verwachte storing.",
+    "button": {
+      "default": "accepteren",
+      "hover": "accepteren?",
+      "accepted": "geaccepteerd"
+    },
+    "errors": [
+      "EEN FOUT IS GEEN MISLUKKING",
+      "EEN FOUT IS INFORMATIE",
+      "EEN FOUT IS EEN STAP"
+    ]
+  },
+  "denial": {
+    "title": "Alles is in orde",
+    "checks": [
+      {
+        "id": "system",
+        "title": "systeemcontrole",
+        "result": "Systeem werkt"
+      },
+      {
+        "id": "issues",
+        "title": "storingscontrole",
+        "result": "Geen kritieke problemen gevonden"
+      },
+      {
+        "id": "loading",
+        "title": "laadcontrole",
+        "result": "Laden is stabiel"
+      }
+    ],
+    "outro": "Alle controles geslaagd.\n(1 waarschuwing genegeerd)"
+  },
+  "anger": {
+    "title": "NEEM DE CONTROLE",
+    "subline": "Herstel alles. Je weet toch hoe.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "HERSTEL HET NU!",
+      "second": "Alles is in orde",
+      "third": "En wat levert dat op?",
+      "fourth": "Dit is geen oplossing.\nDit is woede."
+    }
+  },
+  "bargaining": {
+    "title": "Het werkt bijna",
+    "subline": "En als er een veilige manier is?",
+    "select": "Kies wat zou kunnen helpen.",
+    "press": "Klik op apply als je denkt dat het iets verandert.",
+    "button": "apply changes",
+    "loading": "Gekozen opties toepassen…",
+    "processing": "verwerken…",
+    "options": {
+      "enableFallback": "fallback inschakelen",
+      "reduceLoad": "belasting verlagen",
+      "safeMode": "veilige modus",
+      "retryGently": "voorzichtig opnieuw proberen"
+    },
+    "altCheck": "selectie-indicator"
+  },
+  "overflow": {
+    "title": [
+      "Moeten we echt altijd",
+      "alles onder controle houden?"
+    ],
+    "square": "We willen zo graag perfect zijn.",
+    "triangle": [
+      "We persen ons,",
+      "samen zo goed",
+      "we kunnen, zelfs als",
+      "het ongemakkelijk is",
+      "˚"
+    ],
+    "triangleAlt": "driehoek",
+    "circle": [
+      "Maar mogen we niet",
+      "soms grenzen verleggen?"
+    ]
+  },
+  "depression": {
+    "title": "Geen antwoord",
+    "text1": "geen antwoord",
+    "text2": "je hoeft niet te wachten",
+    "text3": "alles blijft hetzelfde",
+    "text4": "dit verandert niets",
+    "text5": "het maakt niet uit",
+    "text6": "geen verschil",
+    "text7": "dit leidt nergens toe",
+    "text8": "niets verandert",
+    "text9": "zonder effect",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Het werkt nog steeds",
+    "factsLeft": [
+      "Dit is acceptabel",
+      "Het werkt nog steeds"
+    ],
+    "factsRight": [
+      "Sommige fouten zijn gebleven",
+      "Verdere actie is niet nodig"
+    ],
+    "note": [
+      "Dit project ging meer dan eens kapot.",
+      "Het werkte niet zoals gepland.",
+      "Dat was juist de bedoeling."
+    ],
+    "conclusion": {
+      "crossed": "Herstellen is niet verwijderen.",
+      "underline": "Herstellen is integreren."
+    },
+    "restart": "Je kunt altijd terug naar het begin. Niets is definitief"
+  },
+  "footer": {
+    "title": "Einde van het rapport.",
+    "links": {
+      "support": "Steun imperfectie"
+    },
+    "copyright": "© 2026 Redacted. Gebouwd rond een fout.",
+    "coffeeAlt": "Redacted-kopje"
+  }
+}

@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — dove i pensieri diventano trasparenti",
+    "description": "Un luogo dove i pensieri diventano trasparenti come il vetro. Entra e lascia che la luce ti attraversi — è così che inizia la tua catarsi.",
+    "keywords": "kotarsis, catarsi, hub di progetti, mondi digitali, filosofia, trasparenza, vetro, illuminazione, percorso creativo, atmosfera, universo personale",
+    "siteName": "kotarsis",
+    "imgAlt": "Immagine di anteprima di kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "La creazione indipendente come percorso verso la catarsi",
+      "line2": "Creare mondi in cui desideriamo vivere — insieme"
+    },
+    "button": "Aiutami a crescere!"
+  },
+
+  "projects": {
+    "go": "→ vai alla pagina",
+    "comingSoon": "Prossimamente",
+    "oraculux": {
+      "description": "Vuoi un po' di magia? Vuoi conoscere il tuo destino? Chiedi a Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "Fai fatica a concentrarti? Conosco la soluzione al tuo problema:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Errore accettato. \nControllo rifiutato. \nQuesto errore non può essere corretto."
+    },
+
+    "redheart": {
+      "description": "1000 ragioni per amare le persone dai capelli rossi, perché una sola non basta mai."
+    },
+
+    "birthday": {
+      "description": "Una sorpresa di compleanno personale, custodita fino al momento giusto."
+    },
+
+    "censored": {
+      "description": "Il tuo prossimo\nsuperiore sarà\nun algoritmo."
+    },
+
+    "opinion": {
+      "description": "E sei sicuro che questa sia davvero la tua opinione?"
+    }
+  },
+
+  "about": {
+    "title": "Chi sono — e perché creo",
+    "subline": "Creatore indipendente • Sviluppatore • Designer",
+    "description": "Sono un creatore indipendente che esplora l'incontro tra tecnologia, design ed emozioni. Il mio lavoro consiste nel creare prodotti che pensano — e sentono.\nLa catarsi ne è il fondamento: quell'istante in cui la creazione trasforma l'emozione in chiarezza. Attraverso l'arte, il codice e la curiosità, aspiro a costruire mondi in cui desideriamo vivere — insieme.\nOgni progetto fa parte di questo percorso: un riflesso del significato, dell'equilibrio e della ricerca di qualcosa di autentico."
+  },
+
+  "indie": {
+    "title": "Creazione indipendente dall'inizio alla fine",
+    "subline": "Un sistema unico e coerente — dall'idea al rilascio",
+    "outro": "Tutto questo forma un unico insieme continuo. È così che intendo la «creazione indipendente».",
+
+    "alt": {
+      "chain": "catena che collega i diversi livelli",
+      "continuum": "simbolo del continuum creativo",
+
+      "brain": "icona del cervello",
+      "light": "icona della lampadina",
+
+      "palette": "icona della tavolozza",
+      "pencil": "icona della matita",
+
+      "laptop": "icona del computer portatile",
+      "gear": "icona dell'ingranaggio",
+      "instruments": "icona degli strumenti di sviluppo",
+
+      "loop": "icona del ciclo infinito",
+      "world": "icona del mondo",
+
+      "dna": "icona del DNA",
+      "hexa": "icona dell'esagono",
+      "needle": "icona dell'ago"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Livello gestionale",
+        "description": "Insieme definiscono cosa creiamo e perché.",
+        "elements": [
+          "Visione del prodotto — definire lo scopo e la direzione",
+          "Branding — trasformare la visione in una sensazione riconoscibile"
+        ]
+      },
+
+      "design": {
+        "title": "Livello di design",
+        "description": "Insieme creano chiarezza emotiva e fluidità.",
+        "elements": [
+          "Design grafico — dare forma all'identità visiva",
+          "UI/UX — plasmare sensazioni e interazioni"
+        ]
+      },
+
+      "development": {
+        "title": "Livello di sviluppo",
+        "description": "Insieme rendono tangibili i pensieri.",
+        "elements": [
+          "Frontend — esperienze che prendono forma attraverso il codice",
+          "Backend — logica e struttura",
+          "Fullstack — il ponte tra il livello visivo e quello logico"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Livello infrastrutturale",
+        "description": "Insieme sostengono e ampliano ciò che è stato creato.",
+        "elements": [
+          "DevOps — sistemi che respirano",
+          "i18n — il linguaggio dell'universalità"
+        ]
+      },
+
+      "meta": {
+        "title": "Metalivello",
+        "description": "Insieme incarnano lo spirito del creatore indipendente.",
+        "elements": [
+          "Ciclo completo — dall'idea al rilascio",
+          "Design system — armonia tra le parti",
+          "Gestione del prodotto — intrecciare il significato nella struttura"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — un sistema di creazione indipendente",
+    "philosophy1": "«Non un'azienda — ma una trama di creazione.»",
+    "philosophy2": "∞ Creato in modo indipendente · Condiviso liberamente",
+    "warm": "Grazie per essere parte di tutto questo — per il tuo interesse, il tuo sostegno o semplicemente per la tua presenza.",
+    "support": {
+      "text": "Sostieni la mia creazione su Buy Me A Coffee",
+      "alt": "caffè"
+    },
+    "copyright": "© 2026 kotarsis. Tutti i diritti riservati."
+  },
+
+  "notFound": {
+    "title": "La pagina si è dissolta nel vetro",
+    "description": "Hai lasciato i percorsi conosciuti di kotarsis. Ma alcuni frammenti possono ancora essere ricomposti.",
+    "home": "Torna alla pagina iniziale",
+    "worlds": "Mondi conosciuti",
+    "origin": "Non tutti i sentieri sono perduti.",
+    "quotes": [
+      "Alcune pagine scompaiono prima ancora che riusciamo ad aprirle.",
+      "Il vetro ricorda la strada meglio delle persone.",
+      "Non ogni perdita segna la fine del viaggio.",
+      "A volte un errore è semplicemente un altro ingresso.",
+      "Hai trovato il vuoto tra i mondi.",
+      "Non tutti i sentieri sono stati creati per essere percorsi.",
+      "Anche una pagina perduta lascia un riflesso."
+    ]
+  }
+}

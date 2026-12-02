@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "Redacted — Det här felet går inte att fixa",
+    "description": "En digital upplevelse om förlorad kontroll. Tryck hårdare. Klicka snabbare. Försök igen. Redacted utforskar kaoset bakom ett systemfel.",
+    "keywords": "redacted, fel, acceptans, förnekelse, ilska, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Förhandsbild av Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "kotarsis-logotyp",
+    "projectAlt": "logotyp för projektet Redacted"
+  },
+  "entry": {
+    "title": "Hoppsan, något gick fel.",
+    "subline": "Det skulle ha börjat annorlunda.",
+    "paragraph": "Men när du ändå är här kanske du kan hjälpa till att fixa det.",
+    "button": "Fortsätt"
+  },
+  "contrast": {
+    "title": "Sidan ser inte rätt ut",
+    "text": "Försök rätta till kontrasten",
+    "button": "Nästa"
+  },
+  "focus": {
+    "title": "Hoppsan. Vår main-knapp är borta",
+    "subline": "Välj vad som ska ersätta den",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Allt under kontroll",
+    "hint": "HÅLL FAST VID VERKLIGHETEN",
+    "subHint": "(tryck och håll)"
+  },
+  "ship": {
+    "text": "Duger",
+    "cupHintAlt": "målposition",
+    "cupMoveAlt": "flyttbar kopp"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "logotyp för projektet Redacted",
+      "kotarsisAlt": "kotarsis-logotyp",
+      "languageIconAlt": "Välj språk"
+    }
+  },
+  "hero": {
+    "projectAlt": "symbol för projektet Redacted",
+    "title": "Redacted?",
+    "subline": "Förväntat fel.",
+    "button": {
+      "default": "acceptera",
+      "hover": "acceptera?",
+      "accepted": "accepterat"
+    },
+    "errors": [
+      "ETT FEL ÄR INGET MISSLYCKANDE",
+      "ETT FEL ÄR INFORMATION",
+      "ETT FEL ÄR ETT STEG"
+    ]
+  },
+  "denial": {
+    "title": "Allt är i sin ordning",
+    "checks": [
+      {
+        "id": "system",
+        "title": "systemkontroll",
+        "result": "Systemet fungerar"
+      },
+      {
+        "id": "issues",
+        "title": "felkontroll",
+        "result": "Inga kritiska problem hittades"
+      },
+      {
+        "id": "loading",
+        "title": "laddningskontroll",
+        "result": "Laddningen är stabil"
+      }
+    ],
+    "outro": "Alla kontroller godkända.\n(1 varning ignorerad)"
+  },
+  "anger": {
+    "title": "TA KONTROLLEN",
+    "subline": "Fixa allt. Du vet ju hur.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "FIXA DET NU!",
+      "second": "Allt är i sin ordning",
+      "third": "Och vad hjälper det?",
+      "fourth": "Det här är ingen lösning.\nDet är ilska."
+    }
+  },
+  "bargaining": {
+    "title": "Fungerar nästan",
+    "subline": "Tänk om det finns ett säkert sätt?",
+    "select": "Välj det som kan hjälpa.",
+    "press": "Tryck på apply om du tror att det ändrar något.",
+    "button": "apply changes",
+    "loading": "Tillämpar valda alternativ…",
+    "processing": "bearbetar…",
+    "options": {
+      "enableFallback": "aktivera fallback",
+      "reduceLoad": "minska belastningen",
+      "safeMode": "säkert läge",
+      "retryGently": "försök varsamt igen"
+    },
+    "altCheck": "valindikator"
+  },
+  "overflow": {
+    "title": [
+      "Måste vi verkligen alltid",
+      "försöka kontrollera allt?"
+    ],
+    "square": "Vi vill så gärna vara perfekta.",
+    "triangle": [
+      "Vi pressar ihop",
+      "oss, så gott",
+      "vi kan, även när",
+      "det känns obekvämt",
+      "˚"
+    ],
+    "triangleAlt": "triangel",
+    "circle": [
+      "Men kan vi",
+      "inte ibland bara",
+      "gå utanför ramarna?"
+    ]
+  },
+  "depression": {
+    "title": "Inget svar",
+    "text1": "inget svar",
+    "text2": "du behöver inte vänta",
+    "text3": "allt är som förut",
+    "text4": "det ändrar ingenting",
+    "text5": "det spelar ingen roll",
+    "text6": "ingen skillnad",
+    "text7": "det leder ingenstans",
+    "text8": "ingenting förändras",
+    "text9": "utan effekt",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Fungerar fortfarande",
+    "factsLeft": [
+      "Det är acceptabelt",
+      "Det fungerar ännu"
+    ],
+    "factsRight": [
+      "Vissa fel finns kvar",
+      "Inga fler åtgärder behövs"
+    ],
+    "note": [
+      "Det här projektet gick sönder flera gånger.",
+      "Det fungerade inte som planerat.",
+      "Det var själva poängen."
+    ],
+    "conclusion": {
+      "crossed": "Att fixa är inte att ta bort.",
+      "underline": "Att fixa är att integrera."
+    },
+    "restart": "Du kan alltid återvända till början. Inget är slutgiltigt"
+  },
+  "footer": {
+    "title": "Rapporten är avslutad.",
+    "links": {
+      "support": "Stöd det ofullkomliga"
+    },
+    "copyright": "© 2026 Redacted. Skapat kring ett fel.",
+    "coffeeAlt": "Redacted-kopp"
+  }
+}

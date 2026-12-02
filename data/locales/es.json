@@ -1,0 +1,167 @@
+
+{
+  "meta": {
+    "title": "kotarsis — donde los pensamientos se vuelven transparentes",
+    "description": "Un lugar donde los pensamientos se vuelven transparentes como el cristal. Entra y deja que la luz te atraviese — así comienza tu catarsis.",
+    "keywords": "kotarsis, catarsis, centro de proyectos, mundos digitales, filosofía, transparencia, cristal, iluminación, camino creativo, atmósfera, universo personal",
+    "siteName": "kotarsis",
+    "imgAlt": "Imagen de vista previa de kotarsis"
+  },
+
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "La creación independiente como camino hacia la catarsis",
+      "line2": "Crear mundos en los que queramos vivir — juntos"
+    },
+    "button": "¡Ayúdame a crecer!"
+  },
+
+  "projects": {
+    "go": "→ ir a la página",
+    "comingSoon": "Próximamente",
+    "oraculux": {
+      "description": "¿Quieres un poco de magia? ¿Quieres conocer tu destino? ¡Pregúntale a Oraculux!"
+    },
+
+    "concentrator": {
+      "description": "¿Te cuesta concentrarte? Conozco la solución a tu problema:"
+    },
+
+    "minimalism": {
+      "description": "Black, White \nand\n Space Between"
+    },
+
+    "redacted": {
+      "description": "Error aceptado. \nControl rechazado. \nEste error no se puede corregir."
+    },
+
+    "redheart": {
+      "description": "1000 razones para amar a las personas pelirrojas, porque una sola nunca es suficiente."
+    },
+
+    "birthday": {
+      "description": "Una sorpresa de cumpleaños personal, guardada hasta el momento adecuado."
+    },
+
+    "censored": {
+      "description": "Tu próximo\nsuperior será\nun algoritmo."
+    },
+
+    "opinion": {
+      "description": "¿Y estás seguro de que esa opinión es tuya?"
+    }
+  },
+
+  "about": {
+    "title": "Quién soy — y por qué creo",
+    "subline": "Creador independiente • Desarrollador • Diseñador",
+    "description": "Soy un creador independiente que explora la intersección entre la tecnología, el diseño y las emociones. Mi trabajo consiste en crear productos que piensan — y sienten.\nLa catarsis es su fundamento: ese instante en el que la creación transforma la emoción en claridad. A través del arte, el código y la curiosidad, aspiro a construir mundos en los que queramos vivir — juntos.\nCada proyecto forma parte de este camino: un reflejo del sentido, el equilibrio y la búsqueda de algo auténtico."
+  },
+
+  "indie": {
+    "title": "Creación independiente de principio a fin",
+    "subline": "Un sistema íntegro y cohesionado — de la idea al lanzamiento",
+    "outro": "Todo esto forma un único conjunto continuo. Así es como entiendo la «creación independiente».",
+
+    "alt": {
+      "chain": "cadena que conecta las distintas capas",
+      "continuum": "símbolo del continuo creativo",
+
+      "brain": "icono de cerebro",
+      "light": "icono de bombilla",
+
+      "palette": "icono de paleta de colores",
+      "pencil": "icono de lápiz",
+
+      "laptop": "icono de ordenador portátil",
+      "gear": "icono de engranaje",
+      "instruments": "icono de herramientas de desarrollo",
+
+      "loop": "icono de bucle infinito",
+      "world": "icono del mundo",
+
+      "dna": "icono de ADN",
+      "hexa": "icono de hexágono",
+      "needle": "icono de aguja"
+    },
+
+    "layers": {
+      "management": {
+        "title": "Capa de gestión",
+        "description": "Juntos definen qué creamos y por qué.",
+        "elements": [
+          "Visión de producto — definir el propósito y la dirección",
+          "Branding — transformar la visión en una sensación reconocible"
+        ]
+      },
+
+      "design": {
+        "title": "Capa de diseño",
+        "description": "Juntos crean claridad emocional y fluidez.",
+        "elements": [
+          "Diseño gráfico — dar forma a la identidad visual",
+          "UI/UX — dar forma a las sensaciones y las interacciones"
+        ]
+      },
+
+      "development": {
+        "title": "Capa de desarrollo",
+        "description": "Juntos hacen tangibles las ideas.",
+        "elements": [
+          "Frontend — experiencias que cobran forma mediante el código",
+          "Backend — lógica y estructura",
+          "Fullstack — el puente entre las capas visual y lógica"
+        ]
+      },
+
+      "infrastructure": {
+        "title": "Capa de infraestructura",
+        "description": "Juntos sostienen y amplían lo creado.",
+        "elements": [
+          "DevOps — sistemas que respiran",
+          "i18n — el lenguaje de la universalidad"
+        ]
+      },
+
+      "meta": {
+        "title": "Metacapa",
+        "description": "Juntos encarnan el espíritu del creador independiente.",
+        "elements": [
+          "Ciclo completo — de la idea al lanzamiento",
+          "Sistemas de diseño — armonía entre las partes",
+          "Gestión de producto — entretejer el sentido en la estructura"
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "title": "kotarsis — un sistema de creación independiente",
+    "philosophy1": "«No una empresa — sino un patrón de creación.»",
+    "philosophy2": "∞ Creado de forma independiente · Compartido libremente",
+    "warm": "Gracias por formar parte de esto — por tu interés, tu apoyo o simplemente por estar aquí.",
+    "support": {
+      "text": "Apoya mi creación en Buy Me A Coffee",
+      "alt": "café"
+    },
+    "copyright": "© 2026 kotarsis. Todos los derechos reservados."
+  },
+
+  "notFound": {
+    "title": "La página se ha disuelto en el cristal",
+    "description": "Has abandonado los caminos conocidos de kotarsis. Pero algunos fragmentos todavía pueden reunirse.",
+    "home": "Volver al inicio",
+    "worlds": "Mundos conocidos",
+    "origin": "No todos los caminos están perdidos.",
+    "quotes": [
+      "Algunas páginas desaparecen antes de que tengamos tiempo de abrirlas.",
+      "El cristal recuerda el camino mejor que las personas.",
+      "No toda pérdida significa el final del viaje.",
+      "A veces, un error es simplemente otra entrada.",
+      "Has encontrado el vacío entre los mundos.",
+      "No todos los caminos fueron creados para ser recorridos.",
+      "Incluso una página perdida deja un reflejo."
+    ]
+  }
+}
