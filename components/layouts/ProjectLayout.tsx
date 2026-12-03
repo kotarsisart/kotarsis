@@ -3,10 +3,12 @@ import {
   type Messages,
 } from "@/data/I18nProvider";
 
+import type { Locale } from "@/data/locales";
+
 import ScrollRevealProvider from "@/utils/animations/ScrollRevealProvider";
 
 interface ProjectLayoutProps {
-  locale: string;
+  locale: Locale;
   messages: Messages;
   children: React.ReactNode;
   withScrollReveal?: boolean;
