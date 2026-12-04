@@ -85,19 +85,16 @@
     "title": "Vì sao chọn Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "Không cần sạc",
         "title": "Không cần sạc",
         "description": "Chạy bằng ý chí thuần khiết. Sạc bằng ánh nhìn của đồng nghiệp."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "Không cần hướng dẫn",
         "title": "Không cần hướng dẫn",
         "description": "Cứ đặt bên cạnh. Nó biết hết rồi. Có khi còn biết cả bạn."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "Thân thiện với cà phê và mèo",
         "title": "Hợp cà phê, mê mèo",
         "description": "Không phá hỏng thói quen buổi sáng, lại cực hợp tiếng mèo gừ."

@@ -85,19 +85,16 @@
     "title": "Чому саме Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "без зарядки",
         "title": "Працює без підзарядки",
         "description": "Живиться чистим наміром. Підзаряджається поглядами колег."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "без інструкцій",
         "title": "Не потребує інструкцій",
         "description": "Просто розташуйте поруч. Він уже все знає. Можливо, навіть вас."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "дружній до кави й котів",
         "title": "Дружній до кави й котів",
         "description": "Не заважає вашому ранковому ритуалу й чудово поєднується з муркотінням."

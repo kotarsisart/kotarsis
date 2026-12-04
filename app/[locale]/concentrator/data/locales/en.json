@@ -85,19 +85,16 @@
     "title": "Why choose Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "no charge",
         "title": "Works without charging",
         "description": "Powered by pure intent. Recharged by coworkers' glances."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "no instruction",
         "title": "Needs no instructions",
         "description": "Just place it nearby. It already knows everything. Maybe even you."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "coffee/cat friendly",
         "title": "Coffee & cats friendly",
         "description": "Doesn’t interrupt your morning ritual and goes well with purring."

@@ -85,19 +85,16 @@
     "title": "Чаму варта абраць Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "без зарадкі",
         "title": "Працоў без зарадкі",
         "description": "Жывіцца чыстым намерам. Падзараджаецца позіркамі калег."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "без інструкцый",
         "title": "Не патрабуе інструкцый",
         "description": "Проста пастаўце побач. Ён ужо ўсё ведае. Магчыма, нават вас."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "сябруе з кавай і катамі",
         "title": "Сябруе з кавай і катамі",
         "description": "Не перашкаджае вашаму ранішняму рытуалу і цудоўна спалучаецца з муркатаннем."

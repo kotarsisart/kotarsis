@@ -80,19 +80,16 @@
     "title": "Pourquoi choisir Concentrator™ ?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "sans recharge",
         "title": "Marche sans être rechargé",
         "description": "Nourri de volonté pure. Rechargé par les regards des collègues."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "sans mode d'emploi",
         "title": "Aucun mode d'emploi requis",
         "description": "Posez-le à côté. Il sait déjà tout. Même sur vous, peut-être."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "compatible avec le café et les chats",
         "title": "Aime le café et les chats",
         "description": "Respecte votre rituel matinal et adore les ronrons."

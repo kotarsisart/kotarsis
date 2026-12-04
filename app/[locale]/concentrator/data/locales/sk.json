@@ -85,19 +85,16 @@
     "title": "Prečo si vybrať Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "bez nabíjania",
         "title": "Funguje bez nabíjania",
         "description": "Napájaný čistým úmyslom. Dobíja sa pohľadmi kolegov."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "bez návodu",
         "title": "Nepotrebuje návod",
         "description": "Stačí ho položiť vedľa seba. Už vie všetko. Možno aj o vás."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "priateľský ku káve a mačkám",
         "title": "Priateľský ku káve a mačkám",
         "description": "Neruší váš ranný rituál a výborne ladí s pradením."

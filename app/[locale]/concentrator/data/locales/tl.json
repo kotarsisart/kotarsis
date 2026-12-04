@@ -85,19 +85,16 @@
     "title": "Bakit Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "Hindi kailangang i-charge",
         "title": "Walang charging",
         "description": "Gumagana sa purong intensiyon. Nare-recharge sa titig ng mga katrabaho."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "Walang kailangang instruksyon",
         "title": "Walang manual",
         "description": "Ilagay lang sa tabi. Alam na nito ang lahat. Baka pati ikaw."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "Kaibigan ng kape at pusa",
         "title": "Kape at pusa? Ayos!",
         "description": "Hindi istorbo sa ritwal mo sa umaga. Bagay pa sa huni ng pusa."

@@ -80,19 +80,16 @@
     "title": "Waarom kiezen voor Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "opladen niet nodig",
         "title": "Werkt zonder opladen",
         "description": "Draait op pure wilskracht. Laadt op door blikken van collega's."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "zonder handleiding",
         "title": "Geen handleiding nodig",
         "description": "Zet hem ernaast. Hij weet alles al. Misschien ook over jou."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "vriendelijk voor koffie en katten",
         "title": "Dol op koffie en katten",
         "description": "Stoort je ochtendritueel niet en past perfect bij gespin."

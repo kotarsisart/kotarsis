@@ -80,19 +80,16 @@
     "title": "Warum Concentrator™ wählen?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "kein Aufladen nötig",
         "title": "Funktioniert ohne Aufladen",
         "description": "Läuft mit reinem Willen. Lädt durch Blicke der Kollegen."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "ohne Anleitung",
         "title": "Braucht keine Anleitung",
         "description": "Einfach hinstellen. Er weiß alles. Vielleicht auch über Sie."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "kaffee- und katzenfreundlich",
         "title": "Mag Kaffee und Katzen",
         "description": "Stört Ihr Morgenritual nicht und passt perfekt zum Schnurren."

@@ -85,19 +85,16 @@
     "title": "Zašto odabrati Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "bez punjenja",
         "title": "Radi bez punjenja",
         "description": "Pogonjen čistom namjerom. Puni se pogledima kolega."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "bez uputa",
         "title": "Ne trebaju mu upute",
         "description": "Samo ga postavi pored sebe. Već sve zna. Možda čak i tebe."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "prijatelj mačaka i kave",
         "title": "Prijatelj kave i mačaka",
         "description": "Ne ometa tvoj jutarnji ritual i savršeno se slaže s predenjem."

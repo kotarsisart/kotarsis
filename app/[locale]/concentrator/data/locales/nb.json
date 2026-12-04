@@ -80,19 +80,16 @@
     "title": "Hvorfor velge Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "trenger ikke lading",
         "title": "Fungerer uten lading",
         "description": "Drives av ren vilje. Lades av blikk fra kolleger."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "uten bruksanvisning",
         "title": "Trenger ingen veiledning",
         "description": "Bare sett den ved siden av. Den vet alt. Kanskje om deg."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "vennlig mot kaffe og katter",
         "title": "Glad i kaffe og katter",
         "description": "Forstyrrer ikke morgenritualet og passer til maling."
