@@ -8,12 +8,24 @@ export type SubGroup =
   | "Romance"
   | "Middle East";
 
+export type WritingScript =
+  | "latin"
+  | "cyrillic"
+  | "japanese"
+  | "hangul"
+  | "han-simplified"
+  | "han-traditional"
+  | "devanagari"
+  | "bengali"
+  | "arabic";
+
 interface LanguageConfig {
   name: string;
   flag: string;
   og: string;
   mainGroup: MainGroup;
   subGroup: SubGroup;
+  script: WritingScript;
   dir?: "rtl",
 }
 
@@ -24,6 +36,7 @@ export const languageConfig = {
     og: "uk_UA",
     mainGroup: "Slavic",
     subGroup: "East",
+    script: "cyrillic",
   },
   be: {
     name: "Беларуская",
@@ -31,6 +44,7 @@ export const languageConfig = {
     og: "be_BY",
     mainGroup: "Slavic",
     subGroup: "East",
+    script: "cyrillic",
   },
   ru: {
     name: "Русский",
@@ -38,6 +52,7 @@ export const languageConfig = {
     og: "ru_RU",
     mainGroup: "Slavic",
     subGroup: "East",
+    script: "cyrillic",
   },
   pl: {
     name: "Polski",
@@ -45,6 +60,7 @@ export const languageConfig = {
     og: "pl_PL",
     mainGroup: "Slavic",
     subGroup: "West",
+    script: "latin",
   },
   cs: {
     name: "Čeština",
@@ -52,6 +68,7 @@ export const languageConfig = {
     og: "cs_CZ",
     mainGroup: "Slavic",
     subGroup: "West",
+    script: "latin",
   },
   sk: {
     name: "Slovenčina",
@@ -59,6 +76,7 @@ export const languageConfig = {
     og: "sk_SK",
     mainGroup: "Slavic",
     subGroup: "West",
+    script: "latin",
   },
   bg: {
     name: "Български",
@@ -66,6 +84,7 @@ export const languageConfig = {
     og: "bg_BG",
     mainGroup: "Slavic",
     subGroup: "South",
+    script: "cyrillic",
   },
   sr: {
     name: "Srpski",
@@ -73,6 +92,7 @@ export const languageConfig = {
     og: "sr_RS",
     mainGroup: "Slavic",
     subGroup: "South",
+    script: "latin",
   },
   hr: {
     name: "Hrvatski",
@@ -80,6 +100,7 @@ export const languageConfig = {
     og: "hr_HR",
     mainGroup: "Slavic",
     subGroup: "South",
+    script: "latin",
   },
   sl: {
     name: "Slovenščina",
@@ -87,6 +108,7 @@ export const languageConfig = {
     og: "sl_SI",
     mainGroup: "Slavic",
     subGroup: "South",
+    script: "latin",
   },
   mk: {
     name: "Македонски",
@@ -94,6 +116,7 @@ export const languageConfig = {
     og: "mk_MK",
     mainGroup: "Slavic",
     subGroup: "South",
+    script: "cyrillic",
   },
 
   en: {
@@ -102,6 +125,7 @@ export const languageConfig = {
     og: "en_US",
     mainGroup: "European",
     subGroup: "Germanic",
+    script: "latin",
   },
   de: {
     name: "Deutsch",
@@ -109,6 +133,7 @@ export const languageConfig = {
     og: "de_DE",
     mainGroup: "European",
     subGroup: "Germanic",
+    script: "latin",
   },
   nl: {
     name: "Nederlands",
@@ -116,6 +141,7 @@ export const languageConfig = {
     og: "nl_NL",
     mainGroup: "European",
     subGroup: "Germanic",
+    script: "latin",
   },
   sv: {
     name: "Svenska",
@@ -123,6 +149,7 @@ export const languageConfig = {
     og: "sv_SE",
     mainGroup: "European",
     subGroup: "Germanic",
+    script: "latin",
   },
   nb: {
     name: "Norsk",
@@ -130,6 +157,7 @@ export const languageConfig = {
     og: "nb_NO",
     mainGroup: "European",
     subGroup: "Germanic",
+    script: "latin",
   },
 
   fr: {
@@ -138,6 +166,7 @@ export const languageConfig = {
     og: "fr_FR",
     mainGroup: "European",
     subGroup: "Romance",
+    script: "latin",
   },
   es: {
     name: "Español",
@@ -145,6 +174,7 @@ export const languageConfig = {
     og: "es_ES",
     mainGroup: "European",
     subGroup: "Romance",
+    script: "latin",
   },
   pt: {
     name: "Português",
@@ -152,6 +182,7 @@ export const languageConfig = {
     og: "pt_BR",
     mainGroup: "European",
     subGroup: "Romance",
+    script: "latin",
   },
   it: {
     name: "Italiano",
@@ -159,6 +190,7 @@ export const languageConfig = {
     og: "it_IT",
     mainGroup: "European",
     subGroup: "Romance",
+    script: "latin",
   },
   ro: {
     name: "Română",
@@ -166,6 +198,7 @@ export const languageConfig = {
     og: "ro_RO",
     mainGroup: "European",
     subGroup: "Romance",
+    script: "latin",
   },
 
   zh: {
@@ -174,6 +207,7 @@ export const languageConfig = {
     og: "zh_CN",
     mainGroup: "Asian",
     subGroup: "East",
+    script: "han-simplified",
   },
   ja: {
     name: "日本語",
@@ -181,6 +215,7 @@ export const languageConfig = {
     og: "ja_JP",
     mainGroup: "Asian",
     subGroup: "East",
+    script: "japanese",
   },
   ko: {
     name: "한국어",
@@ -188,6 +223,7 @@ export const languageConfig = {
     og: "ko_KR",
     mainGroup: "Asian",
     subGroup: "East",
+    script: "hangul",
   },
 
   hi: {
@@ -196,6 +232,7 @@ export const languageConfig = {
     og: "hi_IN",
     mainGroup: "Asian",
     subGroup: "South",
+    script: "devanagari",
   },
   bn: {
     name: "বাংলা",
@@ -203,6 +240,7 @@ export const languageConfig = {
     og: "bn_BD",
     mainGroup: "Asian",
     subGroup: "South",
+    script: "bengali",
   },
   vi: {
     name: "Tiếng Việt",
@@ -210,6 +248,7 @@ export const languageConfig = {
     og: "vi_VN",
     mainGroup: "Asian",
     subGroup: "South",
+    script: "latin",
   },
   tl: {
     name: "Filipino",
@@ -217,8 +256,9 @@ export const languageConfig = {
     og: "fil_PH",
     mainGroup: "Asian",
     subGroup: "South",
+    script: "latin",
   },
-
+  
   ar: {
     name: "العربية",
     flag: "arabic",
@@ -226,6 +266,7 @@ export const languageConfig = {
     mainGroup: "Asian",
     subGroup: "Middle East",
     dir: "rtl",
+    script: "arabic",
   },
   fa: {
     name: "فارسی",
@@ -234,6 +275,7 @@ export const languageConfig = {
     mainGroup: "Asian",
     subGroup: "Middle East",
     dir: "rtl",
+    script: "arabic",
   },
 } as const satisfies Record<string, LanguageConfig>;
 
@@ -246,11 +288,22 @@ export const locales = Object.keys(
 export function getLocaleDirection(
   locale: string,
 ): "ltr" | "rtl" {
-  if (!(locale in languageConfig)) {
+  if (!Object.hasOwn(languageConfig, locale)) {
     return "ltr";
   }
 
-  const config = languageConfig[locale as Locale]
+  const config: LanguageConfig =
+    languageConfig[locale as Locale];
 
-  return "dir" in config ? config.dir : "ltr";
+  return config.dir ?? "ltr";
+}
+
+export function getLocaleScript(
+  locale: string,
+): WritingScript {
+  if (!Object.hasOwn(languageConfig, locale)) {
+    return "latin";
+  }
+
+  return languageConfig[locale as Locale].script;
 }
