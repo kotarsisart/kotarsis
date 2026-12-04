@@ -21,6 +21,7 @@ import pt from "./locales/pt.json";
 import ro from "./locales/ro.json";
 import vi from "./locales/vi.json";
 import tl from "./locales/tl.json";
+import ja from "./locales/ja.json";
 
 /*
 |--------------------------------------------------------------------------
@@ -56,6 +57,7 @@ export const messages = {
   ro,
   vi,
   tl,
+  ja,
 };
 
 export type Locale = keyof typeof messages;

@@ -9,6 +9,9 @@ import "@fontsource/great-vibes";
 import "@fontsource/balsamiq-sans";
 import "@fontsource-variable/roboto-slab";
 import "@fontsource-variable/jost";
+import "@fontsource/m-plus-rounded-1c/500.css";
+import "@fontsource/m-plus-rounded-1c/700.css";
+import "@fontsource/m-plus-rounded-1c/800.css";
 
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 

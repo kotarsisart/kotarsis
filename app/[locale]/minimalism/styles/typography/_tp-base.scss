@@ -1,6 +1,11 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Comfortaa Variable", "Manrope Variable", "Inter Variable", sans-serif;
+  --font-primary:
+    "M PLUS Rounded 1c",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable",
+    sans-serif;
 
   /* === FONT WEIGHTS === */
   --font-weight-light: 300;
@@ -23,5 +28,13 @@ h1, h2, h3, h4, h5, h6 {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-family: var(--font-primary);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-medium);
+}
+
+:root:lang(ja) {
+  --font-primary:
+    "M PLUS Rounded 1c",
+    "Hiragino Maru Gothic ProN",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
 }

@@ -21,6 +21,7 @@ import pt from './pt.json';
 import ro from './ro.json';
 import vi from './vi.json';
 import tl from './tl.json';
+import ja from './ja.json';
 
 export const commonMessages = {
   be,
@@ -46,4 +47,5 @@ export const commonMessages = {
   ro,
   vi,
   tl,
+  ja,
 }

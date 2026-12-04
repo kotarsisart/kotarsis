@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Minimalism — 過剰を削ぎ落とし、構造を残す",
+    "description": "構造、対比、意味を探求するミニマルなプロジェクト。本当に大切なものを見つめるために、余分なものをすべて削ぎ落とす。",
+    "keywords": "ミニマリズム, 構造, デザイン, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Minimalismのプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "minimalismプロジェクトのロゴ",
+    "langSelect": "言語を選択"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Minimalismプロジェクトのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ"
+    }
+  },
+
+  "hero": {
+    "title": "余分なものを削ぎ落としたら、何が残るのか",
+    "subtitle": "— 色彩さえも？"
+  },
+
+  "manifesto": {
+    "title": "削ぎ落とすことは、失うことではない。本質を見つけることだ。",
+    "blocks": [
+      [
+        "色彩はいらない。",
+        "効果はいらない。",
+        "装飾はいらない。"
+      ],
+      [
+        "ただ、対比。",
+        "ただ、構造。",
+        "ただ、意味。"
+      ]
+    ]
+  },
+
+  "structure": {
+    "title": "色彩が死ぬとき、構造が語り始める。",
+    "items": [
+      {
+        "key": "square",
+        "label": "均衡",
+        "alt": "正方形 — 均衡"
+      },
+      {
+        "key": "circle",
+        "label": "階層",
+        "alt": "円 — 階層"
+      },
+      {
+        "key": "triangle",
+        "label": "律動",
+        "alt": "三角形 — 律動"
+      }
+    ],
+    "outro": [
+      "骨まで削ぎ落としたデザイン。",
+      "それでもまだ、息をしているのか。"
+    ]
+  },
+
+  "interpretation": {
+    "title": "すべてを取り除け。残るものこそ、真実だ。",
+    "lines": [
+      "ここに隠された意味はない。",
+      "",
+      "構造は説明ではない。",
+      "構造は条件だ。",
+      "",
+      "均衡は正方形ではない。",
+      "階層は円ではない。",
+      "律動は三角形ではない。",
+      "",
+      "意味は形に宿るのではない。",
+      "",
+      "構造は沈黙する。",
+      "語るのは、あなた自身だ。"
+    ]
+  },
+
+  "negation": {
+    "title": "これはスタイルではない"
+  },
+
+  "conclusion": {
+    "title": "これは能力だ。",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "三角形"
+      },
+      {
+        "key": "square",
+        "alt": "正方形"
+      },
+      {
+        "key": "circle",
+        "alt": "円"
+      }
+    ],
+    "boasting": [
+      "無から意味を生み出せるなら、",
+      "どんなものからでも意味を生み出せる。"
+    ],
+    "octahedronAlt": "八面体"
+  },
+
+  "footer": {
+    "title": "これで十分だ。",
+    "links": {
+      "support": "シンプルさを支援する"
+    },
+    "copyright": "© 2026 Minimalism. ミニマリズムへの敬意を込めて制作。",
+    "coffeeAlt": "Minimalismのコーヒーカップ"
+  }
+}
