@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "title": "Concentrator™ — 集中力向上デバイス",
+    "description": "Concentrator™で努力せずに集中。次世代のインタラクティブな注意力トレーニングデバイス。",
+    "keywords": "concentrator, 集中力, 注意力, フォーカス, 生産性, kotarsis",
+    "siteName": "Concentrator™",
+    "imgAlt": "Concentrator™のプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "Concentrator™プロジェクトのロゴ"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Concentrator™",
+      "projectAlt": "Concentrator™プロジェクトのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ"
+    },
+    "slogan": "認知エネルギーを安定させよう。",
+    "focus": {
+      "label": "集中："
+    },
+    "langButton": {
+      "default": "言語を選択"
+    }
+  },
+
+  "hero": {
+    "slogan": "努力せずに、集中する",
+    "title": "Concentrator™",
+    "outro": "次世代の集中テクノロジー",
+    "button": {
+      "default": "集中モード起動",
+      "active": "集中モード起動中！"
+    },
+    "counter": {
+      "label": "集中に成功した人数"
+    },
+    "cognitive": "認知同期が完了しました",
+    "image": {
+      "alt": "Concentratorデバイス"
+    }
+  },
+
+  "hiw": {
+    "title": "Concentrator™の仕組みは？",
+    "steps": {
+      "laptop": {
+        "alt": "ノートパソコン",
+        "text": "そばに置くだけ"
+      },
+      "off": {
+        "alt": "何もしないデバイス",
+        "text": "何もしません"
+      },
+      "flame": {
+        "alt": "猛烈に働く人",
+        "text": "あなたは猛烈に働く"
+      }
+    }
+  },
+
+  "story": {
+    "title": "Concentrator™誕生秘話",
+    "paragraphs": [
+      "カルパティア山脈の地下にある忘れ去られた研究所で、風変わりな科学者たちが純粋な集中力からなる振動場を発見しました。",
+      "7年間にわたる失敗続きの実験、激しい議論、そして大量にこぼされたコーヒーの末、彼らはついにそのエネルギーをひとつのデバイス——Concentrator™に封じ込めることに成功しました。",
+      "カフェイン頼みのサイドプロジェクトとして始まった研究は、やがて「集中力事件」と呼ばれる現象を引き起こしました。研究所の観葉植物は2倍の大きさに成長し、猫が数独を解いたのです。",
+      "自分たちが発見した力の大きさに気づいたチームは、理論神経化学者たち、売れなかったマジシャン1人、そして料理教室だと思って参加したインターン1人とともに、この現象の安定化に奔走しました。",
+      "ご使用は慎重に。副作用として、前例のない生産性の向上や、奇妙な使命感が生じる可能性があります。"
+    ],
+    "quote": {
+      "text": "仕組みはわからなかった。でも、確かに動いた。",
+      "author": "コスチュク教授"
+    },
+    "image": {
+      "alt": "Concentratorの誕生秘話"
+    }
+  },
+
+  "benefits": {
+    "title": "Concentrator™が選ばれる理由",
+    "cards": [
+      {
+        "alt": "充電不要",
+        "title": "充電は一切不要",
+        "description": "純粋な意志で動作。同僚の視線で充電されます。"
+      },
+      {
+        "alt": "説明書不要",
+        "title": "説明書も不要",
+        "description": "そばに置くだけ。すべてお見通しです。あなたのことさえも。"
+      },
+      {
+        "alt": "コーヒーと猫に優しい",
+        "title": "コーヒーと猫に優しい",
+        "description": "朝の習慣を邪魔せず、猫のゴロゴロ音とも相性抜群。"
+      }
+    ]
+  },
+
+  "comparison": {
+    "title": "Concentrator™と普通のタイマーを比較",
+    "headers": ["比較項目", "Concentrator™", "普通のタイマー"],
+    "rows": [
+      {
+        "parameter": "集中力アップ",
+        "concentrator": "+300%",
+        "regular": "0%"
+      },
+      {
+        "parameter": "電源",
+        "concentrator": "不要",
+        "regular": "必要"
+      },
+      {
+        "parameter": "科学的価値",
+        "concentrator": "疑似科学",
+        "regular": "なし"
+      },
+      {
+        "parameter": "防水性能",
+        "concentrator": "IP68",
+        "regular": "低い"
+      }
+    ]
+  },
+
+  "concentratorOnline": {
+    "title": "Concentrator™ Online",
+    "subline": "集中力の未来は、すでにブラウザの中に。",
+    "agreement": {
+      "button": "ライセンス契約",
+      "note": "必読です。読み飛ばしても。"
+    },
+    "timer": {
+      "progressAriaLabel": "集中の進行状況"
+    },
+    "status": {
+      "ready": {
+        "title": "集中待機中",
+        "description": "デバイスのボタンを押して起動してください。"
+      },
+      "active": {
+        "title": "完全集中モード起動中",
+        "description": "どうか、この状況を真剣に受け止めてください。"
+      },
+      "stopped": {
+        "title": "もう集中は十分ですか？",
+        "description": "デバイスは停止しました。そろそろ仕事を始められるかもしれません。"
+      },
+      "completed": {
+        "title": "おめでとうございます！集中達成！",
+        "description": "これで仕事を始められます。できれば、このサイト以外で。"
+      }
+    },
+    "notifications": {
+      "15": "集中力が湧いてきたのを感じますか？",
+      "45": "集中力が高まっています。おそらく。",
+      "90": "この通知に気を取られないでください。",
+      "150": "もうすぐ仕事を始める準備が整います。",
+      "closeAriaLabel": "通知を閉じる"
+    }
+  },
+
+  "agreementModal": {
+    "title": "ライセンス契約",
+    "description": "必読です。読み飛ばすと決めた場合でも。",
+    "closeAriaLabel": "契約書を閉じる",
+    "pageInfo": {
+      "loading": "契約書を読み込み中…",
+      "loadingFailed": "契約書のページを読み込めませんでした。",
+      "loadingProgress": "進行バーからページへ移動",
+      "prefix": "ページ",
+      "separator": "／",
+      "retry": "再試行",
+      "downloadTitle": "HTML形式でダウンロード（PDF保存可能）",
+      "goToClause": "条項へ移動",
+      "returnToClause": "条項へ戻る",
+      "pageNumber": "ページ番号",
+      "enterPage": "ページ番号を入力：",
+      "goToPage": "移動"
+    },
+    "navigation": {
+      "ariaLabel": "契約書のナビゲーション",
+      "previous": "前へ",
+      "next": "次へ"
+    },
+    "actions": {
+      "accept": "全部読みました",
+      "skip": "読んでないけど続ける"
+    },
+    "disclaimer": "法律知識の有無にかかわらず、あなたの決定は受け入れられます。",
+    "export": {
+      "title": "ライセンス契約",
+      "publishedPages": "公開ページ数",
+      "printHint": "PDFとして保存するには、ブラウザでファイルを開き、「印刷」→「PDFとして保存」を選択してください。"
+    }
+  },
+
+  "availability": {
+    "promotions": {
+      "up": "集中力フィールドで動作する新型スマートフォン「CPhone」の先行テスターになりませんか？今すぐConcentrator™を注文して、テスト参加権と試作機の予約枠を確保しましょう。",
+      "down": "Concentrator™はまだ第一段階にすぎません。現在、私たちは多層的な認知エコシステムを構築中です。CPhoneはその未来への入り口。ベータテストはまもなく開始——準備はいいですか？"
+    },
+    "title": {
+      "part1": "残りわずか",
+      "part2": "台／全"
+    },
+    "timer": {
+      "label": "キャンペーン終了まで"
+    },
+    "image": {
+      "alt": "Concentrator機器"
+    },
+    "messages": {
+      "normal": "一歩先へ——今すぐConcentrator™を注文！",
+      "unavailable": "集中力を利用できません。自己制御セッションを実施してください。"
+    },
+    "buttons": {
+      "try": "購入を試みる",
+      "soldout": "残念、手遅れです！"
+    }
+  },
+
+  "gallery": {
+    "title": "デバイスギャラリー",
+    "alts": {
+      "front": "正面",
+      "side": "側面",
+      "top": "上面",
+      "press": "ボタンを押す様子",
+      "interior": "室内での設置例",
+      "meditation": "瞑想",
+      "equipment": "機器",
+      "hands": "手に持った様子",
+      "full": "室内での全体像"
+    }
+  },
+
+  "reviews": {
+    "title": "ユーザーレビュー",
+    "items": [
+      {
+        "text": "「一晩で卒論審査に合格した。どうやったのか自分でもわからない。」",
+        "author": "Jakub",
+        "date": "21.05.2025"
+      },
+      {
+        "text": "「TikTokを削除した。効果があった。」",
+        "author": "James",
+        "date": "15.04.2025"
+      },
+      {
+        "text": "「Concentrator™はただ置いてあった。私はじっとしていなかった。」",
+        "author": "Olena",
+        "date": "12.03.2025"
+      },
+      {
+        "text": "「以前はYouTubeを開いていた。今は目を開いている。」",
+        "author": "Emily",
+        "date": "06.04.2025"
+      },
+      {
+        "text": "「10分だけ座るつもりが、気づけば6時間経っていた。」",
+        "author": "Ivan",
+        "date": "25.04.2025"
+      },
+      {
+        "text": "「報告書を提出して洗濯も終えた。同時に。」",
+        "author": "Carlos",
+        "date": "29.03.2025"
+      },
+      {
+        "text": "「休憩を忘れた。食事も忘れた。」",
+        "author": "Dmytro",
+        "date": "03.05.2025"
+      },
+      {
+        "text": "「猫がそばにいても、集中力は途切れなかった。」",
+        "author": "Katya",
+        "date": "14.04.2025"
+      },
+      {
+        "text": "「ただ電源を入れただけ。あとは伝説になった。」",
+        "author": "Marta",
+        "date": "18.03.2025"
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "よくある質問",
+    "items": [
+      {
+        "q": "Concentrator™はどう動くの？",
+        "a": "疑似科学的なパルスと想像力で、集中力を300%向上させます。"
+      },
+      {
+        "q": "なぜConcentrator™は何もしないの？",
+        "a": "必要なことは、もうすべて済ませたからです。"
+      },
+      {
+        "q": "乗り物の中でも使える？",
+        "a": "はい。特に、違反切符の細かい文字に集中したいときにおすすめです。"
+      },
+      {
+        "q": "副作用はある？",
+        "a": "あるのは思わぬ成功だけ。生産性、魅力、ユーモアのセンスが向上します。"
+      },
+      {
+        "q": "自分の国では合法？",
+        "a": "技術的には、はい。"
+      },
+      {
+        "q": "2台同時に使える？",
+        "a": "脳が2つあるなら可能です。"
+      }
+    ]
+  },
+
+  "order": {
+    "form": {
+      "title": "集中力を注文",
+      "placeholders": {
+        "name": "お名前",
+        "comment": "コメント・ご質問"
+      },
+      "labels": {
+        "submit": "集中力を注文",
+        "sending": "送信中..."
+      },
+      "messages": {
+        "nameRequired": "お名前を入力してください 🥺",
+        "validEmail": "正しいメールアドレスを入力してください",
+        "noNumbers": "お名前に数字を使わないでください 😊",
+        "success": "フォームを送信しました！"
+      }
+    },
+    "delivery": {
+      "title": "透明性の高い配送",
+      "steps": [
+        {
+          "title": "注文完了",
+          "description": "サイトで注文を受け付けました"
+        },
+        {
+          "title": "準備・発送",
+          "description": "訓練されたハトがお届けします"
+        },
+        {
+          "title": "商品到着",
+          "description": "生産性アップのおまけ付き"
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "nav": {
+      "links": {
+        "hiw": "仕組み",
+        "reviews": "レビュー",
+        "order": "注文",
+        "faq": "よくある質問"
+      },
+      "team": "コーヒーと履歴書を送る"
+    },
+    "links": {
+      "support": "コーヒー実験を支援"
+    },
+    "copyright": "© 2026 Concentrator™ 愛と疑似科学で作られました。無断転載を禁じます。"
+  }
+}

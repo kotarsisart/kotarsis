@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "title": "Concentrator™ — 집중력 향상 장치",
+    "description": "Concentrator™와 함께 노력 없이 집중하세요. 주의력 훈련을 위한 차세대 인터랙티브 장치입니다.",
+    "keywords": "concentrator, 집중력, 주의력, 집중, 생산성, kotarsis",
+    "siteName": "Concentrator™",
+    "imgAlt": "Concentrator™ 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "Concentrator™ 프로젝트 로고"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Concentrator™",
+      "projectAlt": "Concentrator™ 프로젝트 로고",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 로고"
+    },
+    "slogan": "인지 에너지를 안정화하세요.",
+    "focus": {
+      "label": "집중:"
+    },
+    "langButton": {
+      "default": "언어 선택"
+    }
+  },
+
+  "hero": {
+    "slogan": "노력 없이 집중하세요",
+    "title": "Concentrator™",
+    "outro": "차세대 집중 기술",
+    "button": {
+      "default": "집중 모드 활성화",
+      "active": "집중 모드 활성화!"
+    },
+    "counter": {
+      "label": "이미 집중에 성공한 사람"
+    },
+    "cognitive": "인지 동기화 완료",
+    "image": {
+      "alt": "Concentrator 장치"
+    }
+  },
+
+  "hiw": {
+    "title": "Concentrator™는 어떻게 작동하나요?",
+    "steps": {
+      "laptop": {
+        "alt": "노트북",
+        "text": "옆에 놓으세요"
+      },
+      "off": {
+        "alt": "아무것도 하지 않는 장치",
+        "text": "아무것도 안 합니다"
+      },
+      "flame": {
+        "alt": "열심히 일하는 모습",
+        "text": "당신은 미친 듯이 일합니다"
+      }
+    }
+  },
+
+  "story": {
+    "title": "Concentrator™의 탄생",
+    "paragraphs": [
+      "카르파티아산맥 지하의 잊힌 연구소에서 괴짜 과학자들이 순수한 집중력으로 이루어진 진동장을 발견했습니다.",
+      "7년간의 실패한 실험과 격렬한 논쟁, 그리고 수없이 쏟아진 커피 끝에 그들은 마침내 이 에너지를 하나의 장치, Concentrator™에 담아내는 데 성공했습니다.",
+      "카페인의 힘으로 시작된 작은 사이드 프로젝트는 곧 오늘날 '집중 사건'이라 불리는 현상을 일으켰습니다. 연구실의 화분 속 고무나무는 두 배로 자랐고, 고양이 한 마리는 스도쿠를 풀었습니다.",
+      "자신들이 발견한 힘의 규모를 깨달은 연구팀은 이 현상을 안정화하기 위해 서둘렀습니다. 팀에는 이론 신경화학자들, 실패한 마술사 한 명, 그리고 요리 강좌인 줄 알고 지원한 인턴 한 명이 있었습니다.",
+      "주의해서 사용하세요. 부작용으로 전례 없는 생산성 향상과 묘한 사명감이 나타날 수 있습니다."
+    ],
+    "quote": {
+      "text": "어떻게 작동하는지는 몰랐습니다. 하지만 작동하긴 했죠.",
+      "author": "코스튜크 교수"
+    },
+    "image": {
+      "alt": "Concentrator의 탄생 이야기"
+    }
+  },
+
+  "benefits": {
+    "title": "왜 Concentrator™를 선택해야 할까요?",
+    "cards": [
+      {
+        "alt": "충전 불필요",
+        "title": "충전이 필요 없습니다",
+        "description": "순수한 의지로 작동합니다. 동료들의 시선으로 충전됩니다."
+      },
+      {
+        "alt": "설명서 불필요",
+        "title": "설명서도 필요 없습니다",
+        "description": "그냥 옆에 놓으세요. 이미 모든 걸 알고 있습니다. 어쩌면 당신에 대해서도요."
+      },
+      {
+        "alt": "커피와 고양이 친화적",
+        "title": "커피와 고양이에게 친화적",
+        "description": "아침의 일상을 방해하지 않으며 고양이의 골골송과 완벽하게 어울립니다."
+      }
+    ]
+  },
+
+  "comparison": {
+    "title": "Concentrator™ vs 일반 타이머",
+    "headers": ["비교 항목", "Concentrator™", "일반 타이머"],
+    "rows": [
+      {
+        "parameter": "집중력 향상",
+        "concentrator": "+300%",
+        "regular": "0%"
+      },
+      {
+        "parameter": "전원",
+        "concentrator": "불필요",
+        "regular": "필요"
+      },
+      {
+        "parameter": "과학적 가치",
+        "concentrator": "유사과학",
+        "regular": "없음"
+      },
+      {
+        "parameter": "방수 성능",
+        "concentrator": "IP68",
+        "regular": "낮음"
+      }
+    ]
+  },
+
+  "concentratorOnline": {
+    "title": "Concentrator™ Online",
+    "subline": "집중의 미래가 이미 브라우저 안에 있습니다.",
+    "agreement": {
+      "button": "라이선스 계약",
+      "note": "반드시 읽어야 합니다. 건너뛰더라도요."
+    },
+    "timer": {
+      "progressAriaLabel": "집중 진행률"
+    },
+    "status": {
+      "ready": {
+        "title": "집중 대기 중",
+        "description": "장치의 버튼을 눌러 활성화하세요."
+      },
+      "active": {
+        "title": "완전 집중 모드 활성화",
+        "description": "지금 벌어지는 일을 진지하게 받아들여 주세요."
+      },
+      "stopped": {
+        "title": "벌써 충분히 집중하셨나요?",
+        "description": "장치가 꺼졌습니다. 이제 일을 시작할 준비가 되었을지도 모릅니다."
+      },
+      "completed": {
+        "title": "축하합니다! 집중에 성공했습니다.",
+        "description": "이제 일을 시작하셔도 됩니다. 가능하면 이 사이트 밖에서요."
+      }
+    },
+    "notifications": {
+      "15": "벌써 집중력이 솟아나는 게 느껴지시나요?",
+      "45": "집중력이 높아지고 있습니다. 아마도요.",
+      "90": "이 알림 때문에 집중력이 흐트러지지 않도록 하세요.",
+      "150": "이제 거의 일을 시작할 준비가 되었습니다.",
+      "closeAriaLabel": "알림 닫기"
+    }
+  },
+
+  "agreementModal": {
+    "title": "라이선스 계약",
+    "description": "반드시 읽어야 합니다. 건너뛰기로 결정했더라도요.",
+    "closeAriaLabel": "계약서 닫기",
+    "pageInfo": {
+      "loading": "계약서를 불러오는 중…",
+      "loadingFailed": "계약서 페이지를 불러오지 못했습니다.",
+      "loadingProgress": "진행 표시줄에서 페이지로 이동",
+      "prefix": "페이지",
+      "separator": "/",
+      "retry": "다시 시도",
+      "downloadTitle": "HTML 문서 다운로드(PDF로 저장 가능)",
+      "goToClause": "조항으로 이동",
+      "returnToClause": "조항으로 돌아가기",
+      "pageNumber": "페이지 번호",
+      "enterPage": "페이지 번호 입력:",
+      "goToPage": "이동"
+    },
+    "navigation": {
+      "ariaLabel": "계약서 탐색",
+      "previous": "이전",
+      "next": "다음"
+    },
+    "actions": {
+      "accept": "전부 읽었습니다",
+      "skip": "안 읽었지만 계속하기"
+    },
+    "disclaimer": "법률 지식 수준과 관계없이 귀하의 결정은 받아들여집니다.",
+    "export": {
+      "title": "라이선스 계약",
+      "publishedPages": "게시된 페이지 수",
+      "printHint": "PDF로 저장하려면 브라우저에서 파일을 열고 '인쇄' → 'PDF로 저장'을 선택하세요."
+    }
+  },
+
+  "availability": {
+    "promotions": {
+      "up": "집중력 필드로 작동하는 새로운 스마트폰 CPhone의 초기 테스터가 되어 보세요! 지금 Concentrator™를 주문하면 테스트 참여 권한을 얻고 시제품을 예약할 수 있습니다.",
+      "down": "Concentrator™는 시작에 불과했습니다. 이제 우리는 다층적 인지 생태계를 구축하고 있으며, CPhone은 그 미래로 향하는 관문입니다. 베타 테스트가 곧 시작됩니다. 준비되셨나요?"
+    },
+    "title": {
+      "part1": "남은 수량",
+      "part2": "대 / 전체"
+    },
+    "timer": {
+      "label": "프로모션 종료까지"
+    },
+    "image": {
+      "alt": "Concentrator 장비"
+    },
+    "messages": {
+      "normal": "한발 앞서 나가세요. 지금 Concentrator™를 주문하세요!",
+      "unavailable": "집중력을 사용할 수 없습니다. 자기 통제 세션을 진행해 주세요."
+    },
+    "buttons": {
+      "try": "구매 시도",
+      "soldout": "아쉽네요, 늦으셨습니다!"
+    }
+  },
+
+  "gallery": {
+    "title": "장치 갤러리",
+    "alts": {
+      "front": "정면",
+      "side": "측면",
+      "top": "위에서 본 모습",
+      "press": "버튼 누르기",
+      "interior": "실내 배치",
+      "meditation": "명상",
+      "equipment": "장비",
+      "hands": "손에 든 모습",
+      "full": "실내 전체 모습"
+    }
+  },
+
+  "reviews": {
+    "title": "사용자 후기",
+    "items": [
+      {
+        "text": "“하룻밤 만에 졸업 논문 심사를 통과했습니다. 어떻게 했는지는 저도 모르겠어요.”",
+        "author": "Jakub",
+        "date": "21.05.2025"
+      },
+      {
+        "text": "“TikTok을 삭제했습니다. 효과가 있더군요.”",
+        "author": "James",
+        "date": "15.04.2025"
+      },
+      {
+        "text": "“Concentrator™는 그냥 놓여 있었습니다. 저는 가만히 있지 않았죠.”",
+        "author": "Olena",
+        "date": "12.03.2025"
+      },
+      {
+        "text": "“예전에는 YouTube를 열었습니다. 이제는 눈을 뜹니다.”",
+        "author": "Emily",
+        "date": "06.04.2025"
+      },
+      {
+        "text": "“10분만 앉아 있으려 했는데, 6시간 뒤에 일어났습니다.”",
+        "author": "Ivan",
+        "date": "25.04.2025"
+      },
+      {
+        "text": "“보고서를 제출하고 빨래도 끝냈습니다. 동시에요.”",
+        "author": "Carlos",
+        "date": "29.03.2025"
+      },
+      {
+        "text": "“쉬는 걸 잊었습니다. 밥 먹는 것도요.”",
+        "author": "Dmytro",
+        "date": "03.05.2025"
+      },
+      {
+        "text": "“고양이가 옆에 있어도 집중력이 흐트러지지 않았습니다.”",
+        "author": "Katya",
+        "date": "14.04.2025"
+      },
+      {
+        "text": "“그냥 전원을 켰습니다. 그다음은 전설이 되었죠.”",
+        "author": "Marta",
+        "date": "18.03.2025"
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "자주 묻는 질문",
+    "items": [
+      {
+        "q": "Concentrator™는 어떻게 작동하나요?",
+        "a": "유사과학적 펄스와 상상력을 이용해 집중력을 300% 향상시킵니다."
+      },
+      {
+        "q": "Concentrator™는 왜 아무것도 하지 않나요?",
+        "a": "필요한 일은 이미 전부 끝냈기 때문입니다."
+      },
+      {
+        "q": "교통수단 안에서도 사용할 수 있나요?",
+        "a": "네. 특히 범칙금 고지서의 작은 글씨에 집중하고 싶을 때 좋습니다."
+      },
+      {
+        "q": "부작용이 있나요?",
+        "a": "예상치 못한 성공뿐입니다. 생산성, 매력, 유머 감각이 향상됩니다."
+      },
+      {
+        "q": "제 나라에서 합법인가요?",
+        "a": "기술적으로는 그렇습니다."
+      },
+      {
+        "q": "두 대를 동시에 사용할 수 있나요?",
+        "a": "뇌가 두 개라면 가능합니다."
+      }
+    ]
+  },
+
+  "order": {
+    "form": {
+      "title": "집중력 주문하기",
+      "placeholders": {
+        "name": "이름",
+        "comment": "의견 또는 질문"
+      },
+      "labels": {
+        "submit": "집중력 주문하기",
+        "sending": "전송 중..."
+      },
+      "messages": {
+        "nameRequired": "이름을 입력해 주세요 🥺",
+        "validEmail": "올바른 이메일 주소를 입력해 주세요",
+        "noNumbers": "이름에 숫자를 넣지 말아 주세요 😊",
+        "success": "양식이 성공적으로 전송되었습니다!"
+      }
+    },
+    "delivery": {
+      "title": "투명한 배송 과정",
+      "steps": [
+        {
+          "title": "주문 완료",
+          "description": "웹사이트에서 주문이 접수되었습니다"
+        },
+        {
+          "title": "준비 및 발송",
+          "description": "훈련받은 비둘기가 배송합니다"
+        },
+        {
+          "title": "상품 수령",
+          "description": "높아진 생산성까지 함께"
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "nav": {
+      "links": {
+        "hiw": "작동 원리",
+        "reviews": "후기",
+        "order": "주문",
+        "faq": "자주 묻는 질문"
+      },
+      "team": "커피와 이력서 보내기"
+    },
+    "links": {
+      "support": "커피 실험 후원하기"
+    },
+    "copyright": "© 2026 Concentrator™ 사랑과 유사과학으로 제작되었습니다. 모든 권리 보유."
+  }
+}

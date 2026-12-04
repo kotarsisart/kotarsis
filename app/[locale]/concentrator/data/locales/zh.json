@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "title": "Concentrator™ — 专注设备",
+    "description": "使用 Concentrator™ 轻松保持专注——新一代交互式注意力训练设备。",
+    "keywords": "concentrator, 专注, 注意力, 聚焦, 效率, 生产力, kotarsis",
+    "siteName": "Concentrator™",
+    "imgAlt": "Concentrator™ 预览图"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 标志",
+    "projectAlt": "Concentrator™ 项目标志"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Concentrator™",
+      "projectAlt": "Concentrator™ 项目标志",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 标志"
+    },
+    "slogan": "稳定您的认知能量。",
+    "focus": {
+      "label": "专注："
+    },
+    "langButton": {
+      "default": "选择语言"
+    }
+  },
+
+  "hero": {
+    "slogan": "毫不费力，轻松专注",
+    "title": "Concentrator™",
+    "outro": "新一代专注科技",
+    "button": {
+      "default": "启动专注",
+      "active": "专注已启动！"
+    },
+    "counter": {
+      "label": "已成功专注人数"
+    },
+    "cognitive": "认知同步完成",
+    "image": {
+      "alt": "Concentrator 设备"
+    }
+  },
+
+  "hiw": {
+    "title": "Concentrator™ 如何工作？",
+    "steps": {
+      "laptop": {
+        "alt": "笔记本电脑",
+        "text": "把它放在旁边"
+      },
+      "off": {
+        "alt": "毫无动作",
+        "text": "它什么都不做"
+      },
+      "flame": {
+        "alt": "拼命工作",
+        "text": "您却火力全开"
+      }
+    }
+  },
+
+  "story": {
+    "title": "Concentrator™ 的起源",
+    "paragraphs": [
+      "在喀尔巴阡山脉地下的一座被遗忘的实验室里，一群古怪的科学家发现了由纯粹专注力构成的振荡场。",
+      "经历七年的失败实验、激烈争论和无数杯打翻的咖啡后，他们终于成功将这股能量导入一台设备——Concentrator™。",
+      "这个最初靠咖啡因支撑的业余项目，很快引发了如今被称为“专注事件”的现象。实验室里的一盆榕树长到了原来的两倍大，还有一只猫解开了数独。",
+      "意识到自己发现了多么惊人的力量后，这支由理论神经化学家、一位失意魔术师，以及一名以为自己报名了烹饪课程的实习生组成的团队，立即着手稳定这一现象。",
+      "请谨慎使用。副作用可能包括前所未有的工作效率，以及一种莫名强烈的人生使命感。"
+    ],
+    "quote": {
+      "text": "我们不知道它是怎么工作的。但它确实有效。",
+      "author": "科斯秋克教授"
+    },
+    "image": {
+      "alt": "Concentrator 的起源故事"
+    }
+  },
+
+  "benefits": {
+    "title": "为什么选择 Concentrator™？",
+    "cards": [
+      {
+        "alt": "无需充电",
+        "title": "完全不用充电",
+        "description": "依靠纯粹的意念供电。通过同事的目光充能。"
+      },
+      {
+        "alt": "无需说明书",
+        "title": "不需要说明书",
+        "description": "放在旁边就好。它早就什么都知道了。说不定连您也了如指掌。"
+      },
+      {
+        "alt": "咖啡与猫咪友好",
+        "title": "咖啡与猫咪都爱",
+        "description": "不打扰您的晨间习惯，还能完美搭配猫咪的呼噜声。"
+      }
+    ]
+  },
+
+  "comparison": {
+    "title": "Concentrator™ 与普通计时器对比",
+    "headers": ["对比项目", "Concentrator™", "普通计时器"],
+    "rows": [
+      {
+        "parameter": "专注力提升",
+        "concentrator": "+300%",
+        "regular": "0%"
+      },
+      {
+        "parameter": "电源需求",
+        "concentrator": "无需",
+        "regular": "需要"
+      },
+      {
+        "parameter": "科学价值",
+        "concentrator": "伪科学",
+        "regular": "无"
+      },
+      {
+        "parameter": "防水等级",
+        "concentrator": "IP68",
+        "regular": "低"
+      }
+    ]
+  },
+
+  "concentratorOnline": {
+    "title": "Concentrator™ Online",
+    "subline": "专注的未来，就在您的浏览器里。",
+    "agreement": {
+      "button": "许可协议",
+      "note": "必须阅读。即使您决定跳过。"
+    },
+    "timer": {
+      "progressAriaLabel": "专注进度"
+    },
+    "status": {
+      "ready": {
+        "title": "等待专注",
+        "description": "按下设备上的按钮即可启动。"
+      },
+      "active": {
+        "title": "完全专注已启动",
+        "description": "请务必严肃对待正在发生的一切。"
+      },
+      "stopped": {
+        "title": "这样就够专注了吗？",
+        "description": "设备已关闭。也许您已经准备好开始工作了。"
+      },
+      "completed": {
+        "title": "恭喜！您已达到专注状态。",
+        "description": "现在可以开始工作了。最好别在这个网站上。"
+      }
+    },
+    "notifications": {
+      "15": "您已经感受到专注力涌现了吗？",
+      "45": "专注程度正在提升。大概吧。",
+      "90": "请不要被这条通知分心。",
+      "150": "您差不多可以开始工作了。",
+      "closeAriaLabel": "关闭通知"
+    }
+  },
+
+  "agreementModal": {
+    "title": "许可协议",
+    "description": "必须阅读。即使您已经决定跳过。",
+    "closeAriaLabel": "关闭协议",
+    "pageInfo": {
+      "loading": "正在加载协议…",
+      "loadingFailed": "无法加载协议页面。",
+      "loadingProgress": "通过进度条跳转到指定页面",
+      "prefix": "第",
+      "separator": "／",
+      "retry": "重试",
+      "downloadTitle": "下载 HTML 文档（可保存为 PDF）",
+      "goToClause": "跳转到条款",
+      "returnToClause": "返回条款",
+      "pageNumber": "页码",
+      "enterPage": "请输入页码，从",
+      "goToPage": "跳转"
+    },
+    "navigation": {
+      "ariaLabel": "协议导航",
+      "previous": "上一页",
+      "next": "下一页"
+    },
+    "actions": {
+      "accept": "我全部读完了",
+      "skip": "没读，但继续"
+    },
+    "disclaimer": "无论您的法律知识有多丰富，我们都会接受您的决定。",
+    "export": {
+      "title": "许可协议",
+      "publishedPages": "已发布页数",
+      "printHint": "如需保存为 PDF，请在浏览器中打开文件，然后选择“打印”→“另存为 PDF”。"
+    }
+  },
+
+  "availability": {
+    "promotions": {
+      "up": "抢先成为 CPhone 测试者！这款全新智能手机由专注力场驱动。现在订购 Concentrator™，即可解锁测试资格并预留原型机。",
+      "down": "Concentrator™ 只是第一阶段。现在，我们正在打造多层次认知生态系统，而 CPhone 就是通往未来的入口。Beta 测试即将开始——您准备好了吗？"
+    },
+    "title": {
+      "part1": "仅剩",
+      "part2": "台设备，共"
+    },
+    "timer": {
+      "label": "优惠倒计时"
+    },
+    "image": {
+      "alt": "Concentrator 设备"
+    },
+    "messages": {
+      "normal": "抢先一步——立即订购 Concentrator™！",
+      "unavailable": "专注力暂时不可用。请先进行一次自我控制训练。"
+    },
+    "buttons": {
+      "try": "试着购买",
+      "soldout": "可惜，来晚了！"
+    }
+  },
+
+  "gallery": {
+    "title": "设备图库",
+    "alts": {
+      "front": "正面视角",
+      "side": "侧面视角",
+      "top": "俯视视角",
+      "press": "按下按钮",
+      "interior": "室内摆放",
+      "meditation": "冥想",
+      "equipment": "设备",
+      "hands": "手持设备",
+      "full": "室内完整视角"
+    }
+  },
+
+  "reviews": {
+    "title": "用户评价",
+    "items": [
+      {
+        "text": "“一个晚上就通过了毕业论文答辩。完全不知道怎么做到的。”",
+        "author": "Jakub",
+        "date": "21.05.2025"
+      },
+      {
+        "text": "“卸载了 TikTok。真的有效。”",
+        "author": "James",
+        "date": "15.04.2025"
+      },
+      {
+        "text": "“Concentrator™ 就那么放着。我可没闲着。”",
+        "author": "Olena",
+        "date": "12.03.2025"
+      },
+      {
+        "text": "“以前打开的是 YouTube。现在打开的是眼界。”",
+        "author": "Emily",
+        "date": "06.04.2025"
+      },
+      {
+        "text": "“本来只想坐十分钟，结果六小时后才离开。”",
+        "author": "Ivan",
+        "date": "25.04.2025"
+      },
+      {
+        "text": "“交了报告，还洗完了衣服。同时完成。”",
+        "author": "Carlos",
+        "date": "29.03.2025"
+      },
+      {
+        "text": "“忘了休息。也忘了吃饭。”",
+        "author": "Dmytro",
+        "date": "03.05.2025"
+      },
+      {
+        "text": "“专注力完全没消失。就算我的猫在旁边也是。”",
+        "author": "Katya",
+        "date": "14.04.2025"
+      },
+      {
+        "text": "“只是把它打开。剩下的都成了传奇。”",
+        "author": "Marta",
+        "date": "18.03.2025"
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "常见问题",
+    "items": [
+      {
+        "q": "Concentrator™ 如何工作？",
+        "a": "通过伪科学脉冲与想象力，将您的专注力提升 300%。"
+      },
+      {
+        "q": "为什么 Concentrator™ 什么都不做？",
+        "a": "因为它早就完成了所有必要的工作。"
+      },
+      {
+        "q": "可以在交通工具上使用吗？",
+        "a": "可以，尤其适合想仔细阅读罚单上小字的时候。"
+      },
+      {
+        "q": "有副作用吗？",
+        "a": "只有意外的成功：工作效率、个人魅力和幽默感全面提升。"
+      },
+      {
+        "q": "在我的国家合法吗？",
+        "a": "从技术上讲，是的。"
+      },
+      {
+        "q": "可以同时使用两台吗？",
+        "a": "只有在您有两个大脑的情况下。"
+      }
+    ]
+  },
+
+  "order": {
+    "form": {
+      "title": "订购专注力",
+      "placeholders": {
+        "name": "您的姓名",
+        "comment": "留言或提问"
+      },
+      "labels": {
+        "submit": "订购专注力",
+        "sending": "发送中..."
+      },
+      "messages": {
+        "nameRequired": "请输入您的姓名 🥺",
+        "validEmail": "请输入有效的电子邮箱地址",
+        "noNumbers": "姓名中请不要包含数字 😊",
+        "success": "表单已成功提交！"
+      }
+    },
+    "delivery": {
+      "title": "配送流程，完全透明",
+      "steps": [
+        {
+          "title": "您已完成订购",
+          "description": "订单已在网站提交"
+        },
+        {
+          "title": "我们准备并发货",
+          "description": "由训练有素的鸽子配送"
+        },
+        {
+          "title": "您收到商品",
+          "description": "还有提升的工作效率"
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "nav": {
+      "links": {
+        "hiw": "工作原理",
+        "reviews": "用户评价",
+        "order": "订购",
+        "faq": "常见问题"
+      },
+      "team": "给我们寄咖啡和简历"
+    },
+    "links": {
+      "support": "赞助咖啡实验"
+    },
+    "copyright": "© 2026 Concentrator™ 以爱与伪科学打造。保留所有权利。"
+  }
+}

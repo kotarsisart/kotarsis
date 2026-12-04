@@ -26,3 +26,31 @@ h1, h2, h3, h4, h5, h6 {
   --line-height-default: 1.4;
   --line-height-light: 1.1;
 }
+
+:root[data-script="japanese"] {
+  --font-primary:
+  "Exo 2 Variable",
+  "Noto Sans JP Variable",
+  sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+  "Exo 2 Variable",
+  "Noto Sans KR Variable",
+  sans-serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary:
+    "Exo 2 Variable",
+    "Noto Sans SC Variable",
+    sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary:
+    "Exo 2 Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
+}

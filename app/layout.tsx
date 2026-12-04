@@ -14,6 +14,10 @@ import "@fontsource/m-plus-rounded-1c/700.css";
 import "@fontsource/m-plus-rounded-1c/800.css";
 import "@fontsource/gowun-dodum/400.css";
 import "@fontsource/lxgw-wenkai/700.css";
+import "@fontsource-variable/noto-sans-sc";
+import "@fontsource-variable/noto-sans-tc";
+import "@fontsource-variable/noto-sans-jp";
+import "@fontsource-variable/noto-sans-kr";
 
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 
