@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Redheart - 빨간 머리를 사랑하는 1000가지 이유",
+    "description": "1000가지 이유. 마녀와 불꽃부터 포근한 담요와 사랑스러운 순간까지. 빨간 머리의 매력과 그들에게서 눈을 뗄 수 없는 이유를 담은 사랑의 선언문.",
+    "keywords": "빨간 머리, 붉은 머리카락, 1000가지 이유, 선언문, 사랑, 희소성, 개성, 따뜻함, 가을, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Redheart 프로젝트 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "Redheart 프로젝트 로고"
+  },
+
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Redheart 프로젝트 로고",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 로고",
+      "langSelect": "언어 선택"
+    }
+  },
+
+  "hero": {
+    "title": "빨간 머리를 사랑하는\n1000가지 이유"
+  },
+
+  "reasons": {
+    "hint": "이미 충분히 설득됐어."
+  },
+
+  "footer": {
+    "title": "서로 사랑하세요.",
+    "links": {
+      "support": "사랑을 응원하기"
+    },
+    "copyright": "© 2026 Redheart. 빨간 머리를 향한 사랑으로 만들었습니다.",
+    "coffeeAlt": "Redheart 커피잔"
+  }
+}
