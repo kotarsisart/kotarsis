@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — Tạo thiệp chúc mừng sinh nhật!",
+    "description": "Nơi bạn có thể tạo thiệp sinh nhật dành cho người thân yêu và gửi đến họ những lời chúc ý nghĩa!",
+    "keywords": "sinh nhật, lời chúc, thiệp chúc mừng, lễ kỷ niệm, quà tặng, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Ảnh xem trước Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "logo dự án Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo kotarsis",
+      "langSelect": "Chọn ngôn ngữ"
+    }
+  },
+  "input": {
+    "title": "Bạn muốn chúc mừng ai?",
+    "name": "Tên (hoặc biệt danh)",
+    "from": "Người gửi",
+    "birthday": "Ngày sinh",
+    "age": "Tuổi",
+    "message": "Lời nhắn",
+    "submit": "Tạo thiệp sinh nhật",
+    "resultTitle": "Liên kết đã sẵn sàng!",
+    "copy": "Sao chép",
+    "preview": "Xem trước",
+    "error": {
+      "failAlt": "cảnh báo",
+      "invalidAge": "Vui lòng nhập tuổi hợp lệ",
+      "required": "Nhập tuổi hoặc ngày sinh"
+    }
+  },
+  "hero": {
+    "title": "Chúc mừng sinh nhật",
+    "subtitle": "Lời chúc này dành riêng cho bạn 🎂",
+    "from": "Lời chúc từ {{name}}",
+    "messageTitle": "{{name}} muốn nhắn với bạn:",
+    "defaultFrom": "Một người đặc biệt",
+    "defaultMessage": "Chúc bạn mọi điều tốt đẹp nhất!",
+    "altCelebratingIcon": "biểu tượng chúc mừng"
+  },
+  "facts": {
+    "title": "Có thể bạn chưa biết:",
+    "liveAlready": "Bạn đã sống",
+    "days": "ngày",
+    "hoursApprox": "Tương đương khoảng",
+    "hours": "giờ",
+    "heartbeats": "Tim bạn đã đập",
+    "beats": "nhịp",
+    "populationBorn": "Từ khi bạn ra đời, đã có thêm",
+    "people": "người được sinh ra",
+    "stage": "Bạn đang ở giai đoạn",
+    "stages": {
+      "childhood": "Thời thơ ấu",
+      "teen": "Tuổi thiếu niên",
+      "youth": "Tuổi trẻ",
+      "maturity": "Trưởng thành",
+      "experience": "Từng trải"
+    },
+    "outro": {
+      "line1": "Và đây mới chỉ là khởi đầu,",
+      "line2": "còn nhiều năm phía trước"
+    },
+    "altBirthdayStar": "ngôi sao sinh nhật"
+  },
+  "footer": {
+    "title": "Chúc mừng sinh nhật!",
+    "links": {
+      "support": "Ủng hộ những khoảnh khắc này"
+    },
+    "copyright": "© 2026 Birthday Capsule. Bạn không chỉ là một ngày tháng.",
+    "coffeeAlt": "tách cà phê Birthday Capsule"
+  }
+}

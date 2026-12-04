@@ -1,0 +1,381 @@
+{
+  "meta": {
+    "title": "Concentrator™ — Thiết bị tập trung",
+    "description": "Tập trung dễ dàng với Concentrator™ — thiết bị tương tác thế hệ mới giúp rèn luyện sự chú ý.",
+    "keywords": "concentrator, tập trung, chú ý, hiệu suất, năng suất, kotarsis",
+    "siteName": "Concentrator™",
+    "imgAlt": "Ảnh xem trước Concentrator™"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "Logo kotarsis",
+    "projectAlt": "Logo dự án Concentrator™"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Concentrator™",
+      "projectAlt": "Logo dự án Concentrator™",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo kotarsis"
+    },
+    "slogan": "Ổn định năng lượng trí não.",
+    "focus": {
+      "label": "Tập trung:"
+    },
+    "langButton": {
+      "default": "Chọn ngôn ngữ"
+    }
+  },
+
+  "hero": {
+    "slogan": "Tập trung dễ dàng",
+    "title": "Concentrator™",
+    "outro": "Công nghệ tập trung thế hệ mới",
+    "button": {
+      "default": "Bật tập trung",
+      "active": "Đã tập trung!"
+    },
+    "counter": {
+      "label": "Đã tập trung"
+    },
+    "cognitive": "Đồng bộ nhận thức hoàn tất",
+    "image": {
+      "alt": "Thiết bị Concentrator"
+    }
+  },
+
+  "hiw": {
+    "title": "Concentrator™ hoạt động thế nào?",
+    "steps": {
+      "laptop": {
+        "alt": "Máy tính xách tay",
+        "text": "Đặt ngay bên cạnh"
+      },
+      "off": {
+        "alt": "Không làm gì",
+        "text": "Nó chẳng làm gì"
+      },
+      "flame": {
+        "alt": "Làm việc hết công suất",
+        "text": "Bạn làm như điên"
+      }
+    }
+  },
+
+  "story": {
+    "title": "Nguồn gốc Concentrator™",
+    "paragraphs": [
+      "Trong một phòng thí nghiệm bị lãng quên dưới dãy núi Carpathia, một nhóm nhà khoa học lập dị đã phát hiện ra một trường dao động chứa sự tập trung thuần khiết.",
+      "Sau 7 năm thử nghiệm thất bại, tranh cãi và vô số tách cà phê bị đổ, họ cuối cùng đã dẫn được nguồn năng lượng ấy vào một thiết bị duy nhất — Concentrator™.",
+      "Khởi đầu chỉ là một dự án phụ chạy bằng caffeine, nó nhanh chóng gây ra thứ ngày nay được gọi là Sự Kiện Tập Trung. Một cây si cảnh trong phòng thí nghiệm lớn gấp đôi, còn một con mèo thì giải được sudoku.",
+      "Nhận ra sức mạnh vừa khám phá, cả nhóm — gồm các nhà hóa học thần kinh lý thuyết, một ảo thuật gia thất bại và một thực tập sinh tưởng mình đăng ký khóa nấu ăn — lập tức lao vào ổn định hiện tượng này.",
+      "Hãy sử dụng thận trọng. Tác dụng phụ có thể bao gồm năng suất chưa từng có và cảm giác kỳ lạ rằng cuộc đời mình có mục đích."
+    ],
+    "quote": {
+      "text": "Chúng tôi không biết nó hoạt động thế nào. Nhưng nó đã hoạt động.",
+      "author": "GS. Kostiuk"
+    },
+    "image": {
+      "alt": "Lịch sử Concentrator"
+    }
+  },
+
+  "benefits": {
+    "title": "Vì sao chọn Concentrator™?",
+    "cards": [
+      {
+        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
+        "alt": "Không cần sạc",
+        "title": "Không cần sạc",
+        "description": "Chạy bằng ý chí thuần khiết. Sạc bằng ánh nhìn của đồng nghiệp."
+      },
+      {
+        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
+        "alt": "Không cần hướng dẫn",
+        "title": "Không cần hướng dẫn",
+        "description": "Cứ đặt bên cạnh. Nó biết hết rồi. Có khi còn biết cả bạn."
+      },
+      {
+        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
+        "alt": "Thân thiện với cà phê và mèo",
+        "title": "Hợp cà phê, mê mèo",
+        "description": "Không phá hỏng thói quen buổi sáng, lại cực hợp tiếng mèo gừ."
+      }
+    ]
+  },
+
+  "comparison": {
+    "title": "Concentrator™ và đồng hồ thường",
+    "headers": ["Tiêu chí", "Concentrator™", "Đồng hồ thường"],
+    "rows": [
+      {
+        "parameter": "Tăng tập trung",
+        "concentrator": "+300%",
+        "regular": "0%"
+      },
+      {
+        "parameter": "Nguồn điện",
+        "concentrator": "Không cần",
+        "regular": "Cần"
+      },
+      {
+        "parameter": "Giá trị khoa học",
+        "concentrator": "Giả khoa học",
+        "regular": "Không có"
+      },
+      {
+        "parameter": "Chống nước",
+        "concentrator": "IP68",
+        "regular": "Thấp"
+      }
+    ]
+  },
+
+  "concentratorOnline": {
+    "title": "Concentrator™ Online",
+    "subline": "Tương lai của sự tập trung đã có ngay trong trình duyệt.",
+    "agreement": {
+      "button": "Thỏa thuận cấp phép",
+      "note": "Bắt buộc phải đọc. Kể cả khi bạn bỏ qua."
+    },
+    "timer": {
+      "progressAriaLabel": "Tiến độ tập trung"
+    },
+    "status": {
+      "ready": {
+        "title": "Đang chờ tập trung",
+        "description": "Nhấn nút trên thiết bị để kích hoạt."
+      },
+      "active": {
+        "title": "Đã kích hoạt tập trung tối đa",
+        "description": "Xin hãy giữ thái độ nghiêm túc trước sự kiện này."
+      },
+      "stopped": {
+        "title": "Tập trung thế là đủ rồi sao?",
+        "description": "Thiết bị đã tắt. Có lẽ bạn đã sẵn sàng làm việc."
+      },
+      "completed": {
+        "title": "Chúc mừng! Đã đạt mức tập trung.",
+        "description": "Giờ bạn có thể bắt tay vào việc. Tốt nhất là ngoài trang web này."
+      }
+    },
+    "notifications": {
+      "15": "Bạn đã cảm thấy tập trung hơn chưa?",
+      "45": "Mức độ tập trung đang tăng. Có lẽ vậy.",
+      "90": "Xin đừng để thông báo này làm bạn mất tập trung.",
+      "150": "Bạn gần như đã sẵn sàng làm việc.",
+      "closeAriaLabel": "Đóng thông báo"
+    }
+  },
+
+  "agreementModal": {
+    "title": "Thỏa thuận cấp phép",
+    "description": "Bắt buộc phải đọc. Kể cả khi bạn quyết định bỏ qua.",
+    "closeAriaLabel": "Đóng thỏa thuận",
+    "pageInfo": {
+      "loading": "Đang tải thỏa thuận…",
+      "loadingFailed": "Không thể tải trang thỏa thuận.",
+      "loadingProgress": "Chuyển đến trang qua thanh tiến độ",
+      "prefix": "Trang",
+      "separator": "/",
+      "retry": "Thử lại",
+      "downloadTitle": "Tải tài liệu HTML (có thể lưu thành PDF)",
+      "goToClause": "Đến điều khoản",
+      "returnToClause": "Quay lại điều khoản",
+      "pageNumber": "Số trang",
+      "enterPage": "Nhập số trang từ",
+      "goToPage": "Đi đến"
+    },
+    "navigation": {
+      "ariaLabel": "Điều hướng thỏa thuận",
+      "previous": "Trước",
+      "next": "Tiếp"
+    },
+    "actions": {
+      "accept": "Tôi đã đọc hết",
+      "skip": "Chưa đọc, vẫn tiếp tục"
+    },
+    "disclaimer": "Quyết định của bạn sẽ được chấp nhận bất kể trình độ hiểu biết pháp luật của bạn.",
+    "export": {
+      "title": "Thỏa thuận cấp phép",
+      "publishedPages": "Số trang đã xuất bản",
+      "printHint": "Để lưu thành PDF, hãy mở tệp trong trình duyệt rồi chọn In → Lưu thành PDF."
+    }
+  },
+
+  "availability": {
+    "promotions": {
+      "up": "Trở thành người thử nghiệm sớm CPhone — chiếc điện thoại thông minh mới hoạt động bằng trường tập trung. Đặt Concentrator™ ngay để mở khóa quyền truy cập và giữ chỗ một nguyên mẫu.",
+      "down": "Concentrator™ mới chỉ là giai đoạn đầu. Giờ đây, chúng tôi đang xây dựng một hệ sinh thái nhận thức đa tầng, và CPhone chính là cánh cổng đưa bạn đến tương lai ấy. Chương trình thử nghiệm beta sắp bắt đầu — bạn đã sẵn sàng chưa?"
+    },
+    "title": {
+      "part1": "Chỉ còn",
+      "part2": "thiết bị trên tổng số"
+    },
+    "timer": {
+      "label": "Ưu đãi kết thúc sau"
+    },
+    "image": {
+      "alt": "Thiết bị Concentrator"
+    },
+    "messages": {
+      "normal": "Đón đầu tương lai — đặt Concentrator™ ngay hôm nay!",
+      "unavailable": "Không thể tập trung. Vui lòng thực hiện một phiên tự kiểm soát."
+    },
+    "buttons": {
+      "try": "Thử mua",
+      "soldout": "Tiếc quá, bạn đến muộn!"
+    }
+  },
+
+  "gallery": {
+    "title": "Thư viện ảnh thiết bị",
+    "alts": {
+      "front": "Mặt trước",
+      "side": "Mặt bên",
+      "top": "Nhìn từ trên",
+      "press": "Nhấn nút",
+      "interior": "Trong phòng",
+      "meditation": "Thiền định",
+      "equipment": "Thiết bị",
+      "hands": "Trên tay",
+      "full": "Toàn cảnh trong phòng"
+    }
+  },
+
+  "reviews": {
+    "title": "Đánh giá của người dùng",
+    "items": [
+      {
+        "text": "«Bảo vệ luận văn chỉ sau một đêm. Chẳng hiểu bằng cách nào.»",
+        "author": "Jakub",
+        "date": "21.05.2025"
+      },
+      {
+        "text": "«Xóa TikTok. Hiệu quả thật.»",
+        "author": "James",
+        "date": "15.04.2025"
+      },
+      {
+        "text": "«Concentrator™ chỉ đứng yên. Còn tôi thì không.»",
+        "author": "Olena",
+        "date": "12.03.2025"
+      },
+      {
+        "text": "«Trước đây tôi mở YouTube. Giờ tôi mở mắt.»",
+        "author": "Emily",
+        "date": "06.04.2025"
+      },
+      {
+        "text": "«Định ngồi 10 phút, 6 tiếng sau mới đứng dậy.»",
+        "author": "Ivan",
+        "date": "25.04.2025"
+      },
+      {
+        "text": "«Gửi báo cáo và giặt đồ. Cùng một lúc.»",
+        "author": "Carlos",
+        "date": "29.03.2025"
+      },
+      {
+        "text": "«Quên nghỉ giải lao. Quên cả ăn.»",
+        "author": "Dmytro",
+        "date": "03.05.2025"
+      },
+      {
+        "text": "«Vẫn tập trung được. Ngay cả khi có mèo.»",
+        "author": "Katya",
+        "date": "14.04.2025"
+      },
+      {
+        "text": "«Chỉ cần bật lên. Phần còn lại là lịch sử.»",
+        "author": "Marta",
+        "date": "18.03.2025"
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "Concentrator™ hoạt động thế nào?",
+        "a": "Nó tăng khả năng tập trung lên 300% nhờ các xung giả khoa học và trí tưởng tượng."
+      },
+      {
+        "q": "Tại sao Concentrator™ chẳng làm gì?",
+        "a": "Vì nó đã làm xong mọi thứ cần thiết."
+      },
+      {
+        "q": "Có thể dùng khi di chuyển không?",
+        "a": "Có, nhất là khi bạn muốn tập trung đọc dòng chữ nhỏ trên giấy phạt của mình."
+      },
+      {
+        "q": "Có tác dụng phụ không?",
+        "a": "Chỉ có thành công ngoài dự kiến: tăng năng suất, sức hút và khiếu hài hước."
+      },
+      {
+        "q": "Nó có hợp pháp ở nước tôi không?",
+        "a": "Về mặt kỹ thuật thì có."
+      },
+      {
+        "q": "Có thể dùng hai cái cùng lúc không?",
+        "a": "Chỉ khi bạn có hai bộ não."
+      }
+    ]
+  },
+
+  "order": {
+    "form": {
+      "title": "Đặt mua sự tập trung",
+      "placeholders": {
+        "name": "Tên của bạn",
+        "comment": "Bình luận hoặc câu hỏi"
+      },
+      "labels": {
+        "submit": "Đặt mua sự tập trung",
+        "sending": "Đang gửi..."
+      },
+      "messages": {
+        "nameRequired": "Vui lòng nhập tên của bạn 🥺",
+        "validEmail": "Nhập email hợp lệ",
+        "noNumbers": "Đừng dùng số trong tên nhé 😊",
+        "success": "Đã gửi biểu mẫu thành công!"
+      }
+    },
+    "delivery": {
+      "title": "Giao hàng minh bạch",
+      "steps": [
+        {
+          "title": "Bạn đặt hàng",
+          "description": "Đơn hàng được tạo trên trang web"
+        },
+        {
+          "title": "Chúng tôi chuẩn bị và gửi",
+          "description": "Bồ câu được huấn luyện sẽ giao hàng"
+        },
+        {
+          "title": "Bạn nhận hàng",
+          "description": "Và năng suất cũng tăng theo"
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "nav": {
+      "links": {
+        "hiw": "Cách hoạt động",
+        "reviews": "Đánh giá",
+        "order": "Đặt hàng",
+        "faq": "FAQ"
+      },
+      "team": "Gửi cà phê và CV"
+    },
+    "links": {
+      "support": "Ủng hộ thí nghiệm bằng cà phê"
+    },
+    "copyright": "© 2026 Concentrator™ Được tạo bằng tình yêu và giả khoa học. Bảo lưu mọi quyền."
+  }
+}
+

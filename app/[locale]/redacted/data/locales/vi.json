@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Redacted — Lỗi này không thể sửa",
+    "description": "Trải nghiệm số về sự mất kiểm soát. Nhấn mạnh hơn. Bấm nhanh hơn. Thử lại. Redacted khám phá hỗn loạn ẩn sau lỗi hệ thống.",
+    "keywords": "redacted, lỗi, chấp nhận, phủ nhận, giận dữ, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Ảnh xem trước Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Redacted"
+  },
+  "entry": {
+    "title": "Ôi, có lỗi xảy ra.",
+    "subline": "Lẽ ra mọi thứ phải khác.",
+    "paragraph": "Nhưng bạn đã ở đây — có lẽ bạn sẽ giúp sửa nó.",
+    "button": "Tiếp tục"
+  },
+  "contrast": {
+    "title": "Trang này trông không ổn",
+    "text": "Thử chỉnh độ tương phản",
+    "button": "Tiếp"
+  },
+  "focus": {
+    "title": "Ôi. Nút main đã biến mất",
+    "subline": "Chọn nút thay thế",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Mọi thứ trong tầm kiểm soát",
+    "hint": "GIỮ CHẶT THỰC TẠI",
+    "subHint": "(nhấn và giữ)"
+  },
+  "ship": {
+    "text": "Tạm ổn",
+    "cupHintAlt": "vị trí mục tiêu",
+    "cupMoveAlt": "chiếc cốc có thể di chuyển"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "logo dự án Redacted",
+      "kotarsisAlt": "logo kotarsis",
+      "languageIconAlt": "Chọn ngôn ngữ"
+    }
+  },
+  "hero": {
+    "projectAlt": "biểu tượng dự án Redacted",
+    "title": "Redacted?",
+    "subline": "Lỗi đã dự liệu.",
+    "button": {
+      "default": "chấp nhận",
+      "hover": "chấp nhận?",
+      "accepted": "đã chấp nhận"
+    },
+    "errors": [
+      "LỖI KHÔNG PHẢI THẤT BẠI",
+      "LỖI LÀ THÔNG TIN",
+      "LỖI LÀ MỘT BƯỚC"
+    ]
+  },
+  "denial": {
+    "title": "Mọi thứ đều ổn",
+    "checks": [
+      {
+        "id": "system",
+        "title": "kiểm tra hệ thống",
+        "result": "Hệ thống hoạt động"
+      },
+      {
+        "id": "issues",
+        "title": "kiểm tra lỗi",
+        "result": "Không có lỗi nghiêm trọng"
+      },
+      {
+        "id": "loading",
+        "title": "kiểm tra tải",
+        "result": "Tải ổn định"
+      }
+    ],
+    "outro": "Đã vượt qua mọi kiểm tra.\n(1 cảnh báo bị bỏ qua)"
+  },
+  "anger": {
+    "title": "GIÀNH QUYỀN KIỂM SOÁT",
+    "subline": "Sửa tất cả. Bạn biết cách mà.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "SỬA NGAY!",
+      "second": "Mọi thứ đều ổn",
+      "third": "Rồi được gì?",
+      "fourth": "Đây không phải sửa lỗi.\nĐây là giận dữ."
+    }
+  },
+  "bargaining": {
+    "title": "Gần hoạt động rồi",
+    "subline": "Nếu có cách an toàn hơn?",
+    "select": "Chọn cách có thể giúp.",
+    "press": "Nhấn apply nếu bạn nghĩ nó có ích.",
+    "button": "apply changes",
+    "loading": "Đang áp dụng tùy chọn…",
+    "processing": "đang xử lý…",
+    "options": {
+      "enableFallback": "bật dự phòng",
+      "reduceLoad": "giảm tải",
+      "safeMode": "chế độ an toàn",
+      "retryGently": "thử lại nhẹ nhàng"
+    },
+    "altCheck": "chỉ báo lựa chọn"
+  },
+  "overflow": {
+    "title": [
+      "Có nhất thiết phải",
+      "kiểm soát mọi thứ?"
+    ],
+    "square": "Ta luôn muốn thật hoàn hảo.",
+    "triangle": [
+      "Ta co mình lại,",
+      "hết mức,",
+      "dù điều đó",
+      "chẳng dễ chịu",
+      "˚"
+    ],
+    "triangleAlt": "hình tam giác",
+    "circle": [
+      "Sao không",
+      "thử vượt khỏi giới hạn?"
+    ]
+  },
+  "depression": {
+    "title": "Không phản hồi",
+    "text1": "không phản hồi",
+    "text2": "bạn không cần đợi",
+    "text3": "vẫn như cũ",
+    "text4": "chẳng thay đổi gì",
+    "text5": "điều đó vô nghĩa",
+    "text6": "không khác biệt",
+    "text7": "chẳng đi đến đâu",
+    "text8": "không gì thay đổi",
+    "text9": "không hiệu quả",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Vẫn hoạt động",
+    "factsLeft": [
+      "Có thể chấp nhận",
+      "Vẫn chạy tốt"
+    ],
+    "factsRight": [
+      "Vẫn còn vài lỗi",
+      "Không cần làm gì thêm"
+    ],
+    "note": [
+      "Dự án này đã hỏng nhiều lần.",
+      "Nó không chạy như dự tính.",
+      "Và đó chính là ý nghĩa."
+    ],
+    "conclusion": {
+      "crossed": "Sửa không phải là xóa bỏ.",
+      "underline": "Sửa là dung hòa."
+    },
+    "restart": "Bạn luôn có thể bắt đầu lại. Không gì là vĩnh viễn"
+  },
+  "footer": {
+    "title": "Kết thúc báo cáo.",
+    "links": {
+      "support": "Ủng hộ sự không hoàn hảo"
+    },
+    "copyright": "© 2026 Redacted. Xây dựng quanh một lỗi.",
+    "coffeeAlt": "cốc Redacted"
+  }
+}

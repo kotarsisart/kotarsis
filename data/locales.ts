@@ -14,6 +14,7 @@ interface LanguageConfig {
   og: string;
   mainGroup: MainGroup;
   subGroup: SubGroup;
+  dir?: "rtl",
 }
 
 export const languageConfig = {
@@ -211,7 +212,7 @@ export const languageConfig = {
     subGroup: "South",
   },
   tl: {
-    name: "Tagalog",
+    name: "Filipino",
     flag: "filipino",
     og: "fil_PH",
     mainGroup: "Asian",
@@ -224,6 +225,7 @@ export const languageConfig = {
     og: "ar_SA",
     mainGroup: "Asian",
     subGroup: "Middle East",
+    dir: "rtl",
   },
   fa: {
     name: "فارسی",
@@ -231,6 +233,7 @@ export const languageConfig = {
     og: "fa_IR",
     mainGroup: "Asian",
     subGroup: "Middle East",
+    dir: "rtl",
   },
 } as const satisfies Record<string, LanguageConfig>;
 
@@ -239,3 +242,15 @@ export type Locale = keyof typeof languageConfig;
 export const locales = Object.keys(
   languageConfig,
 ) as Locale[];
+
+export function getLocaleDirection(
+  locale: string,
+): "ltr" | "rtl" {
+  if (!(locale in languageConfig)) {
+    return "ltr";
+  }
+
+  const config = languageConfig[locale as Locale]
+
+  return "dir" in config ? config.dir : "ltr";
+}

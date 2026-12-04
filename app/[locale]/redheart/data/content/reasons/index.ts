@@ -19,6 +19,8 @@ import fr from "./fr.json";
 import it from "./it.json";
 import pt from "./pt.json";
 import ro from "./ro.json";
+import vi from "./vi.json";
+import tl from "./tl.json";
 
 
 export const reasonsMessages = {
@@ -43,6 +45,8 @@ export const reasonsMessages = {
   it,
   pt,
   ro,
+  vi,
+  tl,
 } as const;
 
 export type ReasonsLocale = keyof typeof reasonsMessages;

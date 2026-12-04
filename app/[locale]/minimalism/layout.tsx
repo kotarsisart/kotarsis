@@ -103,6 +103,7 @@ export default async function LocaleLayout({
     <ProjectLayout
       locale={locale}
       messages={messages}
+      withScrollReveal
     >
       {children}
     </ProjectLayout>

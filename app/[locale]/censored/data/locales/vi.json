@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "title": "CENSORED — Tối ưu hóa nhân sự bằng AI",
+    "description": "Nâng cao hiệu quả tổ chức bằng phân tích hành vi, khả năng mở rộng cảm xúc và tự động hóa thông minh.",
+    "keywords": "AI, tối ưu hóa nhân sự, năng suất nhân viên, phân tích hành vi, hiệu quả cảm xúc, tự động hóa, quản trị doanh nghiệp, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "logo dự án Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo kotarsis",
+      "langSelect": "Chọn ngôn ngữ"
+    }
+  },
+  "hero": {
+    "title": "Loại bỏ \n yếu tố con người. \nVĩnh viễn.",
+    "description": "CENSORED phân tích nhân viên, dự đoán sai lệch hành vi và từng bước thay thế quyết định của con người bằng hệ thống quản lý dự đoán.",
+    "cards": {
+      "1": {
+        "title": "Dự đoán được tốt hơn tự do."
+      },
+      "2": {
+        "title": "Hiệu quả tốt hơn cá tính."
+      },
+      "3": {
+        "title": "Thuật toán tốt hơn con người."
+      }
+    },
+    "conclusion": "Sau khi triển khai CENSORED, chúng tôi đã thay thế thành công bốn nhóm phát triển cấp senior."
+  },
+  "trust": {
+    "label": "ĐƯỢC TIN DÙNG TOÀN CẦU",
+    "title": "Được các doanh nghiệp hiện đại trên toàn thế giới tin dùng",
+    "description": "CENSORED giúp doanh nghiệp tăng năng suất, tự động hóa quản lý nhân sự và giảm tính khó đoán của con người.",
+    "cards": {
+      "1": "Tăng mức độ tuân thủ của nhân viên",
+      "2": "Giảm thảo luận cảm tính",
+      "3": "Hồ sơ nhân viên được tối ưu hóa",
+      "4": "Đã thay thế thành công các nhóm senior"
+    }
+  },
+  "features": {
+    "label": "TÍNH NĂNG NỀN TẢNG",
+    "title": "Được thiết kế để tối ưu hóa nhân sự ở quy mô lớn",
+    "description": "CENSORED kết hợp trí tuệ nhân tạo, phân tích hành vi và hệ thống quản lý dự đoán để nâng cao hiệu quả doanh nghiệp hiện đại.",
+    "cards": {
+      "1": {
+        "title": "Dự đoán kiệt sức",
+        "description": "Phát hiện suy kiệt cảm xúc trước khi việc nhân viên nghỉ việc ảnh hưởng đến kết quả quý."
+      },
+      "2": {
+        "title": "Rút gọn họp bằng AI",
+        "description": "Biến cuộc họp ba giờ thành sự im lặng tối ưu về mặt cảm xúc."
+      },
+      "3": {
+        "title": "Giải quyết xung đột thiết kế",
+        "description": "Tự động chuyển trách nhiệm sang lập trình viên frontend."
+      }
+    }
+  },
+  "hiw": {
+    "label": "CÁCH HOẠT ĐỘNG",
+    "title": "Tối ưu hóa nhân sự liền mạch bằng AI.",
+    "description": "CENSORED phân tích hành vi nhân viên, dự đoán sự kém hiệu quả về cảm xúc và tự động hóa quản lý năng suất trong doanh nghiệp hiện đại.",
+    "steps": {
+      "1": {
+        "title": "Tải dữ liệu nhân viên lên",
+        "description": "Nhập chỉ số hành vi, mô hình giao tiếp và dữ liệu năng suất."
+      },
+      "2": {
+        "title": "Phân tích cảm xúc bằng AI",
+        "description": "CENSORED tự động phát hiện bất ổn cảm xúc và vấn đề tương tác."
+      },
+      "3": {
+        "title": "Quy trình tối ưu hóa",
+        "description": "Nền tảng tái cấu trúc quy trình làm việc để đạt sự ổn định vận hành tối đa."
+      },
+      "4": {
+        "title": "Quản lý tự động",
+        "description": "Giám sát của con người trở nên không còn hiệu quả về chi phí."
+      }
+    }
+  },
+  "careers": {
+    "label": "TUYỂN DỤNG",
+    "title": "Kiến tạo tương lai tối ưu hóa nhân sự.",
+    "description": "Gia nhập đội ngũ đang phát triển nhanh, tập trung vào tương tác có thể mở rộng, hiệu quả cảm xúc và năng suất do AI điều hành.",
+    "benefits": {
+      "1": {
+        "title": "Giờ làm linh hoạt",
+        "description": "Làm việc bất cứ lúc nào. Tốt nhất là mọi lúc."
+      },
+      "2": {
+        "title": "Văn hóa doanh nghiệp lành mạnh",
+        "description": "Bất ổn cảm xúc được xem xét trong các kỳ đánh giá hiệu suất hằng quý."
+      },
+      "3": {
+        "title": "Thăng tiến nhanh chóng",
+        "description": "Tốc độ thăng chức phụ thuộc vào chỉ số đánh giá cảm nhận của cấp quản lý."
+      },
+      "4": {
+        "title": "Đãi ngộ cạnh tranh",
+        "description": "Chế độ đãi ngộ vẫn duy trì tính cạnh tranh về mặt cảm xúc trong điều kiện thị trường hiện tại."
+      }
+    },
+    "vacancy": {
+      "label": "VỊ TRÍ ĐANG TUYỂN",
+      "title": "Junior Frontend Developer",
+      "description": "Gia nhập môi trường sản phẩm năng động và giúp định nghĩa lại trải nghiệm người dùng có khả năng mở rộng cảm xúc cho hệ thống AI doanh nghiệp."
+    },
+    "requirements": {
+      "title": "YÊU CẦU",
+      "list": {
+        "years": "Trên 4 năm kinh nghiệm React thực tế",
+        "passion": "Thực sự yêu thích môi trường thay đổi liên tục",
+        "mindset": "Tư duy vững vàng về cảm xúc",
+        "shifting": "Khả năng làm việc với kỳ vọng liên tục thay đổi",
+        "burnout": "Sẵn sàng gọi kiệt sức là phát triển nghề nghiệp"
+      }
+    },
+    "applicationFlow": {
+      "title": "QUY TRÌNH TUYỂN CHỌN",
+      "description": "Thời lượng phỏng vấn trung bình: 4–7 vòng thích ứng cảm xúc.",
+      "button": "Bắt đầu hành trình sự nghiệp",
+      "response": "Thời gian phản hồi dự kiến: từ 2 đến 14 tháng làm việc."
+    },
+    "form": {
+      "title": "ĐƠN ỨNG TUYỂN",
+      "candidate": "Đánh giá ứng viên",
+      "reading": "Chúng tôi thực sự đọc tất cả những tin nhắn nhàm chán của bạn để xác định bạn có phù hợp với đội ngũ hay không.",
+      "fullName": "Họ và tên",
+      "optimazedIdentity": "Danh tính đã tối ưu",
+      "believableResponse": "Vui lòng đưa ra câu trả lời thuyết phục dựa trên niềm đam mê của bạn.",
+      "workWithUs": "Vì sao bạn muốn làm việc với chúng tôi?",
+      "button": "Gửi đơn ứng tuyển"
+    },
+    "status": {
+      "title": "TRẠNG THÁI ỨNG TUYỂN",
+      "emotionalCompability": "Đang phân tích mức độ tương thích cảm xúc...",
+      "ourAi": "Hệ thống AI đang đánh giá mức độ phù hợp tâm lý của bạn với môi trường doanh nghiệp thay đổi nhanh."
+    },
+    "final": {
+      "title": "QUYẾT ĐỊNH CUỐI CÙNG",
+      "emotionalSynchronization": "Mức độ đồng bộ cảm xúc ước tính:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Đã tải CV lên",
+      "aiParsed": "AI đã xử lý đơn ứng tuyển",
+      "recruiterOpened": "Nhà tuyển dụng đã mở hồ sơ",
+      "enthusiasmScore": "Đã tính chỉ số nhiệt huyết",
+      "emotionalReview": "Đơn được chuyển sang đánh giá cảm xúc",
+      "teamLead": "Trưởng nhóm yêu cầu đánh giá phù hợp văn hóa",
+      "crossDepartment": "Đã bắt đầu phê duyệt liên phòng ban",
+      "salaryExpectations": "Kỳ vọng lương đã gây tranh luận",
+      "recruitmentPriorities": "Ưu tiên tuyển dụng tạm thời thay đổi",
+      "holdingPhase": "Đơn chuyển sang giai đoạn chờ chiến lược"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Nhà tuyển dụng đã trở lại sau giờ nghỉ cà phê",
+      "departmentShifted": "Ưu tiên của phòng ban bất ngờ thay đổi",
+      "applicationEntered": "Đơn của bạn chuyển sang chế độ xem xét thụ động",
+      "meeting": "Đã lên lịch họp thảo luận về đơn của bạn",
+      "globalMarket": "Bất ổn thị trường toàn cầu ảnh hưởng đến tiến độ tuyển dụng"
+    },
+    "finalResults": {
+      "applicationPromising": "Đơn của bạn vẫn đầy triển vọng. Hiện chưa có hành động tiếp theo.",
+      "internalCandidate": "Một ứng viên nội bộ bất ngờ thể hiện mức độ phù hợp văn hóa cao hơn.",
+      "profileDistributed": "Hồ sơ của bạn đã được chia sẻ thành công với các đối tác nhân sự.",
+      "recruitmentActivity": "Hoạt động tuyển dụng đã âm thầm chấm dứt.",
+      "aiPredicted": "AI dự đoán khả năng mở rộng cảm xúc dài hạn của bạn không đạt yêu cầu."
+    }
+  },
+  "pricing": {
+    "label": "BẢNG GIÁ",
+    "title": "Chọn chiến lược tự động hóa nhân sự phù hợp.",
+    "description": "Mở rộng hiệu quả cảm xúc của doanh nghiệp bằng các gói quản lý AI linh hoạt.",
+    "plans": {
+      "month": "tháng",
+      "custom": "TÙY CHỈNH",
+      "button": "Bắt đầu tối ưu hóa",
+      "popular": "PHỔ BIẾN \nNHẤT",
+      "starter": {
+        "title": "Starter",
+        "description": "Thay thế một quản lý bất ổn cảm xúc.",
+        "features": {
+          "tracking": "Theo dõi năng suất cơ bản",
+          "burnout": "Phân tích kiệt sức hằng tuần",
+          "summaries": "Báo cáo hiệu suất do AI tạo",
+          "limitedSync": "Đồng bộ cảm xúc có giới hạn"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Lý tưởng để mở rộng nỗi lo âu doanh nghiệp.",
+        "features": {
+          "monitoring": "Giám sát nhân sự nâng cao",
+          "moralePrediction": "Dự đoán tinh thần theo thời gian thực",
+          "aiNotifications": "Thông báo công kích thụ động từ AI",
+          "departmentSync": "Đồng bộ phòng ban",
+          "productivity": "Can thiệp năng suất khẩn cấp"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Giải pháp tối ưu hóa hành vi toàn diện.",
+        "features": {
+          "replacement": "Thay thế nhân cách quản lý",
+          "prevention": "Dự đoán và ngăn ngừa nghỉ việc",
+          "adaptiveSystems": "Hệ thống KPI thích ứng cảm xúc",
+          "internalRestructuring": "Tái cấu trúc nội bộ bằng AI",
+          "scalability": "Mở rộng tâm lý không giới hạn"
+        }
+      }
+    },
+    "modal": {
+      "label": "MUA GÓI ENTERPRISE",
+      "title": "Mua giấy phép Enterprise",
+      "description": "Rất tiếc, hiện không thể hoàn tất giao dịch. \nChuyên gia phụ trách tích hợp hệ thống thanh toán đã thể hiện mức độ tương thích cảm xúc không đạt chuẩn văn hóa doanh nghiệp.\nSau khi tối ưu hóa thành công, chúng tôi không tìm được lập trình viên nào được hệ thống đánh giá ứng viên chấp thuận.\nChúng tôi vẫn đang tìm kiếm. \nCảm ơn bạn đã kiên nhẫn.\n",
+      "status": "TRẠNG THÁI",
+      "lookingFor": "Đang tìm lập trình viên Frontend",
+      "problem": "Ứng viên gần nhất có dấu hiệu suy nghĩ độc lập.",
+      "aboutRole": "Nếu bạn biết gắn trình xử lý sự kiện và sẵn sàng từ bỏ sự độc lập cảm xúc, hãy xem các vị trí tuyển dụng.",
+      "buttons": {
+        "close": "Đóng",
+        "goToVacancy": "Xem việc làm"
+      }
+    }
+  },
+  "report": {
+    "label": "BÁO CÁO DO AI TẠO",
+    "title": "Mô hình của chúng tôi đã xác định thành công nguyên nhân chính gây kém hiệu quả:",
+    "answer": "Tính khó đoán của con người",
+    "description": "Phần này được tạo hoàn toàn bởi hệ thống tối ưu hóa nội bộ. Không cần con người kiểm tra.",
+    "values": {
+      "removed": "ĐÃ XÓA"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "MỨC HÀI LÒNG CỦA NHÂN VIÊN",
+        "description": "Không thể xảy ra về mặt thống kê."
+      },
+      "burnout": {
+        "title": "MỨC KIỆT SỨC TRUNG BÌNH",
+        "description": "Nhân viên hiện tự tạo ra năng lượng."
+      },
+      "balance": {
+        "title": "CÂN BẰNG CÔNG VIỆC VÀ CUỘC SỐNG",
+        "description": "Không còn ảnh hưởng đến năng suất."
+      },
+      "confidence": {
+        "title": "ĐỘ TIN CẬY CỦA AI",
+        "description": "Chất lượng lập luận chưa được đánh giá."
+      },
+      "happiness": {
+        "title": "HẠNH PHÚC CỦA CỔ ĐÔNG",
+        "description": "Đã đạt mục tiêu."
+      },
+      "humanity": {
+        "title": "TÍNH NGƯỜI CÒN LẠI",
+        "description": "Đủ cho vận hành."
+      }
+    },
+    "optimization": {
+      "title": "KẾT QUẢ TỐI ƯU HÓA",
+      "description": "Sau khi phân tích năm năm dữ liệu doanh nghiệp, mô hình đã xác định nguồn gốc chính của sự kém hiệu quả trong tổ chức.\n\nHành động đề xuất:\n\nXóa mọi biến không cần thiết."
+    },
+    "root": {
+      "title": "ĐÃ TÌM RA NGUYÊN NHÂN",
+      "answer": "Con người."
+    }
+  },
+  "victory": {
+    "title": "Tương lai đã được tối ưu hóa thành công.",
+    "description": "Sau nhiều năm phân tích, tự động hóa và tối ưu hóa nhân sự, hệ thống cuối cùng đã đạt được sự cân bằng bền vững giữa năng suất và sự không đáng kể của con người.",
+    "achievements": {
+      "thoughtReduced": "Đã giảm tư duy độc lập",
+      "workplace": "Đã tăng tính phục tùng doanh nghiệp",
+      "emotionalVariance": "Đã ổn định biến động cảm xúc",
+      "humanComplexity": "Đã loại bỏ sự phức tạp của con người",
+      "shareholderExpectations": "Đã vượt kỳ vọng cổ đông"
+    },
+    "note": {
+      "title": "GHI CHÚ NỘI BỘ",
+      "unauthorizedThought": "Chưa bao giờ cần cải thiện hệ thống.\n\nChỉ cần cải thiện con người bên trong nó."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 thông báo cảm xúc chưa đọc",
+    "pending": "Đang chờ duyệt hành vi."
+  },
+  "newsletter": {
+    "label": "ĐỒNG BỘ \nBẢN TIN",
+    "title": "Luôn đồng bộ cảm xúc với những đổi mới của doanh nghiệp.",
+    "description": "Nhận phân tích năng suất, báo cáo kiệt sức, lời nhắc thích ứng cảm xúc và tinh thần lạc quan chiến lược do AI tạo ngay trong hộp thư.",
+    "submitButton": {
+      "analyzing": "Đang phân tích hồ sơ hành vi...",
+      "accept": "Chấp nhận tối ưu hóa liên tục"
+    },
+    "warning": "Tần suất liên lạc có thể tăng trong các giai đoạn nhạy cảm về cảm xúc. Một số quy trình đồng bộ không thể dừng sau khi khởi chạy.",
+    "benefits": {
+      "burnoutInsights": "Phân tích kiệt sức hằng tuần",
+      "productivityAlerts": "Cảnh báo năng suất khẩn cấp",
+      "hesitationMonitoring": "Giám sát hành vi do dự",
+      "executiveObservation": "Giám sát tâm lý cấp lãnh đạo"
+    },
+    "subscription": {
+      "label": "TRẠNG THÁI ĐĂNG KÝ",
+      "title": "Đã bắt đầu đồng bộ cảm xúc.",
+      "behavioralProfile": "Hồ sơ hành vi của bạn đã được tích hợp thành công vào hệ thống tối ưu hóa liên tục.",
+      "communication": "Tần suất liên lạc có thể tăng trong các giai đoạn nhạy cảm về cảm xúc.",
+      "monitoring": "Đã bật giám sát",
+      "unresolvedNotifications": "Hiện không phát hiện thông báo cảm xúc nào chưa được xử lý."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Hồ sơ đồng bộ cảm xúc của bạn đã được tạo."
+      },
+      "hesitationPatterns": {
+        "title": "Chúng tôi nhận thấy sự do dự bất thường khi bạn cuộn trang."
+      },
+      "continueSynchronization": {
+        "title": "Bạn muốn tiếp tục đồng bộ cảm xúc chứ?"
+      },
+      "emotionalScalability": {
+        "title": "Hôm nay bạn có khả năng mở rộng cảm xúc đến đâu?"
+      },
+      "engagementMetrics": {
+        "title": "Thông báo này tồn tại chỉ để cải thiện chỉ số tương tác."
+      },
+      "enterpriseBullshit": {
+        "title": "Chúc mừng. Bạn đã đăng ký nhận thư rác thông báo doanh nghiệp."
+      },
+      "recruiterForgot": {
+        "title": "Nhà tuyển dụng đã xem hồ sơ của bạn 8 tháng trước và quên phản hồi."
+      },
+      "burnoutThresholds": {
+        "title": "Chỉ số kiệt sức của bạn vẫn nằm trong ngưỡng sinh lời."
+      },
+      "leadershipPotential": {
+        "title": "Suy kiệt cảm xúc đã được phân loại lại thành tiềm năng lãnh đạo."
+      },
+      "synchronizationProcesses": {
+        "title": "Một số quy trình đồng bộ không thể dừng sau khi khởi chạy."
+      }
+    },
+    "buttons": {
+      "continue": "Tiếp tục",
+      "improve": "Tôi sẽ sửa mình",
+      "absolutely": "Chắc chắn",
+      "mandatoryAcceptance": "Bắt buộc đồng ý",
+      "continueAnyway": "Vẫn tiếp tục",
+      "fairEnough": "Cũng hợp lý",
+      "painfullyAccurate": "Đúng đến đau lòng",
+      "okay": "Được",
+      "inspiring": "Thật truyền cảm hứng",
+      "understood": "Đã hiểu"
+    }
+  },
+  "footer": {
+    "title": "Mọi mục tiêu đã được hoàn thành.",
+    "links": {
+      "support": "Ủng hộ điều không thể tránh"
+    },
+    "copyright": "© 2026 CENSORED. Chúng tôi đang nghiên cứu các cấu hình nhân sự thay thế.",
+    "coffeeAlt": "cốc cà phê CENSORED"
+  }
+}

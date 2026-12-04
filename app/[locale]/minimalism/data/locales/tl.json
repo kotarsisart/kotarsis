@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — Estruktura sa Halip na Kalabisan",
+    "description": "Isang minimalistang proyekto tungkol sa estruktura, contrast, kahulugan, at sining ng pag-aalis ng labis upang makita ang tunay na mahalaga.",
+    "keywords": "minimalismo, estruktura, disenyo, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Preview na larawan ng Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng Minimalism",
+    "langSelect": "Pumili ng wika"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "logo ng Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo ng kotarsis"
+    }
+  },
+  "hero": {
+    "title": "Ano ang matitira kung aalisin ang labis",
+    "subtitle": "— pati mga lilim?"
+  },
+  "manifesto": {
+    "title": "Ang pag-aalis ay hindi pagkawala, kundi pagtuklas sa mahalaga.",
+    "blocks": [
+      [
+        "Walang kulay.",
+        "Walang epekto.",
+        "Walang dekorasyon."
+      ],
+      [
+        "Tanging contrast.",
+        "Tanging estruktura.",
+        "Tanging kahulugan."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Kapag naglaho ang kulay, nagsasalita ang estruktura.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Balanse",
+        "alt": "Parisukat — balanse"
+      },
+      {
+        "key": "circle",
+        "label": "Hirarkiya",
+        "alt": "Bilog — hirarkiya"
+      },
+      {
+        "key": "triangle",
+        "label": "Ritmo",
+        "alt": "Tatsulok — ritmo"
+      }
+    ],
+    "outro": [
+      "Disenyong hinubaran hanggang sa buto —",
+      "upang malaman kung humihinga pa ito."
+    ]
+  },
+  "interpretation": {
+    "title": "Alisin ang lahat. Ang matitira ay katotohanan.",
+    "lines": [
+      "Walang nakatagong kahulugan dito.",
+      "",
+      "Ang estruktura ay hindi paliwanag.",
+      "Ang estruktura ay kondisyon.",
+      "",
+      "Ang balanse ay hindi parisukat.",
+      "Ang hirarkiya ay hindi bilog.",
+      "Ang ritmo ay hindi tatsulok.",
+      "",
+      "Wala sa hugis ang kahulugan.",
+      "",
+      "Tahimik ang estruktura.",
+      "Ikaw ang nagsasalita."
+    ]
+  },
+  "negation": {
+    "title": "Hindi ito estilo"
+  },
+  "conclusion": {
+    "title": "Isa itong kakayahan.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Tatsulok"
+      },
+      {
+        "key": "square",
+        "alt": "Parisukat"
+      },
+      {
+        "key": "circle",
+        "alt": "Bilog"
+      }
+    ],
+    "boasting": [
+      "Kung kaya mong lumikha ng kahulugan mula sa wala,",
+      "kaya mo itong likhain mula sa kahit ano."
+    ],
+    "octahedronAlt": "Oktaedro"
+  },
+  "footer": {
+    "title": "Sapat na ito.",
+    "links": {
+      "support": "Suportahan ang pagiging simple"
+    },
+    "copyright": "© 2026 Minimalism. Nilikha nang may paggalang sa minimalismo.",
+    "coffeeAlt": "Tasa ng kape ng Minimalism"
+  }
+}

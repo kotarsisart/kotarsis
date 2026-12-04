@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Redheart - 1000 lý do yêu người tóc đỏ",
+    "description": "1000 lý do. Từ phù thủy và ngọn lửa đến chăn ấm và những khoảnh khắc đáng yêu. Một bản tuyên ngôn về người tóc đỏ và sức hút không thể làm ngơ.",
+    "keywords": "người tóc đỏ, tóc đỏ, 1000 lý do, tuyên ngôn, tình yêu, sự hiếm có, cá tính, ấm áp, mùa thu, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Ảnh xem trước Redheart"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Redheart"
+  },
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "logo dự án Redheart",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo kotarsis",
+      "langSelect": "Chọn ngôn ngữ"
+    }
+  },
+  "hero": {
+    "title": "1000\nLý do yêu người tóc đỏ"
+  },
+  "reasons": {
+    "hint": "Bạn thuyết phục được tôi rồi."
+  },
+  "footer": {
+    "title": "Hãy yêu thương nhau.",
+    "links": {
+      "support": "Ủng hộ tình yêu"
+    },
+    "copyright": "© 2026 Redheart. Được tạo bằng tình yêu dành cho người tóc đỏ.",
+    "coffeeAlt": "Tách cà phê Redheart"
+  }
+}

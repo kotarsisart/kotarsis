@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Minimalism — cấu trúc thay cho sự dư thừa",
+    "description": "Dự án tối giản về cấu trúc, tương phản, ý nghĩa và nghệ thuật loại bỏ những điều thừa thãi để thấy điều thực sự quan trọng.",
+    "keywords": "chủ nghĩa tối giản, cấu trúc, thiết kế, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Ảnh xem trước Minimalism"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Minimalism",
+    "langSelect": "Chọn ngôn ngữ"
+  },
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "logo dự án Minimalism",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo kotarsis"
+    }
+  },
+  "hero": {
+    "title": "Còn lại gì khi bỏ đi mọi thứ thừa",
+    "subtitle": "— kể cả sắc độ?"
+  },
+  "manifesto": {
+    "title": "Loại bỏ không phải mất đi, mà là tìm ra cốt lõi.",
+    "blocks": [
+      [
+        "Không màu sắc.",
+        "Không hiệu ứng.",
+        "Không trang trí."
+      ],
+      [
+        "Chỉ tương phản.",
+        "Chỉ cấu trúc.",
+        "Chỉ ý nghĩa."
+      ]
+    ]
+  },
+  "structure": {
+    "title": "Khi màu sắc chết đi, cấu trúc lên tiếng.",
+    "items": [
+      {
+        "key": "square",
+        "label": "Cân bằng",
+        "alt": "Hình vuông — cân bằng"
+      },
+      {
+        "key": "circle",
+        "label": "Thứ bậc",
+        "alt": "Hình tròn — thứ bậc"
+      },
+      {
+        "key": "triangle",
+        "label": "Nhịp điệu",
+        "alt": "Hình tam giác — nhịp điệu"
+      }
+    ],
+    "outro": [
+      "Thiết kế được lột trần đến tận xương —",
+      "để biết liệu nó còn thở."
+    ]
+  },
+  "interpretation": {
+    "title": "Bỏ đi tất cả. Điều còn lại là sự thật.",
+    "lines": [
+      "Ở đây không có ý nghĩa ẩn giấu.",
+      "",
+      "Cấu trúc không phải lời giải thích.",
+      "Cấu trúc là điều kiện.",
+      "",
+      "Cân bằng không phải hình vuông.",
+      "Thứ bậc không phải hình tròn.",
+      "Nhịp điệu không phải hình tam giác.",
+      "",
+      "Ý nghĩa không nằm ở hình dạng.",
+      "",
+      "Cấu trúc im lặng.",
+      "Chính bạn lên tiếng."
+    ]
+  },
+  "negation": {
+    "title": "Đây không phải phong cách"
+  },
+  "conclusion": {
+    "title": "Đây là năng lực.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "Hình tam giác"
+      },
+      {
+        "key": "square",
+        "alt": "Hình vuông"
+      },
+      {
+        "key": "circle",
+        "alt": "Hình tròn"
+      }
+    ],
+    "boasting": [
+      "Nếu bạn có thể tạo ra ý nghĩa từ hư vô,",
+      "bạn có thể tạo ra nó từ bất cứ điều gì."
+    ],
+    "octahedronAlt": "Hình bát diện"
+  },
+  "footer": {
+    "title": "Thế là đủ.",
+    "links": {
+      "support": "Ủng hộ sự giản đơn"
+    },
+    "copyright": "© 2026 Minimalism. Được tạo ra với sự trân trọng dành cho chủ nghĩa tối giản.",
+    "coffeeAlt": "Tách cà phê Minimalism"
+  }
+}

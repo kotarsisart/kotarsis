@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "title": "Concentrator™ — Aparato para sa Konsentrasyon",
+    "description": "Magpokus nang walang hirap gamit ang Concentrator™ — isang bagong henerasyong interactive na aparato para sa pagsasanay ng atensiyon.",
+    "keywords": "concentrator, konsentrasyon, atensiyon, pokus, produktibidad, kotarsis",
+    "siteName": "Concentrator™",
+    "imgAlt": "Preview na larawan ng Concentrator™"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "Logo ng kotarsis",
+    "projectAlt": "Logo ng proyektong Concentrator™"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Concentrator™",
+      "projectAlt": "Logo ng proyektong Concentrator™",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "Logo ng kotarsis"
+    },
+    "slogan": "Patatagin ang enerhiya ng isip.",
+    "focus": {
+      "label": "Pokus:"
+    },
+    "langButton": {
+      "default": "Pumili ng wika"
+    }
+  },
+
+  "hero": {
+    "slogan": "Magpokus nang walang hirap",
+    "title": "Concentrator™",
+    "outro": "Bagong henerasyon ng teknolohiya sa pokus",
+    "button": {
+      "default": "I-activate ang pokus",
+      "active": "Aktibo na ang pokus!"
+    },
+    "counter": {
+      "label": "Nakapagpokus na"
+    },
+    "cognitive": "Tapos na ang cognitive sync",
+    "image": {
+      "alt": "Aparatong Concentrator"
+    }
+  },
+
+  "hiw": {
+    "title": "Paano gumagana ang Concentrator™?",
+    "steps": {
+      "laptop": {
+        "alt": "Laptop",
+        "text": "Ilagay sa tabi"
+      },
+      "off": {
+        "alt": "Walang ginagawa",
+        "text": "Wala itong ginagawa"
+      },
+      "flame": {
+        "alt": "Todo kung magtrabaho",
+        "text": "Trabaho kung trabaho!"
+      }
+    }
+  },
+
+  "story": {
+    "title": "Pinagmulan ng Concentrator™",
+    "paragraphs": [
+      "Sa isang nakalimutang laboratoryo sa ilalim ng Kabundukang Carpathian, natuklasan ng isang grupo ng mga eksentrikong siyentipiko ang isang umiindayog na larangan ng purong konsentrasyon.",
+      "Matapos ang 7 taon ng mga bigong eksperimento, pagtatalo, at natapong kape, nagawa nilang ituon ang enerhiya sa iisang aparato — ang Concentrator™.",
+      "Ang nagsimula bilang isang side project na pinatatakbo ng caffeine ay humantong sa tinatawag ngayong Kaganapan ng Pokus. Isang halamang ficus sa laboratoryo ang lumaking doble ang laki, at isang pusa ang nakalutas ng sudoku.",
+      "Nang mapagtanto ang lakas na kanilang natuklasan, ang grupo — na binubuo ng mga teoretikal na neurochemist, isang bigong salamangkero, at isang intern na akala ay klase sa pagluluto ang sinalihan niya — ay nagmadaling patatagin ang penomenon.",
+      "Gamitin nang may pag-iingat. Maaaring kabilang sa mga side effect ang walang kapantay na produktibidad at kakaibang pakiramdam na may layunin ka sa buhay."
+    ],
+    "quote": {
+      "text": "Hindi namin alam kung paano ito gumagana. Pero gumana ito.",
+      "author": "Prop. Kostiuk"
+    },
+    "image": {
+      "alt": "Kasaysayan ng Concentrator"
+    }
+  },
+
+  "benefits": {
+    "title": "Bakit Concentrator™?",
+    "cards": [
+      {
+        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
+        "alt": "Hindi kailangang i-charge",
+        "title": "Walang charging",
+        "description": "Gumagana sa purong intensiyon. Nare-recharge sa titig ng mga katrabaho."
+      },
+      {
+        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
+        "alt": "Walang kailangang instruksyon",
+        "title": "Walang manual",
+        "description": "Ilagay lang sa tabi. Alam na nito ang lahat. Baka pati ikaw."
+      },
+      {
+        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
+        "alt": "Kaibigan ng kape at pusa",
+        "title": "Kape at pusa? Ayos!",
+        "description": "Hindi istorbo sa ritwal mo sa umaga. Bagay pa sa huni ng pusa."
+      }
+    ]
+  },
+
+  "comparison": {
+    "title": "Concentrator™ vs. karaniwang timer",
+    "headers": ["Katangian", "Concentrator™", "Karaniwang timer"],
+    "rows": [
+      {
+        "parameter": "Dagdag pokus",
+        "concentrator": "+300%",
+        "regular": "0%"
+      },
+      {
+        "parameter": "Power source",
+        "concentrator": "Hindi kailangan",
+        "regular": "Kailangan"
+      },
+      {
+        "parameter": "Halagang siyentipiko",
+        "concentrator": "Pseudo",
+        "regular": "Wala"
+      },
+      {
+        "parameter": "Water resistance",
+        "concentrator": "IP68",
+        "regular": "Mababa"
+      }
+    ]
+  },
+
+  "concentratorOnline": {
+    "title": "Concentrator™ Online",
+    "subline": "Nasa browser mo na ang kinabukasan ng konsentrasyon.",
+    "agreement": {
+      "button": "Kasunduan sa lisensiya",
+      "note": "Kailangang basahin. Kahit laktawan mo."
+    },
+    "timer": {
+      "progressAriaLabel": "Progreso ng konsentrasyon"
+    },
+    "status": {
+      "ready": {
+        "title": "Naghihintay ng konsentrasyon",
+        "description": "Pindutin ang button sa aparato para i-activate."
+      },
+      "active": {
+        "title": "Aktibo na ang buong konsentrasyon",
+        "description": "Mangyaring panatilihing seryoso ang pangyayaring ito."
+      },
+      "stopped": {
+        "title": "Sapat na ba ang konsentrasyon?",
+        "description": "Naka-off na ang aparato. Baka handa ka nang magtrabaho."
+      },
+      "completed": {
+        "title": "Binabati kita! Nakamit ang konsentrasyon.",
+        "description": "Puwede ka nang magtrabaho. Mas mabuti kung sa labas ng site na ito."
+      }
+    },
+    "notifications": {
+      "15": "Ramdam mo na ba ang pagtaas ng konsentrasyon?",
+      "45": "Tumataas ang antas ng pokus. Marahil.",
+      "90": "Huwag sanang maabala ng notification na ito.",
+      "150": "Halos handa ka nang magtrabaho.",
+      "closeAriaLabel": "Isara ang notification"
+    }
+  },
+
+  "agreementModal": {
+    "title": "Kasunduan sa lisensiya",
+    "description": "Kailangang basahin. Kahit nagpasya kang laktawan ito.",
+    "closeAriaLabel": "Isara ang Kasunduan",
+    "pageInfo": {
+      "loading": "Nilo-load ang Kasunduan…",
+      "loadingFailed": "Hindi ma-load ang pahina ng Kasunduan.",
+      "loadingProgress": "Pumunta sa pahina gamit ang progress bar",
+      "prefix": "Pahina",
+      "separator": "sa",
+      "retry": "Subukan muli",
+      "downloadTitle": "I-download ang dokumento bilang HTML (puwedeng i-save bilang PDF)",
+      "goToClause": "Pumunta sa sugnay",
+      "returnToClause": "Bumalik sa sugnay",
+      "pageNumber": "Numero ng pahina",
+      "enterPage": "Ilagay ang numero ng pahina mula",
+      "goToPage": "Pumunta"
+    },
+    "navigation": {
+      "ariaLabel": "Nabigasyon ng Kasunduan",
+      "previous": "Bumalik",
+      "next": "Susunod"
+    },
+    "actions": {
+      "accept": "Nabasa ko na lahat",
+      "skip": "Hindi ko binasa, pero tuloy"
+    },
+    "disclaimer": "Tatanggapin ang iyong desisyon anuman ang antas ng iyong kaalaman sa batas.",
+    "export": {
+      "title": "Kasunduan sa lisensiya",
+      "publishedPages": "Mga pahinang nailathala",
+      "printHint": "Para i-save bilang PDF, buksan ang file sa browser at piliin ang Print → Save as PDF."
+    }
+  },
+
+  "availability": {
+    "promotions": {
+      "up": "Maging isa sa mga unang tester ng CPhone — ang bagong smartphone na gumagana gamit ang larangan ng konsentrasyon. Umorder ng Concentrator™ ngayon para ma-unlock ang access at makapagpareserba ng prototype.",
+      "down": "Unang yugto pa lang ang Concentrator™. Gumagawa na kami ngayon ng isang multi-layered na cognitive ecosystem, at ang CPhone ang magiging daan mo sa kinabukasang iyon. Malapit na ang beta testing — handa ka na ba?"
+    },
+    "title": {
+      "part1": "Natitira na lang",
+      "part2": "aparato mula sa"
+    },
+    "timer": {
+      "label": "Matatapos ang alok sa"
+    },
+    "image": {
+      "alt": "Kagamitang Concentrator"
+    },
+    "messages": {
+      "normal": "Mauna sa lahat — umorder ng Concentrator™ ngayon!",
+      "unavailable": "Hindi available ang pokus. Mangyaring magsagawa ng sesyon ng pagpipigil sa sarili."
+    },
+    "buttons": {
+      "try": "Subukang bumili",
+      "soldout": "Sayang, huli ka na!"
+    }
+  },
+
+  "gallery": {
+    "title": "Gallery ng aparato",
+    "alts": {
+      "front": "Harapang view",
+      "side": "Tagiliran",
+      "top": "Mula sa itaas",
+      "press": "Pagpindot sa button",
+      "interior": "Sa loob ng silid",
+      "meditation": "Meditasyon",
+      "equipment": "Kagamitan",
+      "hands": "Hawak sa kamay",
+      "full": "Buong view sa silid"
+    }
+  },
+
+  "reviews": {
+    "title": "Mga review ng gumagamit",
+    "items": [
+      {
+        "text": "«Naipagtanggol ko ang thesis sa isang gabi. Hindi ko alam kung paano.»",
+        "author": "Jakub",
+        "date": "21.05.2025"
+      },
+      {
+        "text": "«Binura ko ang TikTok. Gumana.»",
+        "author": "James",
+        "date": "15.04.2025"
+      },
+      {
+        "text": "«Nakatayo lang ang Concentrator™. Ako, hindi.»",
+        "author": "Olena",
+        "date": "12.03.2025"
+      },
+      {
+        "text": "«Dati YouTube ang binubuksan ko. Ngayon, mga mata ko.»",
+        "author": "Emily",
+        "date": "06.04.2025"
+      },
+      {
+        "text": "«Umupo ako nang 10 minuto. Umalis pagkalipas ng 6 na oras.»",
+        "author": "Ivan",
+        "date": "25.04.2025"
+      },
+      {
+        "text": "«Naipadala ko ang report at nakapaglaba. Sabay.»",
+        "author": "Carlos",
+        "date": "29.03.2025"
+      },
+      {
+        "text": "«Nakalimutan kong magpahinga. Pati kumain.»",
+        "author": "Dmytro",
+        "date": "03.05.2025"
+      },
+      {
+        "text": "«Hindi nawala ang pokus. Kahit may pusa ako.»",
+        "author": "Katya",
+        "date": "14.04.2025"
+      },
+      {
+        "text": "«Binuksan ko lang. Ang natitira ay kasaysayan.»",
+        "author": "Marta",
+        "date": "18.03.2025"
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "Mga madalas itanong",
+    "items": [
+      {
+        "q": "Paano gumagana ang Concentrator™?",
+        "a": "Pinapataas nito ang konsentrasyon nang 300% gamit ang mga pseudoscientific na pulso at imahinasyon."
+      },
+      {
+        "q": "Bakit walang ginagawa ang Concentrator™?",
+        "a": "Dahil nagawa na nito ang lahat ng kailangan."
+      },
+      {
+        "q": "Puwede ba itong gamitin sa biyahe?",
+        "a": "Oo, lalo na kung gusto mong magpokus sa maliliit na letra sa ticket ng multa mo."
+      },
+      {
+        "q": "May side effects ba?",
+        "a": "Mga tagumpay lang na hindi inaasahan: mas mataas na produktibidad, karisma, at sense of humor."
+      },
+      {
+        "q": "Legal ba ito sa bansa ko?",
+        "a": "Sa teknikal na usapan — oo."
+      },
+      {
+        "q": "Puwede bang gumamit ng dalawa nang sabay?",
+        "a": "Kung dalawa ang utak mo."
+      }
+    ]
+  },
+
+  "order": {
+    "form": {
+      "title": "Umorder ng pokus",
+      "placeholders": {
+        "name": "Pangalan mo",
+        "comment": "Komento o tanong"
+      },
+      "labels": {
+        "submit": "Umorder ng pokus",
+        "sending": "Ipinapadala..."
+      },
+      "messages": {
+        "nameRequired": "Pakilagay ang pangalan mo 🥺",
+        "validEmail": "Maglagay ng wastong email",
+        "noNumbers": "Huwag gumamit ng numero sa pangalan 😊",
+        "success": "Matagumpay na naipadala ang form!"
+      }
+    },
+    "delivery": {
+      "title": "Malinaw ang delivery",
+      "steps": [
+        {
+          "title": "Nag-order ka",
+          "description": "Nagawa ang order sa website"
+        },
+        {
+          "title": "Inihahanda at ipinapadala",
+          "description": "Sanay na kalapati ang maghahatid"
+        },
+        {
+          "title": "Natanggap mo ang order",
+          "description": "At mas mataas na produktibidad"
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "nav": {
+      "links": {
+        "hiw": "Paano gumagana",
+        "reviews": "Mga review",
+        "order": "Umorder",
+        "faq": "FAQ"
+      },
+      "team": "Magpadala ng kape at CV"
+    },
+    "links": {
+      "support": "Suportahan ang eksperimento sa kape"
+    },
+    "copyright": "© 2026 Concentrator™ Ginawa nang may pagmamahal at pseudoscience. Nakalaan ang lahat ng karapatan."
+  }
+}

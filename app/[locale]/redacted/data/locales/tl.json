@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Redacted — Di Maaayos ang Error na Ito",
+    "description": "Isang digital na karanasan tungkol sa pagkawala ng kontrol. Pindutin nang mas madiin. Mag-click nang mas mabilis. Subukan muli. Sinisiyasat ng Redacted ang kaguluhang nakatago sa likod ng error sa sistema.",
+    "keywords": "redacted, error, pagtanggap, pagtanggi, galit, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Preview ng Redacted"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng Redacted"
+  },
+  "entry": {
+    "title": "Oops, may nangyaring mali.",
+    "subline": "Dapat iba ang simula nito.",
+    "paragraph": "Pero nandito ka na — baka matulungan mo itong ayusin.",
+    "button": "Magpatuloy"
+  },
+  "contrast": {
+    "title": "May mali sa hitsura ng pahina",
+    "text": "Subukang ayusin ang contrast",
+    "button": "Susunod"
+  },
+  "focus": {
+    "title": "Oops. Nawala ang main button",
+    "subline": "Pumili ng kapalit nito",
+    "button": "main"
+  },
+  "clarity": {
+    "phrase": "Kontrolado ang lahat",
+    "hint": "HAWAKAN ANG REALIDAD",
+    "subHint": "(pindutin nang matagal)"
+  },
+  "ship": {
+    "text": "Pwede na",
+    "cupHintAlt": "target na posisyon",
+    "cupMoveAlt": "tasang maaaring ilipat"
+  },
+  "header": {
+    "logo": {
+      "projectAlt": "logo ng Redacted",
+      "kotarsisAlt": "logo ng kotarsis",
+      "languageIconAlt": "Pumili ng wika"
+    }
+  },
+  "hero": {
+    "projectAlt": "simbolo ng Redacted",
+    "title": "Redacted?",
+    "subline": "Inaasahang error.",
+    "button": {
+      "default": "tanggapin",
+      "hover": "tanggapin?",
+      "accepted": "tinanggap"
+    },
+    "errors": [
+      "ANG ERROR AY DI KABIGUAN",
+      "ANG ERROR AY IMPORMASYON",
+      "ANG ERROR AY ISANG HAKBANG"
+    ]
+  },
+  "denial": {
+    "title": "Maayos ang lahat",
+    "checks": [
+      {
+        "id": "system",
+        "title": "suriin ang sistema",
+        "result": "Gumagana ang sistema"
+      },
+      {
+        "id": "issues",
+        "title": "suriin ang mga error",
+        "result": "Walang kritikal na problema"
+      },
+      {
+        "id": "loading",
+        "title": "suriin ang pag-load",
+        "result": "Matatag ang pag-load"
+      }
+    ],
+    "outro": "Pumasa sa lahat ng pagsusuri.\n(1 babala ang binale-wala)"
+  },
+  "anger": {
+    "title": "AGAWIN ANG KONTROL",
+    "subline": "Ayusin ang lahat. Alam mo kung paano.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "AYUSIN NGAYON!",
+      "second": "Maayos ang lahat",
+      "third": "Ano'ng silbi nito?",
+      "fourth": "Hindi ito pag-aayos.\nGalit ito."
+    }
+  },
+  "bargaining": {
+    "title": "Halos gumagana",
+    "subline": "Paano kung may ligtas na paraan?",
+    "select": "Piliin ang maaaring makatulong.",
+    "press": "Pindutin ang apply kung may mababago.",
+    "button": "apply changes",
+    "loading": "Inilalapat ang mga opsiyon…",
+    "processing": "pinoproseso…",
+    "options": {
+      "enableFallback": "i-on ang fallback",
+      "reduceLoad": "bawasan ang load",
+      "safeMode": "safe mode",
+      "retryGently": "subukang dahan-dahan"
+    },
+    "altCheck": "palatandaan ng pagpili"
+  },
+  "overflow": {
+    "title": [
+      "Kailangan bang lagi",
+      "nating kontrolin ang lahat?"
+    ],
+    "square": "Gusto nating maging perpekto.",
+    "triangle": [
+      "Pinipilit",
+      "nating magkasya,",
+      "kahit hindi",
+      "komportable",
+      "˚"
+    ],
+    "triangleAlt": "tatsulok",
+    "circle": [
+      "Pwede bang minsan",
+      "lumampas sa hangganan?"
+    ]
+  },
+  "depression": {
+    "title": "Walang sagot",
+    "text1": "walang sagot",
+    "text2": "di mo kailangang maghintay",
+    "text3": "ganito pa rin",
+    "text4": "wala itong binabago",
+    "text5": "wala itong saysay",
+    "text6": "walang pinagkaiba",
+    "text7": "wala itong patutunguhan",
+    "text8": "walang nagbabago",
+    "text9": "walang epekto",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+  "acceptance": {
+    "title": "Gumagana pa rin",
+    "factsLeft": [
+      "Katanggap-tanggap ito",
+      "Gumagana pa rin"
+    ],
+    "factsRight": [
+      "May mga error pa",
+      "Wala nang kailangang gawin"
+    ],
+    "note": [
+      "Ilang beses nang nasira ang proyektong ito.",
+      "Hindi ito gumana ayon sa plano.",
+      "Iyon mismo ang punto."
+    ],
+    "conclusion": {
+      "crossed": "Ang ayusin ay di nangangahulugang alisin.",
+      "underline": "Ang ayusin ay ang isama sa kabuuan."
+    },
+    "restart": "Maaari kang magsimula muli. Walang permanente"
+  },
+  "footer": {
+    "title": "Katapusan ng ulat.",
+    "links": {
+      "support": "Suportahan ang di pagiging perpekto"
+    },
+    "copyright": "© 2026 Redacted. Nilikha sa paligid ng error.",
+    "coffeeAlt": "tasa ng Redacted"
+  }
+}
