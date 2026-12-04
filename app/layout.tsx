@@ -18,6 +18,16 @@ import "@fontsource-variable/noto-sans-sc";
 import "@fontsource-variable/noto-sans-tc";
 import "@fontsource-variable/noto-sans-jp";
 import "@fontsource-variable/noto-sans-kr";
+import "@fontsource-variable/noto-serif-sc";
+
+import "@fontsource/shippori-mincho/400.css";
+import "@fontsource/shippori-mincho/500.css";
+import "@fontsource/shippori-mincho/600.css";
+import "@fontsource/shippori-mincho/700.css";
+import "@fontsource/shippori-mincho/800.css";
+
+import "@fontsource/gowun-batang/400.css";
+import "@fontsource/gowun-batang/700.css";
 
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 

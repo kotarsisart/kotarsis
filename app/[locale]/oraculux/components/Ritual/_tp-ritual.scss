@@ -36,42 +36,42 @@
 @mixin ritual-circle-question {
   --text-ritual-question: #E5D6FF;
 
-  font-size: var(--ritual-circle-question-320);
+  font-size: mx.font-scale(var(--ritual-circle-question-320));
   font-weight: var(--font-weight-bold);
   color: var(--text-ritual-question);
 
   @include mx.mq(break-768) {
-    font-size: var(--ritual-circle-question-768);
+    font-size: mx.font-scale(var(--ritual-circle-question-768));
     font-weight: var(--font-weight-semibold);
   }
 }
 
 @mixin ritual-circle-call {
-  font-size: var(--ritual-circle-call-320);
+  font-size: mx.font-scale(var(--ritual-circle-call-320));
   font-weight: var(--font-weight-bold);
 
   @include mx.mq(break-768) {
-    font-size: var(--ritual-circle-call-768);
+    font-size: mx.font-scale(var(--ritual-circle-call-768));
   }
 }
 
 @mixin ritual-circle-scanning {
-  font-size: var(--ritual-circle-scanning-320);
+  font-size: mx.font-scale(var(--ritual-circle-scanning-320));
   font-weight: var(--font-weight-bold);
 
   @include mx.mq(break-768) {
     --text-ritual-scanning: #ffe6f3cc;
-    font-size: var(--ritual-circle-scanning-768);
+    font-size: mx.font-scale(var(--ritual-circle-scanning-768));
     color: var(--text-ritual-scanning);
   }
 }
 
 @mixin ritual-circle-answer {
-  font-size: var(--ritual-circle-answer-320);
+  font-size: mx.font-scale(var(--ritual-circle-answer-320));
   font-weight: var(--font-weight-semibold);
 
   @include mx.mq(break-768) {
-    font-size: var(--ritual-circle-answer-768);
+    font-size: mx.font-scale(var(--ritual-circle-answer-768));
     font-weight: var(--font-weight-medium);
   }
 }

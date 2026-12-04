@@ -33,27 +33,27 @@
 @mixin benefits-card-title {
   --text-benefits-title: #EAAFFF;
 
-  font-size: var(--benefits-card-title-320);
+  font-size: mx.font-scale(var(--benefits-card-title-320));
   font-weight: var(--font-weight-bold);
   color: var(--text-benefits-title);
 
   @include mx.mq(break-1024) {
-    font-size: var(--benefits-card-title-1024);
+    font-size: mx.font-scale(var(--benefits-card-title-1024));
   }
   @include mx.mq(break-1440) {
-    font-size: var(--benefits-card-title-1440);
+    font-size: mx.font-scale(var(--benefits-card-title-1440));
   }
 }
 
 @mixin benefits-card-description {
-  font-size: var(--benefits-card-description-320);
+  font-size: mx.font-scale(var(--benefits-card-description-320));
   font-weight: var(--font-weight-medium);
 
   @include mx.mq(break-390) {
-    font-size: var(--benefits-card-description-390);
+    font-size: mx.font-scale(var(--benefits-card-description-390));
   }
 
   @include mx.mq(break-1440) {
-    font-size: var(--benefits-card-description-1440);
+    font-size: mx.font-scale(var(--benefits-card-description-1440));
   }
 }

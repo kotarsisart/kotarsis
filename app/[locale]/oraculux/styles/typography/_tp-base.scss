@@ -48,3 +48,58 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: var(--font-weight-regular);
   color: var(--text-primary);
 }
+
+:root {
+  --font-scale: 1;
+}
+
+:root:is(:lang(zh), [data-script="hangul"]) {
+  --font-scale: 1.2;
+}
+
+:root[data-script="japanese"] {
+  --font-scale: 1.1;
+}
+
+:root[data-script="japanese"] {
+  --font-primary:
+  "Exo 2 Variable",
+  "Playfair Display SC",
+  "Noto Sans JP Variable",
+  sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+  "Exo 2 Variable",
+  "Playfair Display SC",
+  "Noto Sans KR Variable",
+  sans-serif;
+}
+
+:root:lang(zh) {
+  --font-primary:
+    "Cinzel Cyrillic",
+    "Cinzel Variable",
+    "Playfair Display SC",
+    "Noto Serif SC Variable",
+    serif;
+}
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "Cinzel Cyrillic",
+    "Cinzel Variable",
+    "Playfair Display SC",
+    "Shippori Mincho",
+    serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Cinzel Cyrillic",
+    "Cinzel Variable",
+    "Playfair Display SC",
+    "Gowun Batang",
+    serif;
+}
