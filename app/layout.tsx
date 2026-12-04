@@ -12,6 +12,8 @@ import "@fontsource-variable/jost";
 import "@fontsource/m-plus-rounded-1c/500.css";
 import "@fontsource/m-plus-rounded-1c/700.css";
 import "@fontsource/m-plus-rounded-1c/800.css";
+import "@fontsource/gowun-dodum/400.css";
+import "@fontsource/lxgw-wenkai/700.css";
 
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 

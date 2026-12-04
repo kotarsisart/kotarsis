@@ -22,6 +22,9 @@ import ro from './ro.json';
 import vi from './vi.json';
 import tl from './tl.json';
 import ja from './ja.json';
+import ko from './ko.json';
+import zh from './zh.json';
+import zhTW from './zh-TW.json';
 
 export const commonMessages = {
   be,
@@ -48,4 +51,7 @@ export const commonMessages = {
   vi,
   tl,
   ja,
+  ko,
+  zh,
+  "zh-TW": zhTW,
 }

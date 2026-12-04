@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Minimalism — 과잉 대신 구조",
+    "description": "구조, 대비, 의미, 그리고 불필요한 것을 덜어내 진정으로 중요한 것을 발견하는 예술에 관한 미니멀리즘 프로젝트.",
+    "keywords": "미니멀리즘, 구조, 디자인, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Minimalism 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "minimalism 프로젝트 로고",
+    "langSelect": "언어 선택"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Minimalism 프로젝트 로고",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 로고"
+    }
+  },
+
+  "hero": {
+    "title": "불필요한 것을 모두 덜어내면 무엇이 남을까",
+    "subtitle": "— 색조마저 지운다면?"
+  },
+
+  "manifesto": {
+    "title": "덜어낸다는 것은 잃는 게 아니라, 본질을 찾는 것이다.",
+    "blocks": [
+      [
+        "색 없이.",
+        "효과 없이.",
+        "장식 없이."
+      ],
+      [
+        "오직 대비.",
+        "오직 구조.",
+        "오직 의미."
+      ]
+    ]
+  },
+
+  "structure": {
+    "title": "색이 사라지면, 구조가 말하기 시작한다.",
+    "items": [
+      {
+        "key": "square",
+        "label": "균형",
+        "alt": "사각형 — 균형"
+      },
+      {
+        "key": "circle",
+        "label": "위계",
+        "alt": "원 — 위계"
+      },
+      {
+        "key": "triangle",
+        "label": "리듬",
+        "alt": "삼각형 — 리듬"
+      }
+    ],
+    "outro": [
+      "뼈대만 남도록 벗겨낸 디자인 —",
+      "그것이 아직 숨 쉬고 있는지 확인하기 위해."
+    ]
+  },
+
+  "interpretation": {
+    "title": "모든 것을 덜어내라. 남는 것이 진실이다.",
+    "lines": [
+      "여기에는 숨겨진 의미가 없다.",
+      "",
+      "구조는 설명이 아니다.",
+      "구조는 조건이다.",
+      "",
+      "균형은 사각형이 아니다.",
+      "위계는 원이 아니다.",
+      "리듬은 삼각형이 아니다.",
+      "",
+      "의미는 형태에 있지 않다.",
+      "",
+      "구조는 침묵한다.",
+      "말하는 것은 너다."
+    ]
+  },
+
+  "negation": {
+    "title": "이것은 스타일이 아니다"
+  },
+
+  "conclusion": {
+    "title": "이것은 능력이다.",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "삼각형"
+      },
+      {
+        "key": "square",
+        "alt": "사각형"
+      },
+      {
+        "key": "circle",
+        "alt": "원"
+      }
+    ],
+    "boasting": [
+      "아무것도 없는 곳에서 의미를 만들 수 있다면,",
+      "무엇으로든 의미를 만들 수 있다."
+    ],
+    "octahedronAlt": "팔면체"
+  },
+
+  "footer": {
+    "title": "이것으로 충분하다.",
+    "links": {
+      "support": "단순함 후원하기"
+    },
+    "copyright": "© 2026 Minimalism. 미니멀리즘에 대한 존중을 담아 만들었습니다.",
+    "coffeeAlt": "Minimalism 커피잔"
+  }
+}

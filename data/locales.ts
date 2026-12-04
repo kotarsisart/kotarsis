@@ -202,12 +202,21 @@ export const languageConfig = {
   },
 
   zh: {
-    name: "中文",
+    name: "简体中文",
     flag: "chinese",
     og: "zh_CN",
     mainGroup: "Asian",
     subGroup: "East",
     script: "han-simplified",
+  },
+
+  "zh-TW": {
+    name: "繁體中文",
+    flag: "taiwanese",
+    og: "zh_TW",
+    mainGroup: "Asian",
+    subGroup: "East",
+    script: "han-traditional",
   },
   ja: {
     name: "日本語",

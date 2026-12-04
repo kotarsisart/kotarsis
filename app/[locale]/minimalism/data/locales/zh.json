@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Minimalism — 以结构取代冗余",
+    "description": "一个探索结构、对比、意义与删繁就简之道的极简主义项目。剥去一切多余之物，只为看清真正重要的东西。",
+    "keywords": "极简主义, 结构, 设计, kotarsis",
+    "siteName": "Minimalism",
+    "imgAlt": "Minimalism 项目预览图"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 标志",
+    "projectAlt": "minimalism 项目标志",
+    "langSelect": "选择语言"
+  },
+
+  "header": {
+    "logo": {
+      "project": "Minimalism",
+      "projectAlt": "Minimalism 项目标志",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 标志"
+    }
+  },
+
+  "hero": {
+    "title": "去除多余之后，还会剩下什么",
+    "subtitle": "—如果连色彩的细微变化也一并抹去？"
+  },
+
+  "manifesto": {
+    "title": "舍弃，不是失去，而是找到最重要的东西。",
+    "blocks": [
+      [
+        "没有色彩。",
+        "没有特效。",
+        "没有装饰。"
+      ],
+      [
+        "唯有对比。",
+        "唯有结构。",
+        "唯有意义。"
+      ]
+    ]
+  },
+
+  "structure": {
+    "title": "当色彩消逝，结构便开始诉说。",
+    "items": [
+      {
+        "key": "square",
+        "label": "平衡",
+        "alt": "正方形 — 平衡"
+      },
+      {
+        "key": "circle",
+        "label": "层次",
+        "alt": "圆形 — 层次"
+      },
+      {
+        "key": "triangle",
+        "label": "节奏",
+        "alt": "三角形 — 节奏"
+      }
+    ],
+    "outro": [
+      "将设计剥离至只剩骨架—",
+      "只为看清它是否仍在呼吸。"
+    ]
+  },
+
+  "interpretation": {
+    "title": "去除一切。留下的，便是真相。",
+    "lines": [
+      "这里没有隐藏的含义。",
+      "",
+      "结构不是解释。",
+      "结构是前提。",
+      "",
+      "平衡不是正方形。",
+      "层次不是圆形。",
+      "节奏不是三角形。",
+      "",
+      "意义不在于形式。",
+      "",
+      "结构沉默不语。",
+      "说话的是你。"
+    ]
+  },
+
+  "negation": {
+    "title": "这不是一种风格"
+  },
+
+  "conclusion": {
+    "title": "而是一种能力。",
+    "figures": [
+      {
+        "key": "triangle",
+        "alt": "三角形"
+      },
+      {
+        "key": "square",
+        "alt": "正方形"
+      },
+      {
+        "key": "circle",
+        "alt": "圆形"
+      }
+    ],
+    "boasting": [
+      "如果你能从虚无中创造意义，",
+      "你便能从万物中创造意义。"
+    ],
+    "octahedronAlt": "八面体"
+  },
+
+  "footer": {
+    "title": "这样就够了。",
+    "links": {
+      "support": "支持极简理念"
+    },
+    "copyright": "© 2026 Minimalism. 怀着对极简主义的敬意而创作。",
+    "coffeeAlt": "Minimalism 咖啡杯"
+  }
+}
