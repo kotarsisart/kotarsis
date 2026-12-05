@@ -186,6 +186,8 @@
       flex-direction: row;
       justify-content: space-between;
       width: 100%;
+      min-width: 0;
+
       border: 2px solid var(--input-page-link-bg);
       border-radius: var(--input-page-link-border-radius);
     }
@@ -193,13 +195,20 @@
     &-link {
       @include input-page-link;
       border: none;
-      width: 100%;
+
+      flex: 1;
+      min-width: 0;
+      width: auto;
     }
 
     &-button {
       @include input-page-buttons;
       @include input-page-button-copy;
-      padding-inline: s.$space-m; 
+
+      flex-shrink: 0;
+      white-space: nowrap;
+
+      padding-inline: s.$space-m;
       padding-block: s.$space-s;
     }
   }

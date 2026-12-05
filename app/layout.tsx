@@ -38,6 +38,12 @@ import "@fontsource/lxgw-wenkai/500.css";
 import "@fontsource/lxgw-wenkai-mono-tc/400.css";
 import "@fontsource/lxgw-wenkai-mono-tc/700.css";
 
+import "@fontsource/zen-maru-gothic/400.css";
+import "@fontsource/zen-maru-gothic/700.css";
+import "@fontsource/jua/400.css";
+import "@fontsource-variable/chiron-goround-tc/wght.css";
+import "@fontsource/zcool-kuaile/400.css";
+
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 
 import type { Metadata } from "next";

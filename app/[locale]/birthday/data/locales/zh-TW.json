@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — 製作專屬生日賀卡！",
+    "description": "為重要的人製作一張獨一無二的生日賀卡，送上最真摯的生日祝福！",
+    "keywords": "生日, 生日祝福, 生日賀卡, 慶祝, 禮物, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Birthday Capsule 預覽圖片"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 標誌",
+    "projectAlt": "Birthday Capsule 專案標誌"
+  },
+
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Birthday Capsule 專案標誌",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 標誌",
+      "langSelect": "選擇語言"
+    }
+  },
+
+  "input": {
+    "title": "你想祝誰生日快樂？",
+    "name": "姓名（或暱稱）",
+    "from": "祝福者",
+    "birthday": "出生日期",
+    "age": "年齡",
+    "message": "祝福留言",
+    "submit": "製作生日賀卡",
+
+    "resultTitle": "你的連結已準備好！",
+    "copy": "複製連結",
+    "preview": "預覽",
+
+    "error": {
+      "failAlt": "警告",
+      "invalidAge": "請輸入正確的年齡",
+      "required": "請填寫年齡或出生日期"
+    }
+  },
+
+  "hero": {
+    "title": "生日快樂",
+    "subtitle": "這份生日祝福是專門為你準備的 🎂",
+
+    "from": "來自 {{name}} 的祝福",
+    "messageTitle": "{{name}} 想對你說：",
+
+    "defaultFrom": "某個特別的人",
+    "defaultMessage": "祝你一切順心，所有美好都如期而至！",
+    "altCelebratingIcon": "慶祝圖示"
+  },
+
+  "facts": {
+    "title": "對了，告訴你一些有趣的事：",
+    "liveAlready": "你已經活了",
+    "days": "天",
+    "hoursApprox": "大約相當於",
+    "hours": "小時",
+    "heartbeats": "你的心臟已經跳動了",
+    "beats": "次",
+    "populationBorn": "自從你出生後，世界上又誕生了",
+    "people": "人",
+    "stage": "你目前正處於",
+
+    "stages": {
+      "childhood": "童年",
+      "teen": "青春期",
+      "youth": "青年期",
+      "maturity": "成熟期",
+      "experience": "閱歷期"
+    },
+
+    "outro": {
+      "line1": "而這一切都只是開始，",
+      "line2": "未來還有許多精彩歲月等著你"
+    },
+    "altBirthdayStar": "生日星星"
+  },
+
+  "footer": {
+    "title": "生日快樂！",
+    "links": {
+      "support": "支持更多美好時刻"
+    },
+    "copyright": "© 2026 Birthday Capsule. 你不只是一個日期，更是獨一無二的存在。",
+    "coffeeAlt": "Birthday Capsule 咖啡杯"
+  }
+}
