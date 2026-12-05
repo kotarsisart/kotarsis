@@ -44,6 +44,14 @@ import "@fontsource/jua/400.css";
 import "@fontsource-variable/chiron-goround-tc/wght.css";
 import "@fontsource/zcool-kuaile/400.css";
 
+import "@fontsource/zen-kaku-gothic-new/400.css";
+import "@fontsource/zen-kaku-gothic-new/700.css";
+import "@fontsource/do-hyeon/400.css";
+
+import "@fontsource/chiron-hei-hk/400.css";
+import "@fontsource/chiron-hei-hk/700.css";
+
+
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 
 import type { Metadata } from "next";

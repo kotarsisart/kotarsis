@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "OPINION — 每種觀點都有另一面",
+    "description": "一個關於觀點、對立與選擇的互動哲學作品。轉動立方體，探索不同視角，試著從更多角度看待事物。",
+    "keywords": "OPINION, 觀點, 意見, 視角, 哲學, 互動作品, 悲觀主義, 樂觀主義, 3D立方體, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "OPINION 預覽圖片"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 標誌",
+    "projectAlt": "OPINION 專案標誌",
+    "langSelect": "選擇語言"
+  },
+
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "OPINION 專案標誌",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 標誌"
+    }
+  },
+
+  "instruction": {
+    "description": "體驗這個作品時，\n不妨先別急著尋找正確答案。",
+    "philosophy": "每種觀點都有另一面。\n想看見它，就把頁面翻過來。",
+    "swipe": "用手指或滑鼠，朝任意方向滑動。",
+    "keyboard": "在電腦上也可以使用方向鍵或 WASD 操作。",
+    "keyboardAlt": "WASD 鍵盤",
+    "mouseAlt": "操作用滑鼠",
+    "swipeAlt": "手指滑動",
+    "losung": "翻轉。思考。再回來。",
+    "start": "開始"
+  },
+
+  "outro": {
+    "title": "每種觀點都有另一面。",
+    "description": "但你不一定要認同其中任何一面。",
+    "sides": "也許重要的不是選擇立場，",
+    "seen": "而是學會看見不同的立場。",
+    "button": "再看一次",
+    "buttonAlt": "返回箭頭"
+  },
+
+  "front": {
+    "title": "什麼是觀點？",
+    "subline": "換個角度思考"
+  },
+
+  "bottom": {
+    "title": "人類一如既往，想出了一個簡單的辦法。",
+    "subline": "只要把人分成兩類就好。",
+    "pessimists": "悲觀主義者",
+    "optimists": "樂觀主義者"
+  },
+
+  "back": {
+    "title": "你真的自己選擇了立場嗎？",
+    "or": "還是……",
+    "conclusion": "立場選擇了你？"
+  },
+
+  "top": {
+    "title": "你已經走遍了整個立方體。",
+    "subline": "卻依然沒有選出",
+    "sublineSecond": "所謂正確的一面。",
+    "outro": "這也沒關係。",
+    "finish": "結束\n旅程"
+  },
+
+  "sides": {
+    "left": {
+      "title": "大多數觀點，最好永遠別說出口。",
+      "arguments": {
+        "people": "人人都忙著過自己的生活。\n沒人關心你怎麼想。",
+        "dispute": "大多數爭論不會帶來真相。\n只會產生贏家。",
+        "silence": "有時候，沉默才是\n唯一成熟的觀點。"
+      }
+    },
+    "right": {
+      "title": "沒有他人的觀點，世界就不會改變。",
+      "arguments": {
+        "people": "每一個想法，\n都始於某個人的觀點。",
+        "dispute": "如果人人都保持沉默，\n世界至今仍會停滯不前。",
+        "silence": "即使別人不同意，\n你的話也可能讓他們思考。"
+      }
+    }
+  },
+
+  "footer": {
+    "title": "也許從來就沒有正確的一面。",
+    "links": {
+      "support": "支持不同的視角"
+    },
+    "copyright": "© 2026 OPINION. 也許你仍身處其中。",
+    "coffeeAlt": "OPINION 咖啡杯"
+  }
+}

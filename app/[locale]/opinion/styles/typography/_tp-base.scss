@@ -25,3 +25,32 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
   font-weight: var(--font-weight-regular);
 }
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "Jost Variable",
+    "Zen Kaku Gothic New",
+    sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Jost Variable",
+    "Do Hyeon",
+    sans-serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary:
+    "Jost Variable",
+    "Noto Sans SC Variable",
+    sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary:
+    "Jost Variable",
+    "Chiron Hei HK",
+    "Noto Sans TC Variable",
+    sans-serif;
+}

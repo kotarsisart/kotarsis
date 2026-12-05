@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "OPINION — 每种观点都有另一面",
+    "description": "一个关于观点、对立与选择的互动哲学项目。转动立方体，探索不同的视角，试着从更多角度看待事物。",
+    "keywords": "OPINION, 观点, 意见, 视角, 哲学, 互动项目, 悲观主义, 乐观主义, 3D立方体, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "OPINION 预览图片"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 标志",
+    "projectAlt": "OPINION 项目标志",
+    "langSelect": "选择语言"
+  },
+
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "OPINION 项目标志",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 标志"
+    }
+  },
+
+  "instruction": {
+    "description": "体验这个项目时，\n最好不要急着寻找正确答案。",
+    "philosophy": "每种观点都有另一面。\n想看见它，就把页面翻过来。",
+    "swipe": "用手指或鼠标，向任意方向滑动。",
+    "keyboard": "在电脑上也可以使用方向键或 WASD 操作。",
+    "keyboardAlt": "WASD 键盘",
+    "mouseAlt": "操作用鼠标",
+    "swipeAlt": "手指滑动",
+    "losung": "翻转。思考。再回来。",
+    "start": "开始"
+  },
+
+  "outro": {
+    "title": "每种观点都有另一面。",
+    "description": "但你不一定要认同其中任何一面。",
+    "sides": "也许重要的不是选择立场，",
+    "seen": "而是学会看见不同的立场。",
+    "button": "再看一次",
+    "buttonAlt": "返回箭头"
+  },
+
+  "front": {
+    "title": "什么是观点？",
+    "subline": "换个角度思考"
+  },
+
+  "bottom": {
+    "title": "人类一如既往，想出了一个简单的办法。",
+    "subline": "只要把人分成两类就好。",
+    "pessimists": "悲观主义者",
+    "optimists": "乐观主义者"
+  },
+
+  "back": {
+    "title": "你真的自己选择了立场吗？",
+    "or": "还是……",
+    "conclusion": "立场选择了你？"
+  },
+
+  "top": {
+    "title": "你已经走遍了整个立方体。",
+    "subline": "却依然没有选出",
+    "sublineSecond": "所谓正确的一面。",
+    "outro": "这也没关系。",
+    "finish": "结束\n旅程"
+  },
+
+  "sides": {
+    "left": {
+      "title": "大多数观点，最好永远别说出口。",
+      "arguments": {
+        "people": "人人都忙着过自己的生活。\n没人关心你怎么想。",
+        "dispute": "大多数争论不会带来真相。\n只会产生赢家。",
+        "silence": "有时候，沉默才是\n唯一成熟的观点。"
+      }
+    },
+    "right": {
+      "title": "没有他人的观点，世界就不会改变。",
+      "arguments": {
+        "people": "每一个想法，\n都始于某个人的观点。",
+        "dispute": "如果人人都保持沉默，\n世界至今仍会停滞不前。",
+        "silence": "即使别人不同意，\n你的话也可能让他们思考。"
+      }
+    }
+  },
+
+  "footer": {
+    "title": "也许从来就没有正确的一面。",
+    "links": {
+      "support": "支持不同的视角"
+    },
+    "copyright": "© 2026 OPINION. 也许你仍身处其中。",
+    "coffeeAlt": "OPINION 咖啡杯"
+  }
+}
