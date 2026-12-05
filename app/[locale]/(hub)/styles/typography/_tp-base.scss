@@ -35,3 +35,27 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "M PLUS Rounded 1c",
+    "Hiragino Maru Gothic ProN",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Gowun Dodum",
+    "M PLUS Rounded 1c",
+    "Apple SD Gothic Neo",
+    sans-serif;
+}
+
+:root:lang(zh) {
+  --font-primary:
+    "LXGW WenKai",
+    "M PLUS Rounded 1c",
+    sans-serif;
+}
