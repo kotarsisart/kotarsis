@@ -15,3 +15,39 @@
   --line-height-light: 1;
 }
 
+p, a, span, button, input, textarea,
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+}
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "Manrope Variable",
+    "Inter Variable",
+    "Noto Sans JP Variable",
+    sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Manrope Variable",
+    "Inter Variable",
+    "Noto Sans KR Variable",
+    sans-serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary:
+    "Manrope Variable",
+    "Inter Variable",
+    "Noto Sans SC Variable",
+    sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary:
+    "Manrope Variable",
+    "Inter Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
+}

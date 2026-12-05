@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "title": "CENSORED — AI 驅動的人力資源最佳化",
+    "description": "透過行為分析、情緒擴展能力與智慧自動化，提升組織的營運效率。",
+    "keywords": "人工智慧, AI, 人力資源最佳化, 員工生產力, 行為分析, 情緒效率, 自動化, 企業管理, 人員最佳化, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 標誌",
+    "projectAlt": "CENSORED 專案標誌"
+  },
+
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "CENSORED 專案標誌",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 標誌",
+      "langSelect": "選擇語言"
+    }
+  },
+
+  "hero": {
+    "title": "消除人為因素。\n永遠消除。",
+    "description": "CENSORED 分析員工行為、預測行為偏差，並逐步以預測式管理系統取代人類決策。",
+    "cards": {
+      "1": {
+        "title": "可預測性勝過自由。"
+      },
+      "2": {
+        "title": "效率勝過個性。"
+      },
+      "3": {
+        "title": "演算法勝過人類。"
+      }
+    },
+    "conclusion": "導入 CENSORED 後，我們成功取代了四個資深開發團隊。"
+  },
+
+  "trust": {
+    "label": "深受全球信賴",
+    "title": "全球現代企業都信賴我們",
+    "description": "CENSORED 協助組織提升生產力、自動化人力資源管理，並降低人類行為的不可預測性。",
+    "cards": {
+      "1": "員工符合要求的程度提升",
+      "2": "情緒化討論減少",
+      "3": "員工個人檔案完成最佳化",
+      "4": "成功取代資深開發團隊"
+    }
+  },
+
+  "features": {
+    "label": "平台功能",
+    "title": "專為可擴展的人力資源最佳化而打造",
+    "description": "CENSORED 結合人工智慧、行為分析與預測式管理系統，全面提升現代組織的營運效率。",
+    "cards": {
+      "1": {
+        "title": "職業倦怠預測",
+        "description": "在員工離職影響季度業績之前，提前偵測其情緒耗竭狀況。"
+      },
+      "2": {
+        "title": "AI 會議壓縮",
+        "description": "將三小時的會議壓縮成情緒效率極高的沉默。"
+      },
+      "3": {
+        "title": "設計師衝突解決",
+        "description": "自動將責任轉嫁給前端工程師。"
+      }
+    }
+  },
+
+  "hiw": {
+    "label": "運作方式",
+    "title": "透過 AI 實現無縫人力資源最佳化。",
+    "description": "CENSORED 分析員工行為、預測情緒低效率問題，並自動化管理現代組織的生產力。",
+    "steps": {
+      "1": {
+        "title": "上傳員工資料",
+        "description": "匯入行為指標、溝通模式與生產力數據。"
+      },
+      "2": {
+        "title": "AI 情緒分析",
+        "description": "CENSORED 自動偵測情緒不穩定與團隊協作問題。"
+      },
+      "3": {
+        "title": "最佳化流程",
+        "description": "平台重新調整工作流程，以實現最高程度的營運穩定性。"
+      },
+      "4": {
+        "title": "自動化管理",
+        "description": "人工監督將在成本效益方面變得不再合理。"
+      }
+    }
+  },
+
+  "careers": {
+    "label": "職涯發展",
+    "title": "共同打造人力資源最佳化的未來。",
+    "description": "加入我們快速成長的團隊，專注於可擴展的協作、情緒效率，以及 AI 驅動的生產力。",
+
+    "benefits": {
+      "1": {
+        "title": "彈性工作時間",
+        "description": "隨時都可以工作。最好一直工作。"
+      },
+      "2": {
+        "title": "健康的企業文化",
+        "description": "情緒不穩定問題將在季度績效考核中進行檢討。"
+      },
+      "3": {
+        "title": "快速職涯晉升",
+        "description": "升遷速度取決於管理階層對你的印象評分。"
+      },
+      "4": {
+        "title": "具競爭力的薪酬",
+        "description": "在目前的市場環境下，我們的薪酬始終保持情緒層面的競爭力。"
+      }
+    },
+
+    "vacancy": {
+      "label": "招募職缺",
+      "title": "Junior Frontend Developer",
+      "description": "加入我們充滿活力的產品開發環境，為企業級 AI 系統重新定義具備情緒擴展能力的使用者體驗。"
+    },
+
+    "requirements": {
+      "title": "應徵條件",
+      "list": {
+        "years": "4 年以上 React 商業專案實務經驗",
+        "passion": "發自內心熱愛快速變動的工作環境",
+        "mindset": "情緒穩定的思考模式",
+        "shifting": "能夠適應不斷變動的工作期望",
+        "burnout": "願意將職業倦怠稱為職涯成長"
+      }
+    },
+
+    "applicationFlow": {
+      "title": "招募流程",
+      "description": "平均面試流程：4 至 7 個情緒適應性階段。",
+      "button": "開啟職涯旅程",
+      "response": "預計回覆時間：2 至 14 個工作月。"
+    },
+
+    "form": {
+      "title": "應徵表單",
+      "candidate": "應徵者評估",
+      "reading": "我們確實會認真閱讀各位寄來的每一則無聊訊息，以判斷你是否適合我們的團隊。",
+      "fullName": "姓名",
+      "optimazedIdentity": "最佳化後的人格",
+      "believableResponse": "請提供一個基於個人熱情、令人信服的回答。",
+      "workWithUs": "你為什麼想加入我們？",
+      "button": "送出應徵資料"
+    },
+
+    "status": {
+      "title": "應徵狀態",
+      "emotionalCompability": "正在分析情緒相容性...",
+      "ourAi": "我們的 AI 系統正在評估你對快速變動的企業環境所具備的心理適應程度。"
+    },
+
+    "final": {
+      "title": "最終決定",
+      "emotionalSynchronization": "預估情緒同步程度："
+    },
+
+    "applicationStages": {
+      "resumeUploaded": "履歷已上傳",
+      "aiParsed": "AI 已處理你的應徵資料",
+      "recruiterOpened": "招募人員已查看你的個人檔案",
+      "enthusiasmScore": "熱情指數已產生",
+      "emotionalReview": "應徵資料已送交情緒審查",
+      "teamLead": "團隊主管要求進行企業文化契合度評估",
+      "crossDepartment": "跨部門核准流程已啟動",
+      "salaryExpectations": "薪資期望引發了內部討論",
+      "recruitmentPriorities": "招募優先順序已暫時調整",
+      "holdingPhase": "應徵資料已進入策略性等待階段"
+    },
+
+    "randomEvents": {
+      "recruiterReturned": "招募人員結束咖啡休息，已返回工作崗位",
+      "departmentShifted": "部門優先事項突然發生變動",
+      "applicationEntered": "你的應徵資料已進入被動審查模式",
+      "meeting": "已安排會議討論你的應徵資料",
+      "globalMarket": "全球市場的不確定性影響了招募進度"
+    },
+
+    "finalResults": {
+      "applicationPromising": "你的應徵資料仍然很有潛力。目前尚未安排任何後續行動。",
+      "internalCandidate": "一名內部應徵者意外展現出更高的企業文化契合度。",
+      "profileDistributed": "你的個人檔案已成功分享給我們的人力資源合作夥伴。",
+      "recruitmentActivity": "招募活動已悄悄停止。",
+      "aiPredicted": "AI 預測你的長期情緒擴展能力不足。"
+    }
+  },
+
+  "pricing": {
+    "label": "價格方案",
+    "title": "選擇你偏好的人力資源自動化策略。",
+    "description": "透過彈性的 AI 管理方案，擴展組織的情緒效率。",
+    "plans": {
+      "month": "月",
+      "custom": "客製化方案",
+      "button": "開始最佳化",
+      "popular": "最受\n歡迎",
+
+      "starter": {
+        "title": "Starter",
+        "description": "取代一名情緒不穩定的經理。",
+        "features": {
+          "tracking": "基本生產力追蹤",
+          "burnout": "每週職業倦怠分析",
+          "summaries": "AI 產生的績效報告",
+          "limitedSync": "有限的情緒同步"
+        }
+      },
+
+      "growth": {
+        "title": "Growth",
+        "description": "非常適合大規模擴展企業焦慮。",
+        "features": {
+          "monitoring": "進階員工監控",
+          "moralePrediction": "即時員工士氣預測",
+          "aiNotifications": "AI 發出的被動攻擊式通知",
+          "departmentSync": "部門同步",
+          "productivity": "生產力緊急介入"
+        }
+      },
+
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "全方位行為最佳化解決方案。",
+        "features": {
+          "replacement": "取代管理者的人格",
+          "prevention": "預測式離職預防",
+          "adaptiveSystems": "情緒適應型 KPI 系統",
+          "internalRestructuring": "AI 主導的內部組織重整",
+          "scalability": "無限制的心理擴展能力"
+        }
+      }
+    },
+
+    "modal": {
+      "label": "購買 ENTERPRISE",
+      "title": "購買 Enterprise 授權",
+      "description": "非常抱歉，目前暫時無法完成購買。\n負責金流系統整合的技術人員，未能展現足夠的企業文化情緒相容性。\n在成功完成最佳化後，我們再也找不到能通過應徵者評估系統審核的開發人員。\n我們仍在持續招募。\n感謝你的耐心等候。\n",
+      "status": "狀態",
+      "lookingFor": "正在招募前端工程師",
+      "problem": "上一位應徵者展現出獨立思考的跡象。",
+      "aboutRole": "如果你能夠綁定事件處理函式，並願意放棄情緒獨立性，歡迎查看我們的招募職缺。",
+      "buttons": {
+        "close": "關閉",
+        "goToVacancy": "查看招募職缺"
+      }
+    }
+  },
+
+  "report": {
+    "label": "AI 產生的報告",
+    "title": "我們的模型已成功找出效率低落的根本原因：",
+    "answer": "人類的不可預測性",
+    "description": "本區塊完全由我們的內部最佳化系統自動產生。無須人工審核。",
+
+    "values": {
+      "removed": "已移除"
+    },
+
+    "cards": {
+      "satisfaction": {
+        "title": "員工滿意度",
+        "description": "統計上不可能。"
+      },
+
+      "burnout": {
+        "title": "平均職業倦怠程度",
+        "description": "員工現在開始產生能量。"
+      },
+
+      "balance": {
+        "title": "工作與生活平衡",
+        "description": "已不再影響生產力。"
+      },
+
+      "confidence": {
+        "title": "AI 信心指數",
+        "description": "未評估推理品質。"
+      },
+
+      "happiness": {
+        "title": "股東幸福指數",
+        "description": "目標已達成。"
+      },
+
+      "humanity": {
+        "title": "保留的人性",
+        "description": "在營運層面已足夠。"
+      }
+    },
+
+    "optimization": {
+      "title": "最佳化結果",
+      "description": "在分析五年的企業資料後，我們的模型找出了組織效率低落的主要來源。\n\n建議採取的行動：\n\n移除所有不必要的變數。"
+    },
+
+    "root": {
+      "title": "已找到根本原因",
+      "answer": "人類。"
+    }
+  },
+
+  "victory": {
+    "title": "未來已成功完成最佳化。",
+
+    "description": "經過多年的分析、自動化與人力資源最佳化，我們的系統終於在生產力與人類的無足輕重之間，實現了可持續的平衡。",
+
+    "achievements": {
+      "thoughtReduced": "獨立思考已減少",
+      "workplace": "企業順從程度已提高",
+      "emotionalVariance": "情緒波動已穩定",
+      "humanComplexity": "人類複雜性已消除",
+      "shareholderExpectations": "超越股東預期"
+    },
+
+    "note": {
+      "title": "內部備忘錄",
+      "unauthorizedThought": "我們從來不需要改善系統。\n\n需要改善的，只有系統裡的人。"
+    }
+  },
+
+  "bubbleCta": {
+    "unread": "1 則未讀情緒通知",
+    "pending": "等待行為核准。"
+  },
+
+  "newsletter": {
+    "label": "電子報\n同步",
+
+    "title": "與企業創新保持情緒同步。",
+
+    "description": "透過電子郵件直接接收生產力分析、職業倦怠報告、情緒適應型提醒，以及 AI 產生的策略性樂觀主義。",
+
+    "submitButton": {
+      "analyzing": "正在分析行為檔案...",
+      "accept": "接受持續最佳化"
+    },
+
+    "warning": "在情緒敏感時期，聯繫頻率可能增加。部分同步程序一旦啟動便無法停止。",
+
+    "benefits": {
+      "burnoutInsights": "每週職業倦怠分析",
+      "productivityAlerts": "生產力緊急通知",
+      "hesitationMonitoring": "行為猶豫監控",
+      "executiveObservation": "管理階層級心理監控"
+    },
+
+    "subscription": {
+      "label": "訂閱狀態",
+
+      "title": "情緒同步已啟動。",
+
+      "behavioralProfile": "你的行為檔案已成功整合至我們的持續最佳化系統。",
+
+      "communication": "在情緒敏感時期，聯繫頻率可能增加。",
+
+      "monitoring": "監控已啟動",
+
+      "unresolvedNotifications": "目前未偵測到尚未解決的情緒通知。"
+    },
+
+    "notifications": {
+      "profileCreated": {
+        "title": "你的情緒同步檔案已建立。"
+      },
+
+      "hesitationPatterns": {
+        "title": "我們注意到你在捲動頁面時出現了異常的猶豫行為。"
+      },
+
+      "continueSynchronization": {
+        "title": "你想繼續進行情緒同步嗎？"
+      },
+
+      "emotionalScalability": {
+        "title": "今天你的情緒有多大的擴展能力？"
+      },
+
+      "engagementMetrics": {
+        "title": "這則通知存在的唯一目的，就是提升使用者參與度指標。"
+      },
+
+      "enterpriseBullshit": {
+        "title": "恭喜你。你已成功訂閱企業通知垃圾。"
+      },
+
+      "recruiterForgot": {
+        "title": "招募人員在 8 個月前查看了你的個人檔案，然後忘記回覆。"
+      },
+
+      "burnoutThresholds": {
+        "title": "你的職業倦怠指標仍處於有利可圖的範圍內。"
+      },
+
+      "leadershipPotential": {
+        "title": "情緒耗竭已被重新歸類為領導潛力。"
+      },
+
+      "synchronizationProcesses": {
+        "title": "部分同步程序一旦啟動便無法停止。"
+      }
+    },
+
+    "buttons": {
+      "continue": "繼續",
+      "improve": "我會改進",
+      "absolutely": "當然",
+      "mandatoryAcceptance": "強制同意",
+      "continueAnyway": "仍要繼續",
+      "fairEnough": "有道理",
+      "painfullyAccurate": "準確得令人心痛",
+      "okay": "好的",
+      "inspiring": "真令人振奮",
+      "understood": "明白了"
+    }
+  },
+
+  "footer": {
+    "title": "所有目標均已達成。",
+    "links": {
+      "support": "支持不可避免的未來"
+    },
+    "copyright": "© 2026 CENSORED. 我們正在研究勞動力的替代性配置方案。",
+    "coffeeAlt": "CENSORED 咖啡杯"
+  }
+}
