@@ -1,5 +1,6 @@
 @use 'sass:map';
 @use './variables' as *;
+@forward "functions";
 
 @mixin centered {
   display: flex;

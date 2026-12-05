@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "kotarsis — nơi những suy nghĩ trở nên trong suốt",
+    "description": "Nơi những suy nghĩ trở nên trong suốt như thủy tinh. Hãy bước vào và để ánh sáng xuyên qua bạn — đó là nơi hành trình thanh lọc cảm xúc của bạn bắt đầu.",
+    "keywords": "kotarsis, thanh lọc cảm xúc, trung tâm dự án, thế giới kỹ thuật số, triết học, sự trong suốt, thủy tinh, khai sáng, hành trình sáng tạo, bầu không khí, vũ trụ cá nhân",
+    "siteName": "kotarsis",
+    "imgAlt": "Hình ảnh xem trước của kotarsis"
+  },
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Sáng tạo độc lập như một con đường dẫn đến sự thanh lọc cảm xúc",
+      "line2": "Kiến tạo những thế giới mà chúng ta muốn cùng nhau sống trong đó"
+    },
+    "button": "Tiếp sức cho sự phát triển!"
+  },
+  "projects": {
+    "go": "→ đến trang dự án",
+    "comingSoon": "Sắp ra mắt",
+    "oraculux": {
+      "description": "Muốn một chút phép màu? Muốn biết số phận của mình? Hãy hỏi Oraculux!"
+    },
+    "concentrator": {
+      "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:"
+    },
+    "minimalism": {
+      "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa"
+    },
+    "redacted": {
+      "description": "Lỗi đã được chấp nhận. \nQuyền kiểm soát bị từ chối. \nKhông thể sửa chữa lỗi này."
+    },
+    "redheart": {
+      "description": "1000 lý do để yêu những người tóc đỏ, bởi một lý do thôi chẳng bao giờ là đủ."
+    },
+    "birthday": {
+      "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc."
+    },
+    "censored": {
+      "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán."
+    },
+    "opinion": {
+      "description": "Bạn có chắc đó thực sự là ý kiến của mình?"
+    }
+  },
+  "about": {
+    "title": "Tôi là ai — và vì sao tôi sáng tạo",
+    "subline": "Nhà sáng tạo độc lập • Lập trình viên • Nhà thiết kế",
+    "description": "Tôi là một nhà sáng tạo độc lập, khám phá điểm giao thoa giữa công nghệ, thiết kế và cảm xúc. Công việc của tôi là tạo ra những sản phẩm biết suy nghĩ — và biết cảm nhận.\nThanh lọc cảm xúc là nền tảng của tất cả: khoảnh khắc mà một tác phẩm biến cảm xúc thành sự sáng tỏ. Thông qua nghệ thuật, mã nguồn và trí tò mò, tôi mong muốn kiến tạo những thế giới mà chúng ta muốn cùng nhau sống trong đó.\nMỗi dự án là một phần của hành trình ấy: sự phản chiếu của ý nghĩa, cân bằng và cuộc tìm kiếm điều gì đó chân thực."
+  },
+  "indie": {
+    "title": "Sáng tạo độc lập từ đầu đến cuối",
+    "subline": "Một hệ thống thống nhất — từ ý tưởng đến khi ra mắt",
+    "outro": "Tất cả tạo thành một chỉnh thể liền mạch. Đó là cách tôi hiểu về «sáng tạo độc lập».",
+    "alt": {
+      "chain": "chuỗi liên kết giữa các tầng",
+      "continuum": "biểu tượng của dòng chảy sáng tạo liên tục",
+      "brain": "biểu tượng bộ não",
+      "light": "biểu tượng bóng đèn",
+      "palette": "biểu tượng bảng màu",
+      "pencil": "biểu tượng bút chì",
+      "laptop": "biểu tượng máy tính xách tay",
+      "gear": "biểu tượng bánh răng",
+      "instruments": "biểu tượng công cụ phát triển",
+      "loop": "biểu tượng vòng lặp vô hạn",
+      "world": "biểu tượng thế giới",
+      "dna": "biểu tượng ADN",
+      "hexa": "biểu tượng hình lục giác",
+      "needle": "biểu tượng cây kim"
+    },
+    "layers": {
+      "management": {
+        "title": "Tầng Quản Lý",
+        "description": "Cùng nhau, chúng xác định chúng ta tạo ra điều gì và vì sao.",
+        "elements": [
+          "Tầm nhìn sản phẩm — xác định mục tiêu và phương hướng",
+          "Xây dựng thương hiệu — biến tầm nhìn thành một cảm nhận dễ nhận biết"
+        ]
+      },
+      "design": {
+        "title": "Tầng Thiết Kế",
+        "description": "Cùng nhau, chúng tạo nên sự rõ ràng về cảm xúc và dòng trải nghiệm liền mạch.",
+        "elements": [
+          "Thiết kế đồ họa — định hình diện mạo trực quan",
+          "UI/UX — định hình cảm nhận và sự tương tác"
+        ]
+      },
+      "development": {
+        "title": "Tầng Phát Triển",
+        "description": "Cùng nhau, chúng biến ý tưởng thành điều có thể chạm tới.",
+        "elements": [
+          "Frontend — trải nghiệm được hiện thực hóa bằng mã nguồn",
+          "Backend — logic và cấu trúc",
+          "Fullstack — cầu nối giữa các tầng trực quan và logic"
+        ]
+      },
+      "infrastructure": {
+        "title": "Tầng Hạ Tầng",
+        "description": "Cùng nhau, chúng duy trì và mở rộng những gì đã được tạo ra.",
+        "elements": [
+          "DevOps — những hệ thống biết thở",
+          "i18n — ngôn ngữ của tính phổ quát"
+        ]
+      },
+      "meta": {
+        "title": "Tầng Meta",
+        "description": "Cùng nhau, chúng thể hiện tinh thần của một nhà sáng tạo độc lập.",
+        "elements": [
+          "Quy trình trọn vẹn — từ ý tưởng đến khi ra mắt",
+          "Hệ thống thiết kế — sự hài hòa giữa các thành phần",
+          "Quản lý sản phẩm — đan cài ý nghĩa vào cấu trúc"
+        ]
+      }
+    }
+  },
+  "footer": {
+    "title": "kotarsis — hệ thống sáng tạo độc lập",
+    "philosophy1": "«Không phải một công ty — mà là một mô thức sáng tạo.»",
+    "philosophy2": "∞ Được sáng tạo độc lập · Được chia sẻ tự do",
+    "warm": "Cảm ơn bạn đã trở thành một phần của hành trình này — dù bằng sự quan tâm, ủng hộ hay đơn giản là sự hiện diện.",
+    "support": {
+      "text": "Ủng hộ hoạt động sáng tạo trên Buy Me A Coffee",
+      "alt": "cà phê"
+    },
+    "copyright": "© 2026 kotarsis. Bảo lưu mọi quyền."
+  },
+  "notFound": {
+    "title": "Trang này đã tan vào thủy tinh",
+    "description": "Bạn đã rời khỏi những lối đi quen thuộc của kotarsis. Nhưng vẫn còn vài mảnh vỡ có thể ghép lại.",
+    "home": "Trở về trang chủ",
+    "worlds": "Những thế giới đã biết",
+    "origin": "Không phải mọi con đường đều đã mất.",
+    "quotes": [
+      "Có những trang biến mất trước khi ta kịp mở chúng.",
+      "Thủy tinh ghi nhớ lối đi rõ hơn con người.",
+      "Không phải mọi mất mát đều là dấu chấm hết của hành trình.",
+      "Đôi khi một lỗi chỉ là một lối vào khác.",
+      "Bạn đã tìm thấy khoảng không giữa những thế giới.",
+      "Không phải mọi con đường đều được tạo ra để có người bước qua.",
+      "Ngay cả một trang bị thất lạc cũng để lại hình phản chiếu."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Redheart - 赤毛を愛する1000の理由",
+    "description": "1000の理由。魔女や炎から、毛布にくるまるぬくもりや愛おしい瞬間まで。赤毛の魅力と、なぜ目を離せないのかを綴る、まっすぐな愛のマニフェスト。",
+    "keywords": "赤毛, 赤い髪, 赤毛の人, 1000の理由, マニフェスト, 愛, 希少性, 個性, ぬくもり, 秋, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Redheartのプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "Redheartプロジェクトのロゴ"
+  },
+
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Redheartプロジェクトのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ",
+      "langSelect": "言語を選択"
+    }
+  },
+
+  "hero": {
+    "title": "1000の理由\n赤毛の人を愛する"
+  },
+
+  "reasons": {
+    "hint": "もう十分、心をつかまれたよ。"
+  },
+
+  "footer": {
+    "title": "お互いを愛し合おう。",
+    "links": {
+      "support": "愛を応援する"
+    },
+    "copyright": "© 2026 Redheart. 赤毛への愛を込めて制作しました。",
+    "coffeeAlt": "Redheartのコーヒーカップ"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "OPINION — どんな意見にも別の側面がある",
+    "description": "意見、対立、選択をテーマにしたインタラクティブな哲学プロジェクト。キューブを回し、異なる視点を探り、物事を別の角度から見つめてみよう。",
+    "keywords": "OPINION, 意見, 視点, 哲学, インタラクティブ, 多角的な視点, 悲観主義, 楽観主義, 3Dキューブ, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "OPINIONのプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "OPINIONプロジェクトのロゴ",
+    "langSelect": "言語を選択"
+  },
+
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "OPINIONプロジェクトのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ"
+    }
+  },
+
+  "instruction": {
+    "description": "この作品は、正解を探さずに\n体験するのがおすすめです。",
+    "philosophy": "どんな意見にも別の側面がある。\nそれを見るには、ページを裏返してみよう。",
+    "swipe": "指やマウスで、好きな方向に動かそう。",
+    "keyboard": "パソコンでは矢印キーやWASDでも操作できます。",
+    "keyboardAlt": "WASDキー",
+    "mouseAlt": "操作用マウス",
+    "swipeAlt": "指でスワイプ",
+    "losung": "回して。考えて。また戻って。",
+    "start": "始める"
+  },
+
+  "outro": {
+    "title": "どんな意見にも別の側面がある。",
+    "description": "でも、どちらかを選ぶ必要はない。",
+    "sides": "大切なのは、立場を選ぶことではなく、",
+    "seen": "それぞれの立場を見つめることかもしれない。",
+    "button": "もう一度見る",
+    "buttonAlt": "戻る矢印"
+  },
+
+  "front": {
+    "title": "意見とは何だろう？",
+    "subline": "見方をひっくり返そう"
+  },
+
+  "bottom": {
+    "title": "人類はいつものように、簡単な方法を思いついた。",
+    "subline": "人を二つに分ければいい。",
+    "pessimists": "悲観主義者",
+    "optimists": "楽観主義者"
+  },
+
+  "back": {
+    "title": "本当に自分で立場を選んだ？",
+    "or": "それとも……",
+    "conclusion": "立場に選ばれた？"
+  },
+
+  "top": {
+    "title": "キューブを一周した。",
+    "subline": "それでもまだ",
+    "sublineSecond": "正しい側を選んでいない。",
+    "outro": "それでいい。",
+    "finish": "旅を\n終える"
+  },
+
+  "sides": {
+    "left": {
+      "title": "多くの意見は、口にしないほうがいい。",
+      "arguments": {
+        "people": "誰もが自分のことで精一杯。\n君の考えに興味はない。",
+        "dispute": "多くの議論は真実を生まない。\n勝者を生むだけだ。",
+        "silence": "時には沈黙こそが、\n唯一の大人な意見だ。"
+      }
+    },
+    "right": {
+      "title": "他人の意見がなければ、世界は変わらなかった。",
+      "arguments": {
+        "people": "どんなアイデアも、\n誰かの意見から始まった。",
+        "dispute": "誰もが黙っていたら、\n世界は今も変わらないままだ。",
+        "silence": "反対されても、\n君の言葉が誰かを考えさせるかもしれない。"
+      }
+    }
+  },
+
+  "footer": {
+    "title": "正しい側なんて、なかったのかもしれない。",
+    "links": {
+      "support": "違う視点を応援する"
+    },
+    "copyright": "© 2026 OPINION. 君はまだ、その中にいるのかもしれない。",
+    "coffeeAlt": "OPINIONのコーヒーカップ"
+  }
+}

@@ -1,5 +1,6 @@
 @use '@/styles/system/mixins' as mx;
 @use '@/styles/tokens/spacing' as s;
+@use '../../../styles/tokens/radii' as *;
 @use './tp-denial' as *;
 @use '../tp-headings-home' as h;
 

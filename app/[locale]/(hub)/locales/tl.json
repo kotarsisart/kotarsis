@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "kotarsis — kung saan nagiging malinaw ang mga kaisipan",
+    "description": "Isang lugar kung saan nagiging kasinglinaw ng salamin ang mga kaisipan. Pumasok at hayaang tumagos sa iyo ang liwanag — dito nagsisimula ang iyong katarsis.",
+    "keywords": "kotarsis, katarsis, sentro ng mga proyekto, mga digital na mundo, pilosopiya, kalinawan, salamin, kaliwanagan, malikhaing paglalakbay, atmospera, personal na uniberso",
+    "siteName": "kotarsis",
+    "imgAlt": "Preview na larawan ng kotarsis"
+  },
+  "hero": {
+    "brand": "kotarsis",
+    "ideology": {
+      "line1": "Malayang paglikha bilang landas tungo sa katarsis",
+      "line2": "Paglikha ng mga mundong nais nating panirahan — nang sama-sama"
+    },
+    "button": "Tumulong sa paglago!"
+  },
+  "projects": {
+    "go": "→ pumunta sa pahina",
+    "comingSoon": "Malapit na",
+    "oraculux": {
+      "description": "Gusto mo ba ng kaunting mahika? Nais mo bang malaman ang iyong kapalaran? Tanungin ang Oraculux!"
+    },
+    "concentrator": {
+      "description": "Nahihirapan ka bang magpokus? Alam ko ang solusyon sa problema mo:"
+    },
+    "minimalism": {
+      "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan"
+    },
+    "redacted": {
+      "description": "Tinanggap ang pagkakamali. \nTinanggihan ang kontrol. \nHindi na maaaring itama ang pagkakamaling ito."
+    },
+    "redheart": {
+      "description": "1000 dahilan para mahalin ang mga taong may pulang buhok, dahil hindi kailanman sapat ang isa lamang."
+    },
+    "birthday": {
+      "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali."
+    },
+    "censored": {
+      "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo."
+    },
+    "opinion": {
+      "description": "Sigurado ka bang sarili mo talaga ang opinyong iyan?"
+    }
+  },
+  "about": {
+    "title": "Sino ako — at bakit ako lumilikha",
+    "subline": "Malayang Tagalikha • Developer • Designer",
+    "description": "Isa akong malayang tagalikha na nagsasaliksik sa pagtatagpo ng teknolohiya, disenyo, at damdamin. Ang gawain ko ay lumikha ng mga produktong nakapag-iisip — at nakadarama.\nAng katarsis ang pundasyon nito: ang sandaling ginagawang kalinawan ng isang likha ang damdamin. Sa pamamagitan ng sining, code, at pagkamausisa, hangad kong bumuo ng mga mundong nais nating panirahan — nang sama-sama.\nBawat proyekto ay bahagi ng paglalakbay na ito: isang pagsasalamin ng kahulugan, balanse, at paghahanap sa isang bagay na tunay."
+  },
+  "indie": {
+    "title": "Malayang paglikha mula simula hanggang wakas",
+    "subline": "Isang buo at magkakaugnay na sistema — mula ideya hanggang paglulunsad",
+    "outro": "Ang lahat ng ito ay bumubuo ng isang tuloy-tuloy na kabuuan. Ganito ko nauunawaan ang «malayang paglikha».",
+    "alt": {
+      "chain": "kadenang nag-uugnay sa mga antas",
+      "continuum": "simbolo ng tuloy-tuloy na daloy ng paglikha",
+      "brain": "icon ng utak",
+      "light": "icon ng bombilya",
+      "palette": "icon ng paleta ng kulay",
+      "pencil": "icon ng lapis",
+      "laptop": "icon ng laptop",
+      "gear": "icon ng gear",
+      "instruments": "icon ng mga kagamitan sa development",
+      "loop": "icon ng walang-hanggang loop",
+      "world": "icon ng mundo",
+      "dna": "icon ng DNA",
+      "hexa": "icon ng heksagono",
+      "needle": "icon ng karayom"
+    },
+    "layers": {
+      "management": {
+        "title": "Antas ng Pamamahala",
+        "description": "Sama-sama nilang tinutukoy kung ano ang nililikha natin at kung bakit.",
+        "elements": [
+          "Pananaw sa Produkto — pagtukoy sa layunin at direksiyon",
+          "Branding — pagbibigay sa pananaw ng isang damdaming madaling makilala"
+        ]
+      },
+      "design": {
+        "title": "Antas ng Disenyo",
+        "description": "Sama-sama silang lumilikha ng kalinawan sa damdamin at maayos na daloy ng karanasan.",
+        "elements": [
+          "Graphic Design — paghubog sa biswal na pagkakakilanlan",
+          "UI/UX — paghubog sa pakiramdam at pakikipag-ugnayan"
+        ]
+      },
+      "development": {
+        "title": "Antas ng Development",
+        "description": "Sama-sama nilang ginagawang kongkreto ang isang kaisipan.",
+        "elements": [
+          "Frontend — karanasang binibigyang-buhay sa pamamagitan ng code",
+          "Backend — lohika at estruktura",
+          "Fullstack — tulay sa pagitan ng biswal at lohikal na mga antas"
+        ]
+      },
+      "infrastructure": {
+        "title": "Antas ng Imprastruktura",
+        "description": "Sama-sama nilang pinananatili at pinalalawak ang mga nalikha.",
+        "elements": [
+          "DevOps — mga sistemang humihinga",
+          "i18n — wika ng pagiging unibersal"
+        ]
+      },
+      "meta": {
+        "title": "Meta-Antas",
+        "description": "Sama-sama nilang isinasabuhay ang diwa ng isang malayang tagalikha.",
+        "elements": [
+          "Buong Siklo — mula ideya hanggang paglulunsad",
+          "Mga Sistema ng Disenyo — pagkakaisa ng bawat bahagi",
+          "Pamamahala ng Produkto — paghahabi ng kahulugan sa estruktura"
+        ]
+      }
+    }
+  },
+  "footer": {
+    "title": "kotarsis — sistema ng malayang paglikha",
+    "philosophy1": "«Hindi isang kumpanya — kundi isang huwaran ng paglikha.»",
+    "philosophy2": "∞ Malayang nilikha · Malayang ibinabahagi",
+    "warm": "Salamat sa pagiging bahagi nito — sa iyong interes, suporta, o simpleng presensiya.",
+    "support": {
+      "text": "Suportahan ang paglikha sa Buy Me A Coffee",
+      "alt": "kape"
+    },
+    "copyright": "© 2026 kotarsis. Nakalaan ang lahat ng karapatan."
+  },
+  "notFound": {
+    "title": "Natunaw sa salamin ang pahinang ito",
+    "description": "Lumihis ka na sa mga kilalang landas ng kotarsis. Ngunit may ilang piraso pang maaaring buuing muli.",
+    "home": "Bumalik sa tahanan",
+    "worlds": "Mga Kilalang Mundo",
+    "origin": "Hindi lahat ng landas ay nawala.",
+    "quotes": [
+      "May mga pahinang nawawala bago pa natin mabuksan.",
+      "Mas mahusay tandaan ng salamin ang landas kaysa ng mga tao.",
+      "Hindi lahat ng pagkawala ay nangangahulugan ng pagtatapos ng paglalakbay.",
+      "Minsan, ang isang pagkakamali ay isa lamang ibang pasukan.",
+      "Natagpuan mo ang kawalan sa pagitan ng mga mundo.",
+      "Hindi lahat ng landas ay nilikha upang tahakin.",
+      "Kahit ang isang nawawalang pahina ay nag-iiwan ng repleksiyon."
+    ]
+  }
+}

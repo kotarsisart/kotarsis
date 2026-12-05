@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Redacted — 이 오류는 고칠 수 없다",
+    "description": "통제력을 잃는 경험을 다룬 디지털 체험. 더 세게 누르고, 더 빠르게 클릭하고, 다시 시도해 보세요. Redacted는 시스템 오류 뒤에 숨겨진 혼돈을 탐구합니다.",
+    "keywords": "redacted, 오류, 수용, 부정, 분노, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Redacted 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "Redacted 프로젝트 로고"
+  },
+
+  "entry": {
+    "title": "이런, 문제가 발생했습니다.",
+    "subline": "원래 이렇게 시작될 일이 아니었는데.",
+    "paragraph": "하지만 여기까지 왔으니, 어쩌면 당신이 이 문제를 해결할 수 있을지도 모릅니다.",
+    "button": "계속"
+  },
+
+  "contrast": {
+    "title": "페이지가 이상해 보입니다",
+    "text": "명암 대비를 조정해 보세요",
+    "button": "다음"
+  },
+
+  "focus": {
+    "title": "이런, main 버튼이 사라졌습니다",
+    "subline": "대신할 버튼을 선택하세요",
+    "button": "main"
+  },
+
+  "clarity": {
+    "phrase": "모든 것이 통제되고 있다",
+    "hint": "현실을 붙잡아라",
+    "subHint": "(누르고 있기)"
+  },
+
+  "ship": {
+    "text": "이 정도면 됐어",
+    "cupHintAlt": "목표 위치",
+    "cupMoveAlt": "움직일 수 있는 트로피"
+  },
+
+  "header": {
+    "logo": {
+      "projectAlt": "Redacted 프로젝트 로고",
+      "kotarsisAlt": "kotarsis 로고",
+      "languageIconAlt": "언어 선택"
+    }
+  },
+
+  "hero": {
+    "projectAlt": "Redacted 프로젝트 심볼",
+    "title": "Redacted?",
+    "subline": "예상된 오류.",
+    "button": {
+      "default": "받아들이기",
+      "hover": "받아들일까?",
+      "accepted": "받아들임"
+    },
+    "errors": [
+      "오류는 실패가 아니다",
+      "오류는 정보다",
+      "오류는 하나의 과정이다"
+    ]
+  },
+
+  "denial": {
+    "title": "모든 것이 정상입니다",
+    "checks": [
+      {
+        "id": "system",
+        "title": "시스템 검사",
+        "result": "시스템이 정상적으로 작동합니다"
+      },
+      {
+        "id": "issues",
+        "title": "오류 검사",
+        "result": "심각한 문제가 발견되지 않았습니다"
+      },
+      {
+        "id": "loading",
+        "title": "로딩 검사",
+        "result": "로딩 상태가 안정적입니다"
+      }
+    ],
+    "outro": "모든 검사를 통과했습니다.\n(경고 1개 무시됨)"
+  },
+
+  "anger": {
+    "title": "통제권을 되찾아라",
+    "subline": "전부 고쳐. 방법은 알고 있잖아.",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "지금 당장 고쳐!",
+      "second": "모든 것이 정상이다",
+      "third": "그래서 달라지는 게 뭔데?",
+      "fourth": "이건 해결이 아니야.\n그저 분노일 뿐."
+    }
+  },
+
+  "bargaining": {
+    "title": "거의 다 됐어",
+    "subline": "더 안전한 방법이 있다면?",
+    "select": "도움이 될 만한 항목을 선택하세요.",
+    "press": "뭔가 달라질 거라고 생각한다면 apply를 누르세요.",
+    "button": "apply changes",
+    "loading": "선택한 옵션 적용 중…",
+    "processing": "처리 중…",
+    "options": {
+      "enableFallback": "대체 기능 활성화",
+      "reduceLoad": "부하 줄이기",
+      "safeMode": "안전 모드",
+      "retryGently": "조심스럽게 재시도"
+    },
+    "altCheck": "선택 상태 표시기"
+  },
+
+  "overflow": {
+    "title": [
+      "우리는 언제나",
+      "모든 걸 통제해야만 할까?"
+    ],
+    "square": "우리는 완벽해지려고 너무 애쓴다.",
+    "triangle": [
+      "우리는",
+      "불편함을",
+      "견디면서도",
+      "스스로를",
+      "억지로 줄인다",
+      "˚"
+    ],
+    "triangleAlt": "삼각형",
+    "circle": [
+      "가끔은 그냥",
+      "그 선을 넘어도 되지 않을까?"
+    ]
+  },
+
+  "depression": {
+    "title": "응답 없음",
+    "text1": "응답 없음",
+    "text2": "기다릴 필요 없어",
+    "text3": "여전히 똑같아",
+    "text4": "아무것도 달라지지 않아",
+    "text5": "아무 의미 없어",
+    "text6": "차이가 없어",
+    "text7": "어디에도 닿지 않아",
+    "text8": "달라지는 건 없어",
+    "text9": "효과 없음",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+
+  "acceptance": {
+    "title": "여전히 작동하고 있다",
+    "factsLeft": [
+      "이대로도 괜찮아",
+      "여전히 작동해"
+    ],
+    "factsRight": [
+      "일부 오류는 여전히 남아 있다",
+      "추가 조치는 필요하지 않다"
+    ],
+    "note": [
+      "이 프로젝트는 여러 번 망가졌다.",
+      "계획했던 대로 작동하지 않았다.",
+      "바로 거기에 의미가 있었다."
+    ],
+    "conclusion": {
+      "crossed": "고친다는 건 없애는 게 아니다.",
+      "underline": "고친다는 건 받아들이고 통합하는 것이다."
+    },
+    "restart": "언제든 처음으로 돌아갈 수 있다. 영원히 확정된 것은 없다"
+  },
+
+  "footer": {
+    "title": "보고서 종료.",
+    "links": {
+      "support": "불완전함을 응원하기"
+    },
+    "copyright": "© 2026 Redacted. 오류를 중심으로 만들어졌습니다.",
+    "coffeeAlt": "Redacted 커피잔"
+  }
+}

@@ -85,19 +85,16 @@
     "title": "Почему стоит выбрать Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "без зарядки",
         "title": "Работает без подзарядки",
         "description": "Питается чистым намерением. Подзаряжается взглядами коллег."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "без инструкций",
         "title": "Не требует инструкций",
         "description": "Просто поставьте рядом. Он уже всё знает. Возможно, даже вас."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "дружелюбен к кофе и котам",
         "title": "Дружелюбен к кофе и котам",
         "description": "Не мешает вашему утреннему ритуалу и идеально сочетается с мурлыканьем."

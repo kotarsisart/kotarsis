@@ -1,3 +1,7 @@
+import {
+  getLocaleDirection,
+  getLocaleScript,
+} from "@/data/locales";
 
 export default async function LocaleLayout({
   children,
@@ -9,7 +13,11 @@ export default async function LocaleLayout({
   const { locale } = await params;
 
   return (
-    <html lang={locale}>
+    <html
+      lang={locale}
+      dir={getLocaleDirection(locale)}
+      data-script={getLocaleScript(locale)}
+    >
       <body>{children}</body>
     </html>
   );

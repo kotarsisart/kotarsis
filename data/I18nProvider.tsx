@@ -7,97 +7,42 @@ import {
   type ReactNode,
 } from "react";
 
-/*
-|--------------------------------------------------------------------------
-| Context Contract
-|--------------------------------------------------------------------------
-|
-| locale     → current language
-| t()        → translation resolver
-|
-*/
+import type { Locale } from "./locales";
 
-
-export type Messages = Record<Locale, Record<string, unknown>>;
-
-export type Locale = string;
+export type Messages = Partial<
+  Record<Locale, Record<string, unknown>>
+>;
 
 interface I18nContextType {
-  locale: string;
-
+  locale: Locale;
   t: <T = string>(path: string) => T;
 }
 
-const I18nContext = createContext<I18nContextType | null>(null);
+const I18nContext = createContext<I18nContextType | null>(
+  null,
+);
 
-/*
-|--------------------------------------------------------------------------
-| Provider
-|--------------------------------------------------------------------------
-|
-| Next.js provides locale through route:
-|
-| /en
-| /ru
-| /pl
-|
-| We no longer read:
-|
-| window.location
-| localStorage (for initialization)
-| history.pushState
-|
-| Routing is handled by Next Router.
-|
-*/
+interface I18nProviderProps {
+  children: ReactNode;
+  initialLocale: Locale;
+  messages: Messages;
+}
 
 export function I18nProvider({
   children,
-  initialLocale = "en",
+  initialLocale,
   messages,
-}: {
-  children: ReactNode;
-  initialLocale?: string;
-  messages: Messages;
-}) {
-
-  /*
-  |--------------------------------------------------------------------------
-  | Locale Side Effects
-  |--------------------------------------------------------------------------
-  |
-  | Sync locale with:
-  |
-  | - document.documentElement.lang
-  | - localStorage cache
-  |
-  | URL remains the source of truth.
-  |
-  */
-
+}: I18nProviderProps) {
+  // The URL determines the active locale.
+  // The cookie remembers it for future visits.
   useEffect(() => {
     document.documentElement.lang = initialLocale;
 
     document.cookie =
-      `lang=${initialLocale}; Path=/; Max-Age=31536000`;
+      `lang=${initialLocale}; Path=/; Max-Age=31536000; SameSite=Lax`;
   }, [initialLocale]);
 
-  /*
-  |--------------------------------------------------------------------------
-  | Translation Resolver
-  |--------------------------------------------------------------------------
-  |
-  | Example:
-  |
-  | t("hero.title")
-  |
-  | Resolves:
-  |
-  | messages[initialLocale].hero.title
-  |
-  */
-
-  const t = <T = string>(path: string): T => {
+  function t<T = string>(path: string): T {
     const segments = path.split(".");
 
     let result: unknown = messages[initialLocale];
@@ -111,48 +56,41 @@ export function I18nProvider({
         break;
       }
 
-      result = (result as Record<string, unknown>)[key];
+      result = (
+        result as Record<string, unknown>
+      )[key];
     }
 
     if (result == null) {
       console.warn(
-        `[i18n] Missing translation: ${path} (${initialLocale})`
+        `[i18n] Missing translation: ${path} (${initialLocale})`,
       );
 
       return path as T;
     }
 
     return result as T;
-  };
-
-  const value = {
-    locale: initialLocale,
-    t,
-  };
+  }
 
   return (
-    <I18nContext.Provider value={value}>
+    <I18nContext.Provider
+      value={{
+        locale: initialLocale,
+        t,
+      }}
+    >
       {children}
     </I18nContext.Provider>
   );
 }
 
-/*
-|--------------------------------------------------------------------------
-| Hook
-|--------------------------------------------------------------------------
-|
-| Provides access to:
-|
-| const { locale, t } = useI18n();
-|
-*/
-
 export function useI18n() {
   const context = useContext(I18nContext);
 
   if (!context) {
-    throw new Error("useI18n must be inside <I18nProvider>");
+    throw new Error(
+      "useI18n must be used within I18nProvider",
+    );
   }
 
   return context;

@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "title": "CENSORED — AI 驱动的人力资源优化",
+    "description": "通过行为分析、情绪可扩展性和智能自动化，提高组织的运营效率。",
+    "keywords": "人工智能, AI, 人力资源优化, 员工生产力, 行为分析, 情绪效率, 自动化, 企业管理, 人员优化, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 标志",
+    "projectAlt": "CENSORED 项目标志"
+  },
+
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "CENSORED 项目标志",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 标志",
+      "langSelect": "选择语言"
+    }
+  },
+
+  "hero": {
+    "title": "消除人为因素。\n永远消除。",
+    "description": "CENSORED 分析员工行为，预测行为偏差，并逐步以预测式管理系统取代人类决策。",
+    "cards": {
+      "1": {
+        "title": "可预测性胜过自由。"
+      },
+      "2": {
+        "title": "效率胜过个性。"
+      },
+      "3": {
+        "title": "算法胜过人类。"
+      }
+    },
+    "conclusion": "部署 CENSORED 后，我们成功取代了四支资深开发团队。"
+  },
+
+  "trust": {
+    "label": "深受全球信赖",
+    "title": "全球现代企业都信赖我们",
+    "description": "CENSORED 帮助组织提高生产力、实现人力资源管理自动化，并减少人类行为的不可预测性。",
+    "cards": {
+      "1": "员工要求符合率提升",
+      "2": "情绪化讨论减少",
+      "3": "员工档案得到优化",
+      "4": "成功取代资深开发团队"
+    }
+  },
+
+  "features": {
+    "label": "平台功能",
+    "title": "专为可扩展的人力资源优化而打造",
+    "description": "CENSORED 将人工智能、行为分析与预测式管理系统相结合，全面提升现代组织的运营效率。",
+    "cards": {
+      "1": {
+        "title": "职业倦怠预测",
+        "description": "在员工离职影响季度业绩之前，提前识别其情绪耗竭状况。"
+      },
+      "2": {
+        "title": "AI 会议压缩",
+        "description": "将三小时的会议压缩为情绪效率极高的沉默。"
+      },
+      "3": {
+        "title": "设计师冲突解决",
+        "description": "自动将责任转移给前端开发人员。"
+      }
+    }
+  },
+
+  "hiw": {
+    "label": "运作方式",
+    "title": "通过 AI 实现无缝人力资源优化。",
+    "description": "CENSORED 分析员工行为，预测情绪低效问题，并自动管理现代组织的生产力。",
+    "steps": {
+      "1": {
+        "title": "上传员工数据",
+        "description": "导入行为指标、沟通模式和生产力数据。"
+      },
+      "2": {
+        "title": "AI 情绪分析",
+        "description": "CENSORED 自动识别情绪不稳定和团队协作问题。"
+      },
+      "3": {
+        "title": "优化流水线",
+        "description": "平台重新构建工作流程，以实现最高程度的运营稳定性。"
+      },
+      "4": {
+        "title": "自动化管理",
+        "description": "人工监督将在经济上变得不再划算。"
+      }
+    }
+  },
+
+  "careers": {
+    "label": "职业发展",
+    "title": "共同打造人力资源优化的未来。",
+    "description": "加入我们快速成长的团队，专注于可扩展协作、情绪效率以及 AI 驱动的生产力。",
+
+    "benefits": {
+      "1": {
+        "title": "灵活的工作时间",
+        "description": "随时都可以工作。最好一直工作。"
+      },
+      "2": {
+        "title": "健康的企业文化",
+        "description": "情绪不稳定问题将在季度绩效评估中进行审查。"
+      },
+      "3": {
+        "title": "快速职业晋升",
+        "description": "晋升速度取决于管理层对你的印象评分。"
+      },
+      "4": {
+        "title": "具有竞争力的薪酬",
+        "description": "在当前市场环境下，我们的薪酬始终保持着情绪层面的竞争力。"
+      }
+    },
+
+    "vacancy": {
+      "label": "招聘职位",
+      "title": "Junior Frontend Developer",
+      "description": "加入我们充满活力的产品开发环境，为企业级 AI 系统重新定义具有情绪可扩展性的用户体验。"
+    },
+
+    "requirements": {
+      "title": "任职要求",
+      "list": {
+        "years": "4 年以上 React 商业项目经验",
+        "passion": "发自内心地热爱快速变化的工作环境",
+        "mindset": "情绪稳定的思维方式",
+        "shifting": "能够适应不断变化的工作期望",
+        "burnout": "愿意将职业倦怠称为职业成长"
+      }
+    },
+
+    "applicationFlow": {
+      "title": "招聘流程",
+      "description": "平均面试流程：4 至 7 个情绪适应性阶段。",
+      "button": "开启职业旅程",
+      "response": "预计回复时间：2 至 14 个工作月。"
+    },
+
+    "form": {
+      "title": "申请表",
+      "candidate": "候选人评估",
+      "reading": "我们确实会认真阅读你们发来的每一条无聊消息，以判断你是否适合我们的团队。",
+      "fullName": "姓名",
+      "optimazedIdentity": "优化后的人格",
+      "believableResponse": "请提供一个基于你个人热情、令人信服的回答。",
+      "workWithUs": "你为什么想加入我们？",
+      "button": "提交申请"
+    },
+
+    "status": {
+      "title": "申请状态",
+      "emotionalCompability": "正在分析情绪兼容性...",
+      "ourAi": "我们的 AI 系统正在评估你在快速变化的企业环境中的心理适应程度。"
+    },
+
+    "final": {
+      "title": "最终决定",
+      "emotionalSynchronization": "预计情绪同步水平："
+    },
+
+    "applicationStages": {
+      "resumeUploaded": "简历已上传",
+      "aiParsed": "AI 已处理你的申请",
+      "recruiterOpened": "招聘人员已查看你的个人资料",
+      "enthusiasmScore": "热情指数已生成",
+      "emotionalReview": "申请已提交至情绪审核阶段",
+      "teamLead": "团队负责人要求进行企业文化契合度评估",
+      "crossDepartment": "跨部门审批流程已启动",
+      "salaryExpectations": "薪资期望引发了内部讨论",
+      "recruitmentPriorities": "招聘优先级已暂时调整",
+      "holdingPhase": "申请已进入战略性等待阶段"
+    },
+
+    "randomEvents": {
+      "recruiterReturned": "招聘人员结束咖啡休息，已返回岗位",
+      "departmentShifted": "部门优先事项突然发生变化",
+      "applicationEntered": "你的申请已进入被动审核模式",
+      "meeting": "已安排会议讨论你的申请",
+      "globalMarket": "全球市场的不确定性影响了招聘进度"
+    },
+
+    "finalResults": {
+      "applicationPromising": "你的申请仍然很有前景。目前尚未安排任何后续行动。",
+      "internalCandidate": "一名内部候选人意外展现出更高的企业文化契合度。",
+      "profileDistributed": "你的个人资料已成功分享给我们的人力资源合作伙伴。",
+      "recruitmentActivity": "招聘活动已悄然停止。",
+      "aiPredicted": "AI 预测你的长期情绪可扩展性不足。"
+    }
+  },
+
+  "pricing": {
+    "label": "价格方案",
+    "title": "选择你偏好的人力资源自动化策略。",
+    "description": "通过灵活的 AI 管理方案，扩展组织的情绪效率。",
+    "plans": {
+      "month": "月",
+      "custom": "定制方案",
+      "button": "开始优化",
+      "popular": "最受\n欢迎",
+
+      "starter": {
+        "title": "Starter",
+        "description": "替换一名情绪不稳定的经理。",
+        "features": {
+          "tracking": "基础生产力追踪",
+          "burnout": "每周职业倦怠分析",
+          "summaries": "AI 生成的绩效报告",
+          "limitedSync": "有限的情绪同步"
+        }
+      },
+
+      "growth": {
+        "title": "Growth",
+        "description": "非常适合大规模扩展企业焦虑。",
+        "features": {
+          "monitoring": "高级员工监控",
+          "moralePrediction": "实时员工士气预测",
+          "aiNotifications": "AI 发出的被动攻击式通知",
+          "departmentSync": "部门同步",
+          "productivity": "生产力紧急干预"
+        }
+      },
+
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "全方位行为优化解决方案。",
+        "features": {
+          "replacement": "替换管理者的人格",
+          "prevention": "预测式离职预防",
+          "adaptiveSystems": "情绪自适应 KPI 系统",
+          "internalRestructuring": "AI 主导的内部重组",
+          "scalability": "无限的心理可扩展性"
+        }
+      }
+    },
+
+    "modal": {
+      "label": "购买 ENTERPRISE",
+      "title": "购买 Enterprise 许可证",
+      "description": "非常抱歉，目前暂时无法完成购买。\n负责支付系统集成的技术人员未能表现出足够的企业文化情绪兼容性。\n在成功完成优化后，我们再也找不到能够通过候选人评估系统审核的开发人员。\n我们仍在继续招聘。\n感谢你的耐心等待。\n",
+      "status": "状态",
+      "lookingFor": "正在招聘前端开发人员",
+      "problem": "上一位候选人表现出了独立思考的迹象。",
+      "aboutRole": "如果你能够绑定事件处理程序，并愿意放弃情绪独立性，请查看我们的招聘职位。",
+      "buttons": {
+        "close": "关闭",
+        "goToVacancy": "查看招聘职位"
+      }
+    }
+  },
+
+  "report": {
+    "label": "AI 生成报告",
+    "title": "我们的模型已成功确定效率低下的根本原因：",
+    "answer": "人类的不可预测性",
+    "description": "本部分完全由我们的内部优化系统自动生成。无需人工审核。",
+
+    "values": {
+      "removed": "已移除"
+    },
+
+    "cards": {
+      "satisfaction": {
+        "title": "员工满意度",
+        "description": "统计学上不可能。"
+      },
+
+      "burnout": {
+        "title": "平均职业倦怠水平",
+        "description": "员工现在开始产生能量。"
+      },
+
+      "balance": {
+        "title": "工作与生活平衡",
+        "description": "已不再影响生产力。"
+      },
+
+      "confidence": {
+        "title": "AI 置信度",
+        "description": "未评估推理质量。"
+      },
+
+      "happiness": {
+        "title": "股东幸福指数",
+        "description": "目标已达成。"
+      },
+
+      "humanity": {
+        "title": "保留的人性",
+        "description": "在运营层面已足够。"
+      }
+    },
+
+    "optimization": {
+      "title": "优化结果",
+      "description": "在分析了五年的企业数据后，我们的模型确定了组织效率低下的主要来源。\n\n建议采取的行动：\n\n移除所有不必要的变量。"
+    },
+
+    "root": {
+      "title": "已找到根本原因",
+      "answer": "人类。"
+    }
+  },
+
+  "victory": {
+    "title": "未来已成功完成优化。",
+
+    "description": "经过多年的分析、自动化与人力资源优化，我们的系统终于在生产力与人类的无足轻重之间实现了可持续的平衡。",
+
+    "achievements": {
+      "thoughtReduced": "独立思考已减少",
+      "workplace": "企业服从程度已提高",
+      "emotionalVariance": "情绪波动已稳定",
+      "humanComplexity": "人类复杂性已消除",
+      "shareholderExpectations": "超额完成股东预期"
+    },
+
+    "note": {
+      "title": "内部备忘录",
+      "unauthorizedThought": "我们从来不需要改进系统。\n\n需要改进的，只有系统里的人。"
+    }
+  },
+
+  "bubbleCta": {
+    "unread": "1 条未读情绪通知",
+    "pending": "等待行为审批。"
+  },
+
+  "newsletter": {
+    "label": "邮件订阅\n同步",
+
+    "title": "与企业创新保持情绪同步。",
+
+    "description": "通过电子邮件直接接收生产力分析、职业倦怠报告、情绪自适应提醒，以及 AI 生成的战略性乐观主义。",
+
+    "submitButton": {
+      "analyzing": "正在分析行为档案...",
+      "accept": "接受持续优化"
+    },
+
+    "warning": "在情绪敏感时期，沟通频率可能增加。部分同步流程一旦启动便无法停止。",
+
+    "benefits": {
+      "burnoutInsights": "每周职业倦怠分析",
+      "productivityAlerts": "生产力紧急通知",
+      "hesitationMonitoring": "行为犹豫监控",
+      "executiveObservation": "管理层级心理监视"
+    },
+
+    "subscription": {
+      "label": "订阅状态",
+
+      "title": "情绪同步已启动。",
+
+      "behavioralProfile": "你的行为档案已成功整合至我们的持续优化系统。",
+
+      "communication": "在情绪敏感时期，沟通频率可能增加。",
+
+      "monitoring": "监控已启动",
+
+      "unresolvedNotifications": "目前未检测到尚未解决的情绪通知。"
+    },
+
+    "notifications": {
+      "profileCreated": {
+        "title": "你的情绪同步档案已创建。"
+      },
+
+      "hesitationPatterns": {
+        "title": "我们注意到你在滚动页面时出现了异常的犹豫行为。"
+      },
+
+      "continueSynchronization": {
+        "title": "你想继续进行情绪同步吗？"
+      },
+
+      "emotionalScalability": {
+        "title": "今天你的情绪有多大的可扩展性？"
+      },
+
+      "engagementMetrics": {
+        "title": "这条通知存在的唯一目的，就是提高用户参与度指标。"
+      },
+
+      "enterpriseBullshit": {
+        "title": "恭喜你。你已成功订阅企业通知垃圾。"
+      },
+
+      "recruiterForgot": {
+        "title": "招聘人员在 8 个月前查看了你的资料，然后忘记回复。"
+      },
+
+      "burnoutThresholds": {
+        "title": "你的职业倦怠指标仍处于有利可图的范围内。"
+      },
+
+      "leadershipPotential": {
+        "title": "情绪耗竭已被重新归类为领导潜力。"
+      },
+
+      "synchronizationProcesses": {
+        "title": "部分同步流程一旦启动便无法停止。"
+      }
+    },
+
+    "buttons": {
+      "continue": "继续",
+      "improve": "我会改进",
+      "absolutely": "当然",
+      "mandatoryAcceptance": "强制同意",
+      "continueAnyway": "仍要继续",
+      "fairEnough": "有道理",
+      "painfullyAccurate": "准确得令人心痛",
+      "okay": "好的",
+      "inspiring": "真令人振奋",
+      "understood": "明白了"
+    }
+  },
+
+  "footer": {
+    "title": "所有目标均已达成。",
+    "links": {
+      "support": "支持不可避免的未来"
+    },
+    "copyright": "© 2026 CENSORED. 我们正在研究劳动力的替代性配置方案。",
+    "coffeeAlt": "CENSORED 咖啡杯"
+  }
+}

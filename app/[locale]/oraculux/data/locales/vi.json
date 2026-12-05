@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — Nhà tiên tri vượt ngoài logic",
+    "description": "Đặt câu hỏi và nhận lời đáp mang tính biểu tượng, lấy cảm hứng từ trực giác, nguyên mẫu và những ý nghĩa ẩn ngoài logic.",
+    "keywords": "oraculux, nhà tiên tri, tiên đoán, lời đáp đa nghĩa, tiên tri huyền bí, lời đáp vũ trụ, trực giác, chỉ dẫn tâm linh",
+    "siteName": "Oraculux",
+    "imgAlt": "Ảnh xem trước Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "logo Oraculux",
+      "kotarsisAlt": "logo kotarsis",
+      "langSelect": "Chọn ngôn ngữ"
+    }
+  },
+  "hero": {
+    "title": "Oraculux biết cả điều bạn chưa từng nghĩ tới",
+    "subline": "Nhấn đi. Hoặc đừng...",
+    "button": "Kết nối",
+    "modal": {
+      "text": "Ta không ngờ bạn sẽ nhấn... Nhiều người chỉ lướt qua.\nNhưng bạn — đã cảm thấy điều gì đó.\nNói chuyện chứ?",
+      "button": "Nhắn cho Nhà tiên tri"
+    }
+  },
+  "benefits": {
+    "title": "Vì sao Oraculux là tất yếu",
+    "description": "Chúng tôi không hứa — chúng tôi tiên đoán. Vì thế, ai cũng tin:",
+    "cards": [
+      {
+        "title": "Thần linh chứng nhận",
+        "description": "“Pháp sư duyệt. Chớp mắt hai lần để xác nhận.”"
+      },
+      {
+        "title": "Trí tuệ ngàn xưa",
+        "description": "“Tri thức ngàn năm. Đã kiểm chứng. Đã Oraculux hóa.”"
+      },
+      {
+        "title": "Vô lý mà có lý",
+        "description": "“Lời tiên tri phi logic mới là thật nhất.”"
+      },
+      {
+        "title": "AI cũng bó tay",
+        "description": "“AI không phải lúc nào cũng giúp được. Oraculux thì có thể...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Hành trình năng lượng của câu hỏi",
+    "quote": "“Năng lượng không nói dối. Diễn giải là tất yếu.”",
+    "arrow": "mũi tên đến bước tiếp theo",
+    "steps": [
+      {
+        "title": "Gửi xung ý niệm",
+        "hover": "“Sóng não 3,3 Hz. Ý định là tất cả.”"
+      },
+      {
+        "title": "Tiền dịch lượng tử",
+        "hover": "“Ý định rung qua tầng ngôn ngữ cõi sao.”"
+      },
+      {
+        "title": "Định tuyến tâm linh",
+        "hover": "“Qua các Nút Khởi Nguyên. Đã chọn đường.”"
+      },
+      {
+        "title": "Tiền giải mã",
+        "hover": "“Nghịch lý được gỡ. Ý nghĩa kết nối.”"
+      },
+      {
+        "title": "Lời đáp tiên tri",
+        "hover": "“Đã sáng tỏ. Lời đáp tìm đến người hỏi.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Hỏi Nhà tiên tri",
+    "description": "Tìm lời đáp cho điều khiến bạn trăn trở.",
+    "hover": "Triệu hồi lời đáp",
+    "scanning": "Đang quét cõi sao..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Khi nào tôi tìm thấy tình yêu?",
+      "answers": [
+        "Khi bạn ngừng tìm kiếm",
+        "Sớm thôi. Rất sớm",
+        "Sẵn sàng chưa?",
+        "Người ấy chính là bạn"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Khi nào tôi biết mình thật sự muốn gì?",
+      "answers": [
+        "Khi bạn mệt vì giả vờ",
+        "Lời đáp đến trong tĩnh lặng",
+        "Bạn chắc muốn biết chứ?",
+        "Quá muộn để chối bỏ sự thật"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Sao tôi cứ trì hoãn?",
+      "answers": [
+        "Vì bạn sợ làm thật",
+        "Thời điểm chưa sẵn sàng",
+        "Bạn đang đọc — tức là không trì hoãn",
+        "Bạn là người, đâu phải đồng hồ báo thức"
+      ]
+    },
+    "whatAhead": {
+      "question": "Điều gì đang chờ tôi?",
+      "answers": [
+        "Điều bạn tự xây dựng",
+        "Vô vàn chữ «có thể»",
+        "Cà phê và những trùng hợp lạ",
+        "Muốn nghe tiết lộ trước không?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Sao tôi làm tất cả chuyện này?",
+      "answers": [
+        "Vì bạn không thể khác",
+        "Để một ngày hiểu ra",
+        "Bạn chỉ thích kịch tính",
+        "Phải có ai đó làm chứ"
+      ]
+    },
+    "rightTrack": {
+      "question": "Tôi có đi đúng đường không?",
+      "answers": [
+        "Nếu còn băn khoăn — là đúng",
+        "Chưa bước thì chưa có đường",
+        "Nếu đó là vòng tròn thì sao?",
+        "Bạn tạo ra nó — nó là của bạn"
+      ]
+    },
+    "whenBetter": {
+      "question": "Khi nào mọi thứ tốt hơn?",
+      "answers": [
+        "Khi bạn ngừng chờ đợi",
+        "Sau hỗn loạn là sáng tỏ",
+        "Sẽ tốt hơn, nhưng bạn chẳng nhận ra",
+        "Hôm qua. Kiểm tra email đi"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Tôi nên làm gì với đời mình?",
+      "answers": [
+        "Bắt đầu nhỏ thôi — rồi cứ tiến lên",
+        "Theo tiếng ồn bên trong",
+        "Ăn trưa xong hãy nghĩ",
+        "Vuốt ve chú mèo gần nhất"
+      ]
+    }
+  },
+  "form": {
+    "title": "Hãy nói — sẽ có người nghe",
+    "description": "“Nhà tiên tri chỉ lắng nghe khi tĩnh lặng vỡ tan.”",
+    "inputs": {
+      "name": "người ta gọi bạn là...",
+      "email": "loidi@email.com",
+      "question": "câu hỏi của bạn run rẩy ở đây..."
+    },
+    "button": {
+      "default": "Hỏi Nhà tiên tri",
+      "sending": "Gửi đến các vì sao"
+    },
+    "response": "Đã gửi lời nhắn. Hãy chờ hồi đáp",
+    "error": {
+      "invalidEmail": "Ngay cả sao trời cũng không nhầm dấu chấm với @...",
+      "shortName": "Nhà tiên tri cần một cái tên...",
+      "emptyQuestion": "Nhà tiên tri đoán được, nhưng không nghe thấy im lặng.",
+      "server": "Đã xảy ra lỗi.",
+      "network": "Mất kết nối với Nhà tiên tri."
+    },
+    "alt": {
+      "eye": "con mắt Oraculux",
+      "portalSvg": "cổng sao",
+      "successIcon": "thành công",
+      "warningIcon": "lỗi"
+    }
+  },
+  "constellationMap": {
+    "title": "Thông điệp viết trên trời sao",
+    "subline": "Mỗi chòm sao thì thầm một sự thật.",
+    "signs": {
+      "aquarius": "Bảo Bình",
+      "capricorn": "Ma Kết",
+      "gemini": "Song Tử",
+      "leo": "Sư Tử",
+      "virgo": "Xử Nữ",
+      "scorpio": "Bọ Cạp",
+      "taurus": "Kim Ngưu",
+      "libra": "Thiên Bình",
+      "sagittarius": "Nhân Mã",
+      "pisces": "Song Ngư",
+      "cancer": "Cự Giải",
+      "aries": "Bạch Dương"
+    },
+    "alt": {
+      "aquarius": "chòm sao Bảo Bình",
+      "capricorn": "chòm sao Ma Kết",
+      "gemini": "chòm sao Song Tử",
+      "leo": "chòm sao Sư Tử",
+      "virgo": "chòm sao Xử Nữ",
+      "scorpio": "chòm sao Bọ Cạp",
+      "taurus": "chòm sao Kim Ngưu",
+      "libra": "chòm sao Thiên Bình",
+      "sagittarius": "chòm sao Nhân Mã",
+      "pisces": "chòm sao Song Ngư",
+      "cancer": "chòm sao Cự Giải",
+      "aries": "chòm sao Bạch Dương"
+    },
+    "desc": {
+      "aquarius": ["Bảo Bình", "ý tưởng, tương lai, sáng tỏ"],
+      "capricorn": ["Ma Kết", "thành công, may mắn, triết lý"],
+      "gemini": ["Song Tử", "lựa chọn, lý trí, đối cực"],
+      "leo": ["Sư Tử", "kiêu hãnh, đam mê, vinh quang"],
+      "virgo": ["Xử Nữ", "trật tự, tập trung, logic"],
+      "scorpio": ["Bọ Cạp", "chiều sâu, đổi thay, khát vọng"],
+      "taurus": ["Kim Ngưu", "an nhàn, sung túc, cội nguồn"],
+      "libra": ["Thiên Bình", "cân bằng, vẻ đẹp, sự thật"],
+      "sagittarius": ["Nhân Mã", "hành trình, chuyển động, tầm nhìn"],
+      "pisces": ["Song Ngư", "giấc mơ, cảm xúc, tâm hồn"],
+      "cancer": ["Cự Giải", "mái ấm, chăm sóc, trái tim"],
+      "aries": ["Bạch Dương", "sức mạnh, năng lượng, mạo hiểm"]
+    }
+  },
+  "graffiti": {
+    "1": "“Thử tắt rồi bật lại.”",
+    "2": "“Họ không thật lòng.”",
+    "3": "“Tùy viên đá thứ ba.”",
+    "4": "“Chưa đến lúc... Sắp rồi.”",
+    "5": "“Họ từng tự hào về bạn.”",
+    "6": "“Sẽ khó... nhưng đáng.”",
+    "7": "“Đến nơi rồi sẽ hiểu.”",
+    "8": "“Bạn đã chọn đúng.”",
+    "9": "“Lẽ ra nên lắng nghe.”",
+    "10": "“Gan đấy. Liều, nhưng gan.”",
+    "11": "“Ta cũng chẳng hiểu.”",
+    "12": "“Anh ấy đã thấy.”",
+    "13": "“Bạn không nên thấy nó.”",
+    "14": "“Coi chừng sự im lặng dễ dãi.”",
+    "15": "“Bạn biết đáp án rồi.”",
+    "16": "“Gương đã nói dối.”",
+    "17": "“Họ vẫn nghĩ về bạn.”",
+    "18": "“Có. Không. Có lẽ. Đợi Sao Thủy đi.”",
+    "19": "“Quá muộn rồi.”",
+    "20": "“Không, từ khi dòng sông đổi dòng.”",
+    "21": "“Ai đó vẫn đang đợi.”",
+    "22": "“Bạn hỏi nhầm chiều không gian.”",
+    "23": "“Bạn không nên biết.”",
+    "errorDefault": "Lỗi 404: không tìm thấy sự sáng tỏ.",
+    "errorHover": "Hệ thống đang khởi động lại ý thức"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Hỏi Nhà tiên tri",
+      "commonQuestion": "Câu hỏi thường gặp nhất",
+      "sources": "Nguồn lời đáp"
+    },
+    "links": {
+      "support": "Mời Nhà tiên tri một ly cà phê"
+    },
+    "about": {
+      "handcrafted": "🔮 Tạo nên dưới bóng sao",
+      "noAiHarmed": "✨ Không AI nào bị hại khi tạo lời tiên tri"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Luôn dõi theo",
+      "alt": "© Oraculux — Tin vào điều vô hình"
+    },
+    "easterEgg": "Cổng vẫn đang mở.",
+    "alt": {
+      "coffee": "tách cà phê"
+    }
+  }
+}

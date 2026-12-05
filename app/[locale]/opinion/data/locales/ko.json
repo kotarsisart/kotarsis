@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "OPINION — 모든 의견에는 또 다른 면이 있다",
+    "description": "의견과 대립, 선택에 관한 인터랙티브 철학 프로젝트. 큐브를 돌리고 다양한 관점을 탐색하며 세상을 다른 각도에서 바라보세요.",
+    "keywords": "OPINION, 의견, 관점, 철학, 인터랙티브 프로젝트, 다양한 시각, 비관주의, 낙관주의, 3D 큐브, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "OPINION 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "OPINION 프로젝트 로고",
+    "langSelect": "언어 선택"
+  },
+
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "OPINION 프로젝트 로고",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 로고"
+    }
+  },
+
+  "instruction": {
+    "description": "이 프로젝트는 정답을 찾으려 하지 않고\n경험할 때 더 의미가 있습니다.",
+    "philosophy": "모든 의견에는 또 다른 면이 있습니다.\n그 면을 보려면 페이지를 뒤집어 보세요.",
+    "swipe": "손가락이나 마우스로 원하는 방향으로 넘겨 보세요.",
+    "keyboard": "컴퓨터에서는 방향키와 WASD로도 조작할 수 있습니다.",
+    "keyboardAlt": "WASD 키보드",
+    "mouseAlt": "조작용 마우스",
+    "swipeAlt": "손가락으로 스와이프",
+    "losung": "돌려 보고. 생각하고. 다시 돌아오세요.",
+    "start": "시작하기"
+  },
+
+  "outro": {
+    "title": "모든 의견에는 또 다른 면이 있습니다.",
+    "description": "하지만 어느 쪽도 꼭 당신의 입장일 필요는 없습니다.",
+    "sides": "중요한 건 어느 편을 선택하는 게 아니라,",
+    "seen": "각각의 관점을 볼 줄 아는 것일지도 모릅니다.",
+    "button": "다시 보기",
+    "buttonAlt": "돌아가기 화살표"
+  },
+
+  "front": {
+    "title": "의견이란 무엇일까?",
+    "subline": "생각을 뒤집어 보세요"
+  },
+
+  "bottom": {
+    "title": "인류는 언제나 그렇듯 간단한 방법을 생각해 냈습니다.",
+    "subline": "사람들을 두 부류로 나누면 됩니다.",
+    "pessimists": "비관주의자",
+    "optimists": "낙관주의자"
+  },
+
+  "back": {
+    "title": "정말 스스로 입장을 선택했나요?",
+    "or": "아니면...",
+    "conclusion": "입장이 당신을 선택한 걸까요?"
+  },
+
+  "top": {
+    "title": "큐브의 모든 면을 보았습니다.",
+    "subline": "하지만 여전히",
+    "sublineSecond": "올바른 편을 고르지 않았죠.",
+    "outro": "그래도 괜찮습니다.",
+    "finish": "여정\n마치기"
+  },
+
+  "sides": {
+    "left": {
+      "title": "대부분의 의견은 말하지 않는 편이 낫습니다.",
+      "arguments": {
+        "people": "사람들은 자기 삶에 바쁩니다.\n당신의 생각엔 관심이 없죠.",
+        "dispute": "대부분의 논쟁은 진실이 아닌\n승자만 만들어 냅니다.",
+        "silence": "때로는 침묵이\n가장 성숙한 의견입니다."
+      }
+    },
+    "right": {
+      "title": "타인의 의견이 없었다면 세상은 변하지 않았을 겁니다.",
+      "arguments": {
+        "people": "모든 아이디어는\n누군가의 의견에서 시작됐습니다.",
+        "dispute": "모두가 침묵했다면\n세상은 여전히 제자리였겠죠.",
+        "silence": "동의하지 않는 사람이 있어도\n당신의 말은 생각을 바꿀 수 있습니다."
+      }
+    }
+  },
+
+  "footer": {
+    "title": "애초에 올바른 편은 없었을지도 모릅니다.",
+    "links": {
+      "support": "다른 관점 응원하기"
+    },
+    "copyright": "© 2026 OPINION. 당신은 아직 그 안에 있을지도 모릅니다.",
+    "coffeeAlt": "OPINION 커피잔"
+  }
+}

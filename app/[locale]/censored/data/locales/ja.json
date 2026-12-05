@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "title": "CENSORED — AIによる人材最適化",
+    "description": "行動分析、感情のスケーラビリティ、インテリジェントな自動化によって、組織の効率を向上させます。",
+    "keywords": "AI, 人材最適化, 従業員の生産性, 行動分析, 感情効率, 自動化, 企業経営, 人事最適化, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "CENSOREDプロジェクトのロゴ"
+  },
+
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "CENSOREDプロジェクトのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ",
+      "langSelect": "言語を選択"
+    }
+  },
+
+  "hero": {
+    "title": "人的要因を排除。\n永久に。",
+    "description": "CENSOREDは従業員を分析し、行動の逸脱を予測し、人間による意思決定を予測型マネジメントシステムへと段階的に置き換えます。",
+    "cards": {
+      "1": {
+        "title": "自由より予測可能性。"
+      },
+      "2": {
+        "title": "個性より効率。"
+      },
+      "3": {
+        "title": "人間よりアルゴリズム。"
+      }
+    },
+    "conclusion": "CENSORED導入後、シニア開発チーム4組の置き換えに成功しました。"
+  },
+
+  "trust": {
+    "label": "世界中からの信頼",
+    "title": "世界中の先進企業から信頼されています",
+    "description": "CENSOREDは、組織の生産性向上、人材管理の自動化、そして人間特有の予測不能性の低減を支援します。",
+    "cards": {
+      "1": "従業員の要件適合率が向上",
+      "2": "感情的な議論を削減",
+      "3": "従業員プロフィールを最適化",
+      "4": "シニア開発チームの置き換えに成功"
+    }
+  },
+
+  "features": {
+    "label": "プラットフォームの機能",
+    "title": "拡張可能な人材最適化のために設計",
+    "description": "CENSOREDは、AI、行動分析、予測型マネジメントシステムを統合し、現代の組織の効率を高めます。",
+    "cards": {
+      "1": {
+        "title": "燃え尽き症候群の予測",
+        "description": "従業員の退職が四半期業績に影響する前に、感情的な消耗を検知します。"
+      },
+      "2": {
+        "title": "AIによる会議の圧縮",
+        "description": "3時間の会議を、感情効率の高い沈黙へと短縮します。"
+      },
+      "3": {
+        "title": "デザイナー間の対立解決",
+        "description": "責任をフロントエンド開発者へ自動的に転嫁します。"
+      }
+    }
+  },
+
+  "hiw": {
+    "label": "仕組み",
+    "title": "AIによるシームレスな人材最適化。",
+    "description": "CENSOREDは従業員の行動を分析し、感情的な非効率を予測し、現代の組織における生産性管理を自動化します。",
+    "steps": {
+      "1": {
+        "title": "従業員データをアップロード",
+        "description": "行動指標、コミュニケーションパターン、生産性データをインポートします。"
+      },
+      "2": {
+        "title": "AIによる感情分析",
+        "description": "CENSOREDが感情の不安定さや対人関係の問題を自動検出します。"
+      },
+      "3": {
+        "title": "最適化パイプライン",
+        "description": "最大限の業務安定性を実現するため、業務プロセスを再構築します。"
+      },
+      "4": {
+        "title": "自動化された管理",
+        "description": "人間による監督は、費用対効果の面で正当化できなくなります。"
+      }
+    }
+  },
+
+  "careers": {
+    "label": "採用情報",
+    "title": "人材最適化の未来を築こう。",
+    "description": "拡張可能なコラボレーション、感情効率、AI主導の生産性向上に取り組む、急成長中のチームに参加しませんか。",
+
+    "benefits": {
+      "1": {
+        "title": "柔軟な勤務時間",
+        "description": "好きな時間に働けます。できれば常時。"
+      },
+      "2": {
+        "title": "健全な企業文化",
+        "description": "感情の不安定さは四半期ごとの人事評価で検討されます。"
+      },
+      "3": {
+        "title": "迅速なキャリアアップ",
+        "description": "昇進の速度は、経営陣による印象評価指標に左右されます。"
+      },
+      "4": {
+        "title": "競争力のある報酬",
+        "description": "報酬は現在の市場環境において、感情面での競争力を維持しています。"
+      }
+    },
+
+    "vacancy": {
+      "label": "募集中のポジション",
+      "title": "Junior Frontend Developer",
+      "description": "ダイナミックな製品開発環境に参加し、企業向けAIシステムのための、感情的に拡張可能なユーザー体験を再定義しましょう。"
+    },
+
+    "requirements": {
+      "title": "応募要件",
+      "list": {
+        "years": "Reactを使用した4年以上の実務経験",
+        "passion": "変化の激しい環境への心からの愛情",
+        "mindset": "感情的に安定した思考",
+        "shifting": "絶えず変化する期待に対応できる能力",
+        "burnout": "燃え尽きをキャリア成長と呼ぶ覚悟"
+      }
+    },
+
+    "applicationFlow": {
+      "title": "選考プロセス",
+      "description": "平均選考期間：感情適応型の4〜7段階。",
+      "button": "キャリアを始める",
+      "response": "回答予定期間：2〜14ビジネスか月。"
+    },
+
+    "form": {
+      "title": "応募フォーム",
+      "candidate": "候補者評価",
+      "reading": "当社では、皆様から届く退屈なメッセージを本当にすべて読み、チームへの適性を判断しています。",
+      "fullName": "氏名",
+      "optimazedIdentity": "最適化された人格",
+      "believableResponse": "情熱に基づいた、説得力のある回答をご記入ください。",
+      "workWithUs": "なぜ当社で働きたいのですか？",
+      "button": "応募する"
+    },
+
+    "status": {
+      "title": "応募状況",
+      "emotionalCompability": "感情的適合性を分析中...",
+      "ourAi": "当社のAIシステムが、変化の激しい企業環境に対するあなたの心理的適合性を評価しています。"
+    },
+
+    "final": {
+      "title": "最終決定",
+      "emotionalSynchronization": "推定感情同期率："
+    },
+
+    "applicationStages": {
+      "resumeUploaded": "履歴書をアップロードしました",
+      "aiParsed": "AIが応募内容を処理しました",
+      "recruiterOpened": "採用担当者がプロフィールを開きました",
+      "enthusiasmScore": "熱意スコアを算出しました",
+      "emotionalReview": "応募書類を感情審査に送信しました",
+      "teamLead": "チームリーダーが企業文化への適合性評価を要求しました",
+      "crossDepartment": "部門横断的な承認プロセスを開始しました",
+      "salaryExpectations": "希望給与について議論が発生しました",
+      "recruitmentPriorities": "採用優先順位が一時的に変更されました",
+      "holdingPhase": "応募を戦略的保留段階へ移行しました"
+    },
+
+    "randomEvents": {
+      "recruiterReturned": "採用担当者がコーヒーブレイクから戻りました",
+      "departmentShifted": "部門の優先事項が突然変更されました",
+      "applicationEntered": "応募が受動的審査モードに移行しました",
+      "meeting": "応募内容について検討する会議が設定されました",
+      "globalMarket": "世界市場の不確実性が採用ペースに影響しました"
+    },
+
+    "finalResults": {
+      "applicationPromising": "あなたの応募は引き続き有望です。現時点で追加の対応予定はありません。",
+      "internalCandidate": "社内候補者が予想外に高い企業文化適合性を示しました。",
+      "profileDistributed": "あなたのプロフィールは当社の人事パートナー間で正常に共有されました。",
+      "recruitmentActivity": "採用活動はひっそりと終了しました。",
+      "aiPredicted": "AIは長期的な感情のスケーラビリティが不十分であると予測しました。"
+    }
+  },
+
+  "pricing": {
+    "label": "料金プラン",
+    "title": "お好みの人材自動化戦略をお選びください。",
+    "description": "AIを活用した柔軟な管理プランで、組織の感情効率を拡張しましょう。",
+    "plans": {
+      "month": "月",
+      "custom": "個別見積もり",
+      "button": "最適化を始める",
+      "popular": "一番\n人気",
+
+      "starter": {
+        "title": "Starter",
+        "description": "感情的に不安定なマネージャーを1人置き換えます。",
+        "features": {
+          "tracking": "基本的な生産性トラッキング",
+          "burnout": "週次の燃え尽き分析",
+          "summaries": "AIが生成する業績レポート",
+          "limitedSync": "限定的な感情同期"
+        }
+      },
+
+      "growth": {
+        "title": "Growth",
+        "description": "企業全体の不安を拡大するのに最適です。",
+        "features": {
+          "monitoring": "高度な従業員モニタリング",
+          "moralePrediction": "リアルタイムの士気予測",
+          "aiNotifications": "AIによる受動攻撃的な通知",
+          "departmentSync": "部門間の同期",
+          "productivity": "生産性への緊急介入"
+        }
+      },
+
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "行動最適化のフルパッケージ。",
+        "features": {
+          "replacement": "経営者の人格を置き換え",
+          "prevention": "予測型の退職防止",
+          "adaptiveSystems": "感情適応型KPIシステム",
+          "internalRestructuring": "AI主導の社内再編",
+          "scalability": "無制限の心理的スケーラビリティ"
+        }
+      }
+    },
+
+    "modal": {
+      "label": "ENTERPRISEの購入",
+      "title": "Enterpriseライセンスの購入",
+      "description": "申し訳ございませんが、現在ご購入手続きを一時停止しております。\n決済システムの統合を担当していた技術者が、当社の企業文化に対して十分な感情的適合性を示さなかったためです。\n最適化を無事に完了した結果、当社の候補者評価システムが承認する開発者を見つけられなくなりました。\n現在も採用活動を継続しております。\nご理解とご協力に感謝いたします。\n",
+      "status": "ステータス",
+      "lookingFor": "フロントエンド開発者を募集中",
+      "problem": "最後の候補者に、自立した思考の兆候が見られました。",
+      "aboutRole": "イベントハンドラーを実装でき、感情的な自立を放棄する覚悟がある方は、ぜひ採用情報をご覧ください。",
+      "buttons": {
+        "close": "閉じる",
+        "goToVacancy": "求人を見る"
+      }
+    }
+  },
+
+  "report": {
+    "label": "AI生成レポート",
+    "title": "当社のモデルは、非効率の根本原因を特定することに成功しました：",
+    "answer": "人間の予測不能性",
+    "description": "このセクションは、当社独自の最適化システムによって完全に生成されました。人間による確認は不要でした。",
+
+    "values": {
+      "removed": "削除済み"
+    },
+
+    "cards": {
+      "satisfaction": {
+        "title": "従業員満足度",
+        "description": "統計的に不可能。"
+      },
+
+      "burnout": {
+        "title": "平均燃え尽き度",
+        "description": "従業員がエネルギーを生成するようになりました。"
+      },
+
+      "balance": {
+        "title": "ワークライフバランス",
+        "description": "生産性への影響はなくなりました。"
+      },
+
+      "confidence": {
+        "title": "AIの確信度",
+        "description": "推論の品質は評価していません。"
+      },
+
+      "happiness": {
+        "title": "株主の幸福度",
+        "description": "目標達成。"
+      },
+
+      "humanity": {
+        "title": "保持された人間性",
+        "description": "運用上は十分です。"
+      }
+    },
+
+    "optimization": {
+      "title": "最適化の結果",
+      "description": "5年間の企業データを分析した結果、当社のモデルは組織の非効率を生み出す主な原因を特定しました。\n\n推奨アクション：\n\n不要な変数をすべて削除する。"
+    },
+
+    "root": {
+      "title": "原因を特定",
+      "answer": "人間。"
+    }
+  },
+
+  "victory": {
+    "title": "未来の最適化が完了しました。",
+
+    "description": "長年にわたる分析、自動化、人材最適化の末、当社のシステムはついに生産性と人間の無意味さの間に、持続可能な均衡を実現しました。",
+
+    "achievements": {
+      "thoughtReduced": "独立した思考を削減",
+      "workplace": "企業への同調性が向上",
+      "emotionalVariance": "感情のばらつきを安定化",
+      "humanComplexity": "人間の複雑性を排除",
+      "shareholderExpectations": "株主の期待を上回る成果"
+    },
+
+    "note": {
+      "title": "社内メモ",
+      "unauthorizedThought": "システムを改善する必要など、最初からなかった。\n\n改善すべきは、その中にいる人間だけだった。"
+    }
+  },
+
+  "bubbleCta": {
+    "unread": "未読の感情通知が1件あります",
+    "pending": "行動承認待ち。"
+  },
+
+  "newsletter": {
+    "label": "ニュースレター\n同期",
+
+    "title": "企業イノベーションとの感情同期を維持しましょう。",
+
+    "description": "生産性分析、燃え尽きレポート、感情適応型リマインダー、AIが生成する戦略的楽観主義を、メールで直接お届けします。",
+
+    "submitButton": {
+      "analyzing": "行動プロフィールを分析中...",
+      "accept": "継続的な最適化を受け入れる"
+    },
+
+    "warning": "感情的に敏感な時期には、連絡頻度が増加する場合があります。一部の同期プロセスは、開始後に停止できません。",
+
+    "benefits": {
+      "burnoutInsights": "週次の燃え尽き分析",
+      "productivityAlerts": "生産性に関する緊急通知",
+      "hesitationMonitoring": "行動上のためらいを監視",
+      "executiveObservation": "経営陣レベルの心理的監視"
+    },
+
+    "subscription": {
+      "label": "購読状況",
+
+      "title": "感情同期を開始しました。",
+
+      "behavioralProfile": "あなたの行動プロフィールは、当社の継続的最適化システムに正常に統合されました。",
+
+      "communication": "感情的に敏感な時期には、連絡頻度が増加する場合があります。",
+
+      "monitoring": "監視を開始しました",
+
+      "unresolvedNotifications": "現在、未解決の感情通知は検出されていません。"
+    },
+
+    "notifications": {
+      "profileCreated": {
+        "title": "あなたの感情同期プロフィールが作成されました。"
+      },
+
+      "hesitationPatterns": {
+        "title": "ページをスクロールする際の、通常とは異なるためらいを検知しました。"
+      },
+
+      "continueSynchronization": {
+        "title": "感情同期を継続しますか？"
+      },
+
+      "emotionalScalability": {
+        "title": "本日のあなたの感情は、どの程度スケーラブルですか？"
+      },
+
+      "engagementMetrics": {
+        "title": "この通知は、エンゲージメント指標を改善するためだけに存在しています。"
+      },
+
+      "enterpriseBullshit": {
+        "title": "おめでとうございます。企業からの無意味な通知の購読が完了しました。"
+      },
+
+      "recruiterForgot": {
+        "title": "採用担当者は8か月前にあなたのプロフィールを閲覧し、返信を忘れました。"
+      },
+
+      "burnoutThresholds": {
+        "title": "あなたの燃え尽き指標は、引き続き収益性の高い範囲内にあります。"
+      },
+
+      "leadershipPotential": {
+        "title": "感情的な消耗は、リーダーシップの素質として再分類されました。"
+      },
+
+      "synchronizationProcesses": {
+        "title": "一部の同期プロセスは、開始後に停止できません。"
+      }
+    },
+
+    "buttons": {
+      "continue": "続ける",
+      "improve": "改善します",
+      "absolutely": "もちろんです",
+      "mandatoryAcceptance": "同意必須",
+      "continueAnyway": "それでも続ける",
+      "fairEnough": "もっともです",
+      "painfullyAccurate": "痛いほど正確",
+      "okay": "わかりました",
+      "inspiring": "感動的です",
+      "understood": "承知しました"
+    }
+  },
+
+  "footer": {
+    "title": "すべての目標を達成しました。",
+    "links": {
+      "support": "避けられない未来を支援する"
+    },
+    "copyright": "© 2026 CENSORED. 私たちは労働力の代替構成を研究しています。",
+    "coffeeAlt": "CENSOREDのコーヒーマグ"
+  }
+}

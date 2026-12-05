@@ -85,19 +85,16 @@
     "title": "Dlaczego warto wybrać Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "bez ładowania",
         "title": "Działa bez ładowania",
         "description": "Zasilany czystym zamiarem. Ładuje się spojrzeniami współpracowników."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "bez instrukcji",
         "title": "Nie wymaga instrukcji",
         "description": "Po prostu postaw go obok. Już wszystko wie. Może nawet ciebie."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "przyjazny kawie i kotom",
         "title": "Przyjazny kawie i kotom",
         "description": "Nie zakłóca porannego rytuału i świetnie współgra z mruczeniem."

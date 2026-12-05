@@ -1,0 +1,3 @@
+@function font-scale($size) {
+  @return calc(#{$size} * var(--font-scale, 1));
+}

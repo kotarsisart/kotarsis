@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — 특별한 생일 카드를 만들어 보세요!",
+    "description": "소중한 사람을 위해 특별한 생일 카드를 만들고 생일을 축하할 수 있는 공간입니다!",
+    "keywords": "생일, 생일 축하, 축하 카드, 기념일, 선물, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Birthday Capsule 미리보기 이미지"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 로고",
+    "projectAlt": "Birthday Capsule 프로젝트 로고"
+  },
+
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Birthday Capsule 프로젝트 로고",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 로고",
+      "langSelect": "언어 선택"
+    }
+  },
+
+  "input": {
+    "title": "누구의 생일을 축하하고 싶나요?",
+    "name": "이름(또는 닉네임)",
+    "from": "보내는 사람",
+    "birthday": "생년월일",
+    "age": "나이",
+    "message": "메시지",
+    "submit": "축하 카드 만들기",
+
+    "resultTitle": "링크가 준비됐어요!",
+    "copy": "복사",
+    "preview": "미리보기",
+
+    "error": {
+      "failAlt": "경고",
+      "invalidAge": "올바른 나이를 입력해 주세요",
+      "required": "나이 또는 생년월일을 입력해 주세요"
+    }
+  },
+
+  "hero": {
+    "title": "생일 축하해요",
+    "subtitle": "당신을 위해 특별히 준비한 생일 축하 메시지예요 🎂",
+
+    "from": "{{name}}님이 축하해요",
+    "messageTitle": "{{name}}님이 전하고 싶은 말:",
+
+    "defaultFrom": "당신에게 특별한 누군가",
+    "defaultMessage": "언제나 좋은 일만 가득하길 바라요!",
+    "altCelebratingIcon": "축하 아이콘"
+  },
+
+  "facts": {
+    "title": "그런데, 알고 계셨나요?",
+    "liveAlready": "태어난 지 벌써",
+    "days": "일",
+    "hoursApprox": "시간으로 환산하면 약",
+    "hours": "시간",
+    "heartbeats": "지금까지 심장이 뛴 횟수",
+    "beats": "번",
+    "populationBorn": "당신이 태어난 후 새로 태어난 사람",
+    "people": "명",
+    "stage": "지금 당신은",
+
+    "stages": {
+      "childhood": "유년기",
+      "teen": "청소년기",
+      "youth": "청년기",
+      "maturity": "성숙기",
+      "experience": "원숙기"
+    },
+
+    "outro": {
+      "line1": "그리고 이건 아직 시작에 불과해요.",
+      "line2": "앞으로도 멋진 날들이 많이 기다리고 있어요"
+    },
+    "altBirthdayStar": "생일 별"
+  },
+
+  "footer": {
+    "title": "생일 축하해요!",
+    "links": {
+      "support": "이런 특별한 순간 응원하기"
+    },
+    "copyright": "© 2026 Birthday Capsule. 당신은 단순한 날짜 그 이상의 존재예요.",
+    "coffeeAlt": "Birthday Capsule 커피잔"
+  }
+}

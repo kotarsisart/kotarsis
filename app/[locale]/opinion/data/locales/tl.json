@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — May Kabilang Panig ang Bawat Opinyon",
+    "description": "Isang interaktibong proyektong pilosopikal tungkol sa mga opinyon, magkasalungat na pananaw, at pagpili. Ikutin ang mga panig, tuklasin ang iba't ibang pananaw, at subukang makakita nang higit pa.",
+    "keywords": "OPINION, opinyon, pananaw, pilosopiya, interaktibong proyekto, perspektiba, pesimismo, optimismo, 3D cube, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Preview na larawan ng OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng OPINION",
+    "langSelect": "Pumili ng wika"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "logo ng OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo ng kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Mas magandang maranasan ang proyektong ito\nnang hindi naghahanap ng tamang sagot.",
+    "philosophy": "May kabilang panig ang bawat opinyon.\nPara makita ito, baligtarin ang pahina.",
+    "swipe": "Mag-swipe sa kahit anong direksiyon — gamit ang daliri o mouse.",
+    "keyboard": "Sa computer, puwede rin ang arrow keys at WASD.",
+    "keyboardAlt": "WASD na keyboard",
+    "mouseAlt": "Mouse para sa pagkontrol",
+    "swipeAlt": "Pag-swipe gamit ang daliri",
+    "losung": "Ikutin. Mag-isip. Bumalik.",
+    "start": "Simulan"
+  },
+  "outro": {
+    "title": "May kabilang panig ang bawat opinyon.",
+    "description": "Pero walang panig na kailangang maging sa iyo.",
+    "sides": "Baka hindi pagpili ng panig ang mahalaga.",
+    "seen": "Kundi ang matutong makita ang bawat isa.",
+    "button": "Tingnan muli",
+    "buttonAlt": "palasong pabalik"
+  },
+  "front": {
+    "title": "Ano ang opinyon?",
+    "subline": "Baligtarin ang pananaw"
+  },
+  "bottom": {
+    "title": "Gaya ng dati, nakaisip ang tao ng simpleng paraan.",
+    "subline": "Hatiin lang ang lahat sa dalawang grupo.",
+    "pessimists": "Pesimista",
+    "optimists": "Optimista"
+  },
+  "back": {
+    "title": "Ikaw ba talaga ang pumili ng panig?",
+    "or": "O baka...",
+    "conclusion": "ito ang pumili sa iyo?"
+  },
+  "top": {
+    "title": "Nalibot mo na ang buong cube.",
+    "subline": "Pero hindi ka pa rin pumili",
+    "sublineSecond": "ng tamang panig.",
+    "outro": "At ayos lang iyon.",
+    "finish": "Tapusin ang\npaglalakbay"
+  },
+  "sides": {
+    "left": {
+      "title": "Karamihan sa mga opinyon, mas mabuting di sabihin.",
+      "arguments": {
+        "people": "Abala ang lahat sa sariling buhay.\nWala silang pakialam sa iniisip mo.",
+        "dispute": "Bihirang magbunga ng katotohanan ang debate.\nMadalas, panalo lang ang bunga.",
+        "silence": "Minsan, ang katahimikan\nang pinakahinog na opinyon."
+      }
+    },
+    "right": {
+      "title": "Kung walang opinyon ng iba, di magbabago ang mundo.",
+      "arguments": {
+        "people": "Bawat ideya ay nagsimula\nbilang opinyon ng isang tao.",
+        "dispute": "Kung nanahimik ang lahat,\nhindi sana umusad ang mundo.",
+        "silence": "Kahit di sila sang-ayon,\nmaaari silang mapaisip sa sinabi mo."
+      }
+    }
+  },
+  "footer": {
+    "title": "Baka wala talagang tamang panig.",
+    "links": {
+      "support": "Suportahan ang ibang pananaw"
+    },
+    "copyright": "© 2026 OPINION. Baka nasa loob ka pa rin.",
+    "coffeeAlt": "tasa ng kape ng OPINION"
+  }
+}

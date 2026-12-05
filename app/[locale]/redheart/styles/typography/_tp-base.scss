@@ -26,3 +26,35 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
   font-weight: var(--font-weight-regular);
 }
+
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "M PLUS Rounded 1c",
+    "Hiragino Maru Gothic ProN",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Gowun Dodum",
+    "M PLUS Rounded 1c",
+    "Apple SD Gothic Neo",
+    sans-serif;
+}
+
+:root:lang(zh) {
+  --font-primary:
+    "LXGW WenKai",
+    "M PLUS Rounded 1c",
+    sans-serif;
+}
+
+:root:is(
+  [data-script="japanese"],
+  [data-script="hangul"],
+  :lang(zh)
+) {
+  --font-h1: var(--font-primary);
+}

@@ -35,22 +35,22 @@
 }
 
 @mixin hiw-card-title {
-  font-size: var(--hiw-card-title-320);
+  font-size: mx.font-scale(var(--hiw-card-title-320));
   font-weight: var(--font-weight-bold);
 
   @include mx.mq(break-1440) {
-    font-size: var(--hiw-card-title-1440);
+    font-size: mx.font-scale(var(--hiw-card-title-1440));
   }
 }
 
 @mixin hiw-card-description {
   --text-hiw-description: #D2B8FD;
 
-  font-size: var(--hiw-card-description-320);
+  font-size: mx.font-scale(var(--hiw-card-description-320));
   font-weight: var(--font-weight-semibold);
   color: var(--text-hiw-description);
 
   @include mx.mq(break-1440) {
-    font-size: var(--hiw-card-description-1440);
+    font-size: mx.font-scale(var(--hiw-card-description-1440));
   }
 }

@@ -80,19 +80,16 @@
     "title": "De ce să alegi Concentrator™?",
     "cards": [
       {
-        "icon": "/src/assets/images/section-icons/benefits/no-charge.svg",
         "alt": "fără încărcare",
         "title": "Funcționează fără încărcare",
         "description": "Hrănit cu intenție pură. Încărcat de privirile colegilor."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/book-question-icon.svg",
         "alt": "fără instrucțiuni",
         "title": "Nu necesită instrucțiuni",
         "description": "Doar pune-l alături. Știe deja totul. Poate chiar și despre tine."
       },
       {
-        "icon": "/src/assets/images/section-icons/benefits/coffee-cat.png",
         "alt": "prietenos cu cafeaua și pisicile",
         "title": "Iubește cafeaua și pisicile",
         "description": "Nu-ți strică ritualul matinal și merge perfect cu torsul."

@@ -1,5 +1,5 @@
 import { messages } from "./data/messages";
-import { ogLocales } from "@/data/seo/ogLocales";
+import { languageConfig } from "@/data/locales";
 import { createAlternates } from "@/data/seo/createAlternates";
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 
@@ -28,8 +28,7 @@ export async function generateMetadata({
 
   const meta = messages[locale].meta;
 
-  const ogLocale =
-    ogLocales[locale as keyof typeof ogLocales] ?? "en_US";
+  const ogLocale = languageConfig[locale].og;
 
   return {
     manifest: "/projects/concentrator/webmanifest",

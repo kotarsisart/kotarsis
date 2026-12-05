@@ -32,27 +32,38 @@
   }
 
   &__whisper-skip {
-  @include reasons-skip;
+    @include reasons-skip;
+
     position: fixed;
     right: 4px;
     top: 50%;
+
     writing-mode: vertical-rl;
     transform: translateY(-50%) rotate(180deg);
+
     opacity: 0;
     pointer-events: none;
-    
     transition: 0.3s ease;
-    
+
     z-index: var(--z-index-whisper-skip);
-  
+
     &.visible {
-      opacity: 0.5;
+      opacity: 0.8;
       pointer-events: auto;
     }
-  
+
+    // Японский и китайский — естественное вертикальное письмо
+    &:lang(ja),
+    &:lang(zh),
+    &:lang(zh-TW) {
+      text-orientation: upright;
+      transform: translateY(-50%);
+    }
+
     @include mx.mq(break-768) {
       right: 24px;
     }
+
     @include mx.mq(break-1024) {
       right: 40px;
     }

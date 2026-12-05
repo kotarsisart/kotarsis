@@ -1,13 +1,13 @@
-import { ensureLocale } from "./ensureLocale";
+import { redirect } from "next/navigation";
 
 export function projectLocale<T extends string>(
   locale: string,
   messages: Record<T, unknown>,
-  project: string,
+  project = "",
 ): T {
-  return ensureLocale(
-    locale,
-    messages,
-    `/${project}`,
-  );
+  if (Object.hasOwn(messages, locale)) {
+    return locale as T;
+  }
+
+  redirect(`/en${project ? `/${project}` : ""}`);
 }

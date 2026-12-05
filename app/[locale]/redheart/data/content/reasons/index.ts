@@ -19,7 +19,12 @@ import fr from "./fr.json";
 import it from "./it.json";
 import pt from "./pt.json";
 import ro from "./ro.json";
-
+import vi from "./vi.json";
+import tl from "./tl.json";
+import ja from "./ja.json";
+import ko from "./ko.json";
+import zh from "./zh.json";
+import zhTW from "./zh-TW.json";
 
 export const reasonsMessages = {
   en,
@@ -43,6 +48,12 @@ export const reasonsMessages = {
   it,
   pt,
   ro,
+  vi,
+  tl,
+  ja,
+  ko,
+  zh,
+  "zh-TW": zhTW,
 } as const;
 
 export type ReasonsLocale = keyof typeof reasonsMessages;

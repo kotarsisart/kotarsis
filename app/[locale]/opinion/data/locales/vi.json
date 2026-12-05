@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "OPINION — Mỗi quan điểm đều có mặt khác",
+    "description": "Dự án triết học tương tác về quan điểm, sự đối lập và lựa chọn. Xoay các mặt, khám phá những góc nhìn khác nhau và thử nhìn xa hơn.",
+    "keywords": "OPINION, quan điểm, góc nhìn, triết học, dự án tương tác, cách nhìn, bi quan, lạc quan, khối lập phương 3D, kotarsis",
+    "siteName": "OPINION",
+    "imgAlt": "Ảnh xem trước OPINION"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo kotarsis",
+    "projectAlt": "logo dự án OPINION",
+    "langSelect": "Chọn ngôn ngữ"
+  },
+  "header": {
+    "logo": {
+      "project": "OPINION",
+      "projectAlt": "logo dự án OPINION",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo kotarsis"
+    }
+  },
+  "instruction": {
+    "description": "Tốt nhất hãy trải nghiệm dự án này\nmà không cố tìm đáp án đúng.",
+    "philosophy": "Mỗi quan điểm đều có mặt khác.\nMuốn thấy nó, hãy lật sang mặt kia.",
+    "swipe": "Vuốt theo hướng bất kỳ — bằng tay hoặc chuột.",
+    "keyboard": "Trên máy tính, bạn cũng có thể dùng phím mũi tên và WASD.",
+    "keyboardAlt": "Bàn phím WASD",
+    "mouseAlt": "Chuột điều khiển",
+    "swipeAlt": "Thao tác vuốt bằng ngón tay",
+    "losung": "Lật. Nghĩ. Trở lại.",
+    "start": "Bắt đầu"
+  },
+  "outro": {
+    "title": "Mỗi quan điểm đều có mặt khác.",
+    "description": "Nhưng không mặt nào nhất thiết phải là của bạn.",
+    "sides": "Có lẽ vấn đề không phải là chọn một phía.",
+    "seen": "Mà là học cách nhìn thấy mọi phía.",
+    "button": "Xem lại",
+    "buttonAlt": "mũi tên quay lại"
+  },
+  "front": {
+    "title": "Quan điểm là gì?",
+    "subline": "Lật lại cách nhìn"
+  },
+  "bottom": {
+    "title": "Như mọi khi, nhân loại đã nghĩ ra cách đơn giản.",
+    "subline": "Chỉ cần chia mọi người thành hai nhóm.",
+    "pessimists": "Người bi quan",
+    "optimists": "Người lạc quan"
+  },
+  "back": {
+    "title": "Bạn thực sự đã chọn một phía?",
+    "or": "Hay là...",
+    "conclusion": "chính nó đã chọn bạn?"
+  },
+  "top": {
+    "title": "Bạn đã đi hết khối lập phương.",
+    "subline": "Nhưng vẫn chưa chọn",
+    "sublineSecond": "được phía đúng.",
+    "outro": "Và điều đó không sao.",
+    "finish": "Kết thúc\nhành trình"
+  },
+  "sides": {
+    "left": {
+      "title": "Đa số quan điểm tốt nhất đừng nói ra.",
+      "arguments": {
+        "people": "Ai cũng bận sống đời mình.\nHọ chẳng quan tâm bạn nghĩ gì.",
+        "dispute": "Đa số tranh cãi không tìm ra sự thật.\nChúng chỉ tìm ra người thắng.",
+        "silence": "Đôi khi im lặng là\nquan điểm chín chắn nhất."
+      }
+    },
+    "right": {
+      "title": "Thiếu quan điểm khác, nhân loại sẽ chẳng đổi thay.",
+      "arguments": {
+        "people": "Mọi ý tưởng đều bắt đầu\ntừ quan điểm của ai đó.",
+        "dispute": "Nếu ai cũng im lặng,\nthế giới đã chẳng tiến lên.",
+        "silence": "Dù người khác không đồng ý,\nlời bạn vẫn có thể khiến họ suy nghĩ."
+      }
+    }
+  },
+  "footer": {
+    "title": "Có lẽ chưa từng có phía nào đúng.",
+    "links": {
+      "support": "Ủng hộ góc nhìn khác"
+    },
+    "copyright": "© 2026 OPINION. Có lẽ bạn vẫn đang ở bên trong.",
+    "coffeeAlt": "tách cà phê OPINION"
+  }
+}

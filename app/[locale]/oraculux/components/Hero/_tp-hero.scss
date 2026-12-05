@@ -13,16 +13,16 @@
 }
 
 @mixin hero-subline {
-  font-size: var(--hero-subline-320);
+  font-size: mx.font-scale(var(--hero-subline-320));
   font-weight: var(--font-weight-medium);
   letter-spacing: 0.05em;
   color: var(--text-subline);
 
   @include mx.mq(break-768) {
-    font-size: var(--hero-subline-768);
+    font-size: mx.font-scale(var(--hero-subline-768));
   }
   @include mx.mq(break-1024) {
-    font-size: var(--hero-subline-1024);
+    font-size: mx.font-scale(var(--hero-subline-1024));
   }
 }
 

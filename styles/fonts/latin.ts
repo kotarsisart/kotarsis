@@ -1,0 +1,11 @@
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/cinzel";
+import "@fontsource/playfair-display-sc";
+import "@fontsource-variable/exo-2";
+import "@fontsource-variable/jetbrains-mono";
+import "@fontsource-variable/comfortaa";
+import "@fontsource/great-vibes";
+import "@fontsource/balsamiq-sans";
+import "@fontsource-variable/roboto-slab";
+import "@fontsource-variable/jost";

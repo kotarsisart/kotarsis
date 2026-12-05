@@ -19,7 +19,7 @@
   --text-hero-gradient-start: #FCFCFC;
   --text-hero-gradient-end: #999999;
 
-  font-size: var(--h1-320);
+  font-size: mx.font-scale(var(--h1-320));
   font-weight: var(--font-weight-bold);
   @include mx.text-gradient(
     to right,
@@ -28,31 +28,31 @@
   );
 
   @include mx.mq(break-390) {
-    font-size: var(--h1-390);
+    font-size: mx.font-scale(var(--h1-390));
   }
   @include mx.mq(break-768) {
-    font-size: var(--h1-768);
+    font-size: mx.font-scale(var(--h1-768));
   }
   @include mx.mq(break-1440) {
-    font-size: var(--h1-1440);
+    font-size: mx.font-scale(var(--h1-1440));
   }
 }
 
 @mixin h2 {
-  font-size: var(--h2-320);
+  font-size: mx.font-scale(var(--h2-320));
   font-weight: var(--font-weight-bold);
   letter-spacing: 0.05em;
 
   @include mx.mq(break-360) {
-    font-size: var(--h2-360);
+    font-size: mx.font-scale(var(--h2-360));
   }
   @include mx.mq(break-768) {
-    font-size: var(--h2-768);
+    font-size: mx.font-scale(var(--h2-768));
   }
   @include mx.mq(break-1024) {
-    font-size: var(--h2-1024);
+    font-size: mx.font-scale(var(--h2-1024));
   }
   @include mx.mq(break-1440) {
-    font-size: var(--h2-1440);
+    font-size: mx.font-scale(var(--h2-1440));
   }
 }

@@ -1,22 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-
-const locales = [
-  "en",
-  "pl",
-  "uk",
-  "ru",
-  "be",
-  "cs",
-  "sk",
-  "bg",
-  "mk",
-  "sr",
-  "hr",
-  "sl",
-  "de",
-] as const;
-
-type Locale = (typeof locales)[number];
+import { locales, type Locale } from "@/data/locales";
 
 const projects = [
   "oraculux",
@@ -26,84 +9,79 @@ const projects = [
   "concentrator",
   "birthday",
   "censored",
-];
+  "opinion",
+] as const;
 
-function getPreferredLocale(
-  request: NextRequest
-): Locale {
+const localeSet = new Set<string>(locales);
 
-  const cookieLocale =
-    request.cookies.get("lang")?.value;
+function isLocale(value: string): value is Locale {
+  return localeSet.has(value);
+}
 
-  if (
-    cookieLocale &&
-    locales.includes(cookieLocale as Locale)
-  ) {
-    return cookieLocale as Locale;
+function getPreferredLocale(request: NextRequest): Locale {
+  const cookieLocale = request.cookies.get("lang")?.value;
+
+  if (cookieLocale && isLocale(cookieLocale)) {
+    return cookieLocale;
   }
 
-  const browserLang =
-    request.headers
-      .get("accept-language")
-      ?.split(",")[0]
-      ?.split("-")[0]
-      ?.toLowerCase();
+  const browserLanguages = request.headers
+    .get("accept-language")
+    ?.split(",") ?? [];
 
-  if (
-    browserLang &&
-    locales.includes(browserLang as Locale)
-  ) {
-    return browserLang as Locale;
+  for (const language of browserLanguages) {
+    const tag = language.split(";")[0].trim().toLowerCase();
+    const code = tag.split("-")[0];
+
+    const normalized =
+      code === "no" ? "nb" :
+      code === "fil" ? "tl" :
+      code;
+
+    if (isLocale(normalized)) {
+      return normalized;
+    }
   }
 
   return "en";
 }
 
-export function proxy(
-  request: NextRequest
-) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // static files
   if (
-    pathname.startsWith("/_next") ||
+    pathname.startsWith("/_next/") ||
     pathname.startsWith("/favicon") ||
-    pathname.startsWith("/robots") ||
-    pathname.startsWith("/sitemap") ||
+    pathname === "/robots.txt" ||
+    pathname === "/sitemap.xml" ||
     pathname.includes(".")
   ) {
     return NextResponse.next();
   }
 
-  // already localized
-  const hasLocale = locales.some(
-    (locale) =>
-      pathname === `/${locale}` ||
-      pathname.startsWith(`/${locale}/`)
-  );
+  const segments = pathname.split("/").filter(Boolean);
+  const firstSegment = segments[0];
 
-  if (hasLocale) {
+  if (firstSegment && isLocale(firstSegment)) {
     return NextResponse.next();
   }
 
   const locale = getPreferredLocale(request);
 
-  // root
   if (pathname === "/") {
     return NextResponse.redirect(
-      new URL(`/${locale}`, request.url)
+      new URL(`/${locale}`, request.url),
     );
   }
 
-  // legacy project URLs
-  const project = pathname.slice(1);
-
-  if (projects.includes(project as (typeof projects)[number])) {
+  if (
+    segments.length === 1 &&
+    projects.includes(
+      firstSegment as (typeof projects)[number],
+    )
+  ) {
     return NextResponse.redirect(
-      new URL(
-        `/${locale}/${project}`,
-        request.url
-      )
+      new URL(`/${locale}/${firstSegment}`, request.url),
     );
   }
 

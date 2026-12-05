@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Redheart - 愛上紅髮之人的1000個理由",
+    "description": "1000個理由。從女巫與火焰，到溫暖的毛毯與甜蜜的瞬間。這是一篇獻給紅髮之人的浪漫宣言，訴說著他們為何如此令人難以忽視。",
+    "keywords": "紅髮, 紅頭髮, 紅髮之人, 1000個理由, 宣言, 愛, 稀有, 個性, 溫暖, 秋天, kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "Redheart 專案預覽圖片"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 標誌",
+    "projectAlt": "Redheart 專案標誌"
+  },
+
+  "header": {
+    "logo": {
+      "redheart": "Redheart",
+      "redheartAlt": "Redheart 專案標誌",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis 標誌",
+      "langSelect": "選擇語言"
+    }
+  },
+
+  "hero": {
+    "title": "愛上紅髮之人的\n1000個理由"
+  },
+
+  "reasons": {
+    "hint": "你已經說服我了。"
+  },
+
+  "footer": {
+    "title": "彼此相愛吧。",
+    "links": {
+      "support": "支持這份愛"
+    },
+    "copyright": "© 2026 Redheart. 獻給所有令人心動的紅髮之人。",
+    "coffeeAlt": "Redheart 咖啡杯"
+  }
+}

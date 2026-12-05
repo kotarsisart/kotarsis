@@ -32,7 +32,7 @@
 @mixin constellation-hover-description {
   --text-constellation-description: #BDA4FF;
 
-  font-size: var(--constellation-hover-description-320);
+  font-size: mx.font-scale(var(--constellation-hover-description-320));
   font-weight: var(--font-weight-semibold);
   color: var(--text-constellation-description)
 }

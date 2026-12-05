@@ -1,175 +1,9 @@
-const flagCodes = [
-  "ukrainian",
-  "belorussian",
-  "russian",
-  "polish",
-  "czech",
-  "slovak",
-  "bulgarian",
-  "serbian",
-  "croatian",
-  "slovenian",
-  "macedonian",
-
-  "english",
-  "german",
-  "dutch",
-  "swedish",
-  "norwegian",
-
-  "french",
-  "spanish",
-  "portuguese",
-  "italian",
-  "romanian",
-
-  "chinese",
-  "japanese",
-  "korean",
-
-  "hindi",
-  "bengali",
-  "vietnamese",
-  "filipino",
-
-  "arabic",
-  "persian",
-] as const;
-
-// 2) Name map
-function getLanguageName(code: string): string {
-  const names: Record<string, string> = {
-    ukrainian: "Українська",
-    belorussian: "Беларуская",
-    russian: "Русский",
-    polish: "Polski",
-    czech: "Čeština",
-    slovak: "Slovenčina",
-    bulgarian: "Български",
-    serbian: "Српски",
-    croatian: "Hrvatski",
-    slovenian: "Slovenščina",
-    macedonian: "Македонски",
-    english: "English",
-    german: "Deutsch",
-    dutch: "Nederlands",
-    swedish: "Svenska",
-    norwegian: "Norsk",
-    french: "Français",
-    spanish: "Español",
-    portuguese: "Português",
-    italian: "Italiano",
-    romanian: "Română",
-    chinese: "中文",
-    japanese: "日本語",
-    korean: "한국어",
-    hindi: "हिन्दी",
-    bengali: "বাংলা",
-    vietnamese: "Tiếng Việt",
-    filipino: "Tagalog",
-    arabic: "العربية",
-    persian: "فارسی",
-  };
-  return names[code] || code;
-}
-
-// 3) Route codes
-function getRouteCode(code: string): string {
-  const map: Record<string, string> = {
-    ukrainian: "uk",
-    belorussian: "be",
-    russian: "ru",
-    polish: "pl",
-    czech: "cs",
-    slovak: "sk",
-    bulgarian: "bg",
-    serbian: "sr",
-    croatian: "hr",
-    slovenian: "sl",
-    macedonian: "mk",
-    english: "en",
-    german: "de",
-    dutch: "nl",
-    swedish: "sv",
-    norwegian: "nb",
-    french: "fr",
-    spanish: "es",
-    portuguese: "pt",
-    italian: "it",
-    romanian: "ro",
-    chinese: "zh",
-    japanese: "ja",
-    korean: "ko",
-    hindi: "hi",
-    bengali: "bn",
-    vietnamese: "vi",
-    filipino: "tl",
-    arabic: "ar",
-    persian: "fa",
-  };
-  return map[code] || "en";
-}
-
-// 4) Language group classification
-function getLanguageGroup(code: string): string {
-  const groups: Record<string, string> = {
-    ukrainian: "Slavic East",
-    belorussian: "Slavic East",
-    russian: "Slavic East",
-
-    polish: "Slavic West",
-    czech: "Slavic West",
-    slovak: "Slavic West",
-
-    bulgarian: "Slavic South",
-    serbian: "Slavic South",
-    croatian: "Slavic South",
-    slovenian: "Slavic South",
-    macedonian: "Slavic South",
-
-    english: "European Germanic",
-    german: "European Germanic",
-    dutch: "European Germanic",
-    swedish: "European Germanic",
-    norwegian: "European Germanic",
-
-    french: "European Romance",
-    spanish: "European Romance",
-    portuguese: "European Romance",
-    italian: "European Romance",
-    romanian: "European Romance",
-
-    chinese: "Asian East",
-    japanese: "Asian East",
-    korean: "Asian East",
-
-    hindi: "Asian South",
-    bengali: "Asian South",
-    vietnamese: "Asian South",
-    filipino: "Asian South",
-
-    arabic: "Asian Middle East",
-    persian: "Asian Middle East",
-  };
-  return groups[code] || "Asian Other";
-}
-
-// 5) Strict types
-export type Locale =
-  | "en" | "pl" | "uk" | "ru" | "be"
-  | "cs" | "sk" | "bg" | "mk" | "sr"
-  | "hr" | "sl";
-
-export type MainGroup = "Slavic" | "European" | "Asian";
-
-export type SubGroup =
-  | "East"
-  | "West"
-  | "South"
-  | "Germanic"
-  | "Romance"
-  | "Middle East"
-  | "Other";
+import {
+  languageConfig,
+  type Locale,
+  type MainGroup,
+  type SubGroup,
+} from "@/data/locales";
 
 export interface LanguageItem {
   code: string;
@@ -181,54 +15,12 @@ export interface LanguageItem {
   subGroup: SubGroup;
 }
 
-// 6) Normalize group → {main, sub}
-function splitGroup(group: string): { main: MainGroup; sub: SubGroup } {
-  if (group === "Asian Middle East") {
-    return { main: "Asian", sub: "Middle East" };
-  }
-
-  const [mainRaw, subRaw] = group.split(" ");
-
-  const main = (mainRaw as MainGroup) ?? "European";
-
-  let sub: SubGroup;
-
-  switch (subRaw) {
-    case "East":
-    case "West":
-    case "South":
-    case "Germanic":
-    case "Romance":
-    case "Middle":
-      sub = subRaw as SubGroup;
-      break;
-    default:
-      sub = "Other";
-  }
-
-  return { main, sub };
-}
-
-// 7) Build languages array (fully typed)
-export const languages: LanguageItem[] = flagCodes.map((code) => {
-  const group = getLanguageGroup(code);
-  const { main, sub } = splitGroup(group);
-
-  const name = getLanguageName(code);
-
-  return {
-    code,
-    routeCode: getRouteCode(code) as Locale,
-    name,
-    flag: `/langs/${code}.svg`,
-    alt: `${name} flag`,
-    mainGroup: main,
-    subGroup: sub,
-  };
-});
-
-// 8) Sorting
-const mainOrder: MainGroup[] = ["Slavic", "European", "Asian"];
+// Display order.
+const mainOrder: MainGroup[] = [
+  "Slavic",
+  "European",
+  "Asian",
+];
 
 const subOrder: Record<MainGroup, SubGroup[]> = {
   Slavic: ["East", "West", "South"],
@@ -236,40 +28,45 @@ const subOrder: Record<MainGroup, SubGroup[]> = {
   Asian: ["East", "South", "Middle East"],
 };
 
-const customOrder = [
-  "ukrainian",
-  "belorussian",
-  "russian",
+const eastSlavicOrder: Locale[] = [
+  "uk",
+  "be",
+  "ru",
 ];
 
-languages.sort((a, b) => {
-  const mainA = mainOrder.indexOf(a.mainGroup);
-  const mainB = mainOrder.indexOf(b.mainGroup);
-  if (mainA !== mainB) return mainA - mainB;
+// Build the public language list.
+export const languages: LanguageItem[] = Object.entries(
+  languageConfig,
+).map(([routeCode, config]) => ({
+  code: config.flag,
+  routeCode: routeCode as Locale,
+  name: config.name,
+  flag: `/langs/${config.flag}.svg`,
+  alt: `${config.name} flag`,
+  mainGroup: config.mainGroup,
+  subGroup: config.subGroup,
+}));
 
-  const subA = subOrder[a.mainGroup].indexOf(a.subGroup);
-  const subB = subOrder[b.mainGroup].indexOf(b.subGroup);
-  if (subA !== subB) return subA - subB;
-  
-  const indexA = customOrder.indexOf(a.code);
-  const indexB = customOrder.indexOf(b.code);
+// Sort languages for the selector.
+languages.sort((a, b) => {
+  const mainDiff =
+    mainOrder.indexOf(a.mainGroup) -
+    mainOrder.indexOf(b.mainGroup);
+
+  if (mainDiff !== 0) return mainDiff;
+
+  const subDiff =
+    subOrder[a.mainGroup].indexOf(a.subGroup) -
+    subOrder[b.mainGroup].indexOf(b.subGroup);
+
+  if (subDiff !== 0) return subDiff;
+
+  const indexA = eastSlavicOrder.indexOf(a.routeCode);
+  const indexB = eastSlavicOrder.indexOf(b.routeCode);
 
   if (indexA !== -1 && indexB !== -1) {
     return indexA - indexB;
   }
+
   return a.name.localeCompare(b.name);
 });
-
-// const languageConfig = {
-
-//   ukrainian: {
-
-//     name: "Українська",
-
-//     routeCode: "uk",
-
-//     mainGroup: "slavic",
-
-//     subGroup: "east",
-
-//   }, 

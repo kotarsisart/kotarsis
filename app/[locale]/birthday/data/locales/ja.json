@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — 特別な誕生日カードを作ろう！",
+    "description": "大切な人のために、オリジナルの誕生日カードを作ってお祝いできる場所です！",
+    "keywords": "誕生日, お祝い, バースデーカード, 記念日, プレゼント, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Birthday Capsuleのプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "Birthday Capsuleのロゴ"
+  },
+
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Birthday Capsuleのロゴ",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsisのロゴ",
+      "langSelect": "言語を選択"
+    }
+  },
+
+  "input": {
+    "title": "誰の誕生日をお祝いする？",
+    "name": "名前（またはニックネーム）",
+    "from": "贈り主",
+    "birthday": "生年月日",
+    "age": "年齢",
+    "message": "メッセージ",
+    "submit": "お祝いカードを作成",
+
+    "resultTitle": "リンクができました！",
+    "copy": "コピー",
+    "preview": "プレビュー",
+
+    "error": {
+      "failAlt": "警告",
+      "invalidAge": "正しい年齢を入力してください",
+      "required": "年齢または生年月日を入力してください"
+    }
+  },
+
+  "hero": {
+    "title": "お誕生日おめでとう",
+    "subtitle": "あなたのためだけの特別なお祝いです 🎂",
+
+    "from": "{{name}}さんからのお祝い",
+    "messageTitle": "{{name}}からのメッセージ：",
+
+    "defaultFrom": "大切な人",
+    "defaultMessage": "素敵なことがたくさん訪れますように！",
+    "altCelebratingIcon": "お祝いのアイコン"
+  },
+
+  "facts": {
+    "title": "ところで、知ってた？",
+    "liveAlready": "生まれてから",
+    "days": "日",
+    "hoursApprox": "時間にすると約",
+    "hours": "時間",
+    "heartbeats": "心臓が鼓動した回数",
+    "beats": "回",
+    "populationBorn": "あなたが生まれてから生まれた人の数",
+    "people": "人",
+    "stage": "今のあなたは",
+
+    "stages": {
+      "childhood": "幼少期",
+      "teen": "思春期",
+      "youth": "青春期",
+      "maturity": "成熟期",
+      "experience": "円熟期"
+    },
+
+    "outro": {
+      "line1": "そして、これはまだ始まりにすぎません。",
+      "line2": "これからも素敵な年月が待っています"
+    },
+    "altBirthdayStar": "誕生日の星"
+  },
+
+  "footer": {
+    "title": "お誕生日おめでとう！",
+    "links": {
+      "support": "こんな瞬間を応援する"
+    },
+    "copyright": "© 2026 Birthday Capsule. あなたは、ただの日付以上の存在。",
+    "coffeeAlt": "Birthday Capsuleのコーヒーカップ"
+  }
+}

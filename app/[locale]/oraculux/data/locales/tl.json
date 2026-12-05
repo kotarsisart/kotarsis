@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "Oraculux — Orakulo Higit sa Lohika",
+    "description": "Magtanong at tumanggap ng simbolikong sagot mula sa intuwisyon, mga arketipo, at mga nakatagong kahulugang lampas sa lohika.",
+    "keywords": "oraculux, orakulo, hula, mga sagot na maraming kahulugan, mistikong orakulo, kosmikong sagot, intuwisyon, espirituwal na gabay",
+    "siteName": "Oraculux",
+    "imgAlt": "Preview ng Oraculux"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng Oraculux"
+  },
+  "header": {
+    "logo": {
+      "oraculuxAlt": "logo ng Oraculux",
+      "kotarsisAlt": "logo ng kotarsis",
+      "langSelect": "Pumili ng wika"
+    }
+  },
+  "hero": {
+    "title": "Alam ng Oraculux ang di mo pa naiisip",
+    "subline": "Pindutin. O huwag...",
+    "button": "Makipag-ugnayan",
+    "modal": {
+      "text": "Di ko inakalang pipindutin mo... Karamihan, lumalampas lang.\nPero ikaw — may naramdaman.\nMag-usap tayo?",
+      "button": "Sumulat sa Orakulo"
+    }
+  },
+  "benefits": {
+    "title": "Bakit di maiiwasan ang Oraculux",
+    "description": "Di kami nangangako — nanghuhula kami. Kaya kami pinagkakatiwalaan:",
+    "cards": [
+      {
+        "title": "Aprubado ng espiritu",
+        "description": "“Aprubado ng mga shaman. Sinuri sa dalawang kurap.”"
+      },
+      {
+        "title": "Sinaunang dunong",
+        "description": "“Siglong kaalaman. Nasuri. Na-Oraculux.”"
+      },
+      {
+        "title": "May saysay ang kalokohan",
+        "description": "“Ang hulang walang lohika ang pinakatotoo.”"
+      },
+      {
+        "title": "Pati AI, di gets",
+        "description": "“Di laging kaya ng AI. Pero baka kaya ng Oraculux...”"
+      }
+    ]
+  },
+  "hiw": {
+    "title": "Enerhiyang landas ng tanong mo",
+    "quote": "“Di nagsisinungaling ang enerhiya. Di maiiwasan ang pagpapakahulugan.”",
+    "arrow": "palaso sa susunod na hakbang",
+    "steps": [
+      {
+        "title": "Padala ng impulso",
+        "hover": "“Brain waves: 3.3 Hz. Intensiyon ang lahat.”"
+      },
+      {
+        "title": "Quantum pre-translation",
+        "hover": "“Dumadaloy ang intensiyon sa astral na wika.”"
+      },
+      {
+        "title": "Espirituwal na ruta",
+        "hover": "“Dumaan sa mga Bukal na Nodo. Ruta, napili.”"
+      },
+      {
+        "title": "Paunang dekodigo",
+        "hover": "“Nalutas ang paradoks. Nag-ugnay ang diwa.”"
+      },
+      {
+        "title": "Sagot ng Orakulo",
+        "hover": "“May linaw na. Nahanap ng sagot ang naghahanap.”"
+      }
+    ]
+  },
+  "ritual": {
+    "title": "Tanungin ang Orakulo",
+    "description": "Hanapin ang sagot sa bumabagabag sa iyo.",
+    "hover": "Tawagin ang sagot",
+    "scanning": "Sinusuri ang astral na larangan..."
+  },
+  "oracle": {
+    "whenFindLove": {
+      "question": "Kailan ko mahahanap ang pag-ibig?",
+      "answers": [
+        "Kapag tumigil ka sa paghahanap",
+        "Malapit na. Sobra",
+        "Handa ka na?",
+        "Ikaw ang hinahanap mo"
+      ]
+    },
+    "whenKnowWant": {
+      "question": "Kailan ko malalaman ang tunay kong gusto?",
+      "answers": [
+        "Kapag napagod kang magkunwari",
+        "Darating ang sagot sa katahimikan",
+        "Sigurado kang gusto mong malaman?",
+        "Huli na para tanggihan ang totoo"
+      ]
+    },
+    "keepPuttingOff": {
+      "question": "Bakit lagi akong nagpapaliban?",
+      "answers": [
+        "Takot kang gawin nang totoo",
+        "Di pa handa ang panahon",
+        "Binabasa mo ito — di ka nagpapaliban",
+        "Tao ka, hindi alarm clock"
+      ]
+    },
+    "whatAhead": {
+      "question": "Ano ang naghihintay sa akin?",
+      "answers": [
+        "Ang bubuuin mo",
+        "Walang katapusang «baka»",
+        "Kape at mga kakaibang pagkakataon",
+        "Gusto mo ng spoiler?"
+      ]
+    },
+    "whyDoingThis": {
+      "question": "Bakit ko ginagawa ang lahat ng ito?",
+      "answers": [
+        "Dahil di mo kayang hindi gawin",
+        "Para balang araw, maunawaan",
+        "Mahilig ka lang sa drama",
+        "May kailangang gumawa nito"
+      ]
+    },
+    "rightTrack": {
+      "question": "Nasa tamang landas ba ako?",
+      "answers": [
+        "Kung nababahala ka — oo",
+        "Walang landas hangga't di ka lumalakad",
+        "Paano kung paikot lang?",
+        "Nilikha mo — kaya sa iyo"
+      ]
+    },
+    "whenBetter": {
+      "question": "Kailan gaganda ang lahat?",
+      "answers": [
+        "Kapag tumigil ka sa paghihintay",
+        "May linaw pagkatapos ng gulo",
+        "Gaganda, pero di mo mapapansin",
+        "Kahapon. Tingnan ang email"
+      ]
+    },
+    "whatDoLife": {
+      "question": "Ano'ng gagawin ko sa buhay ko?",
+      "answers": [
+        "Magsimula sa maliit — tuloy lang",
+        "Sundan ang ingay sa loob",
+        "Pag-isipan pagkatapos kumain",
+        "Haplusin ang pinakamalapit na pusa"
+      ]
+    }
+  },
+  "form": {
+    "title": "Magsalita — may makikinig",
+    "description": "“Nakikinig lang ang Orakulo kapag nabasag ang katahimikan.”",
+    "inputs": {
+      "name": "kilala ka bilang...",
+      "email": "landas@email.com",
+      "question": "dito nanginginig ang tanong mo..."
+    },
+    "button": {
+      "default": "Tanungin ang Orakulo",
+      "sending": "Dinadala sa mga bituin"
+    },
+    "response": "Naipadala ang mensahe mo. Hintayin ang sagot",
+    "error": {
+      "invalidEmail": "Pati mga bituin, di napagpapalit ang tuldok at @...",
+      "shortName": "Kailangan ng Orakulo ng pangalan...",
+      "emptyQuestion": "Nanghuhula ang Orakulo, pero di naririnig ang katahimikan.",
+      "server": "May nangyaring mali.",
+      "network": "Walang koneksiyon sa Orakulo."
+    },
+    "alt": {
+      "eye": "mata ng Oraculux",
+      "portalSvg": "astral na portal",
+      "successIcon": "tagumpay",
+      "warningIcon": "babala"
+    }
+  },
+  "constellationMap": {
+    "title": "Mga mensahe sa mga bituin",
+    "subline": "Bawat konstelasyon ay bumubulong ng katotohanan.",
+    "signs": {
+      "aquarius": "Aquarius",
+      "capricorn": "Capricorn",
+      "gemini": "Gemini",
+      "leo": "Leo",
+      "virgo": "Virgo",
+      "scorpio": "Scorpio",
+      "taurus": "Taurus",
+      "libra": "Libra",
+      "sagittarius": "Sagittarius",
+      "pisces": "Pisces",
+      "cancer": "Cancer",
+      "aries": "Aries"
+    },
+    "alt": {
+      "aquarius": "konstelasyon ng Aquarius",
+      "capricorn": "konstelasyon ng Capricorn",
+      "gemini": "konstelasyon ng Gemini",
+      "leo": "konstelasyon ng Leo",
+      "virgo": "konstelasyon ng Virgo",
+      "scorpio": "konstelasyon ng Scorpio",
+      "taurus": "konstelasyon ng Taurus",
+      "libra": "konstelasyon ng Libra",
+      "sagittarius": "konstelasyon ng Sagittarius",
+      "pisces": "konstelasyon ng Pisces",
+      "cancer": "konstelasyon ng Cancer",
+      "aries": "konstelasyon ng Aries"
+    },
+    "desc": {
+      "aquarius": ["Aquarius", "ideya, hinaharap, linaw"],
+      "capricorn": ["Capricorn", "tagumpay, suwerte, pilosopiya"],
+      "gemini": ["Gemini", "pagpili, isip, dualidad"],
+      "leo": ["Leo", "dangal, silakbo, katanyagan"],
+      "virgo": ["Virgo", "kaayusan, pokus, lohika"],
+      "scorpio": ["Scorpio", "lalim, pagbabago, pagnanasa"],
+      "taurus": ["Taurus", "ginhawa, yaman, ugat"],
+      "libra": ["Libra", "balanse, ganda, katotohanan"],
+      "sagittarius": ["Sagittarius", "daan, galaw, pananaw"],
+      "pisces": ["Pisces", "panaginip, damdamin, kaluluwa"],
+      "cancer": ["Cancer", "tahanan, pag-aaruga, puso"],
+      "aries": ["Aries", "lakas, enerhiya, panganib"]
+    }
+  },
+  "graffiti": {
+    "1": "“I-off at i-on mo.”",
+    "2": "“Di sila naging tapat.”",
+    "3": "“Depende sa ikatlong bato.”",
+    "4": "“Di pa oras... Malapit na.”",
+    "5": "“Ipinagmamalaki ka nila noon.”",
+    "6": "“Mahirap... pero sulit.”",
+    "7": "“Maiintindihan mo pagdating.”",
+    "8": "“Tama ang pinili mo.”",
+    "9": "“Dapat nakinig ka.”",
+    "10": "“Matapang. Kaduda-duda, pero matapang.”",
+    "11": "“Pati ako, di ko gets.”",
+    "12": "“Napansin niya.”",
+    "13": "“Di mo dapat nakita ito.”",
+    "14": "“Mag-ingat sa katahimikang agad pumapayag.”",
+    "15": "“Alam mo na ang sagot.”",
+    "16": "“Nagsinungaling ang salamin.”",
+    "17": "“Iniisip ka pa rin nila.”",
+    "18": "“Oo. Hindi. Baka. Tanong ulit, walang Mercury.”",
+    "19": "“Huli na ang lahat.”",
+    "20": "“Hindi matapos magbago ang ilog.”",
+    "21": "“May naghihintay pa rin.”",
+    "22": "“Maling dimensiyon ang tinatanong mo.”",
+    "23": "“Di mo dapat nalaman.”",
+    "errorDefault": "Error 404: walang natagpuang linaw.",
+    "errorHover": "Nire-restart ng sistema ang kamalayan"
+  },
+  "footer": {
+    "nav": {
+      "ask": "Tanungin ang Orakulo",
+      "commonQuestion": "Pinakakaraniwang tanong",
+      "sources": "Pinagmulan ng mga sagot"
+    },
+    "links": {
+      "support": "Ilibre ng kape ang Orakulo"
+    },
+    "about": {
+      "handcrafted": "🔮 Nilikha sa lilim ng mga bituin",
+      "noAiHarmed": "✨ Walang AI na nasaktan sa paglikha ng hulang ito"
+    },
+    "copyright": {
+      "main": "© 2025 Oraculux — Laging nagmamasid",
+      "alt": "© Oraculux — Magtiwala sa di nakikita"
+    },
+    "easterEgg": "Bukas pa rin ang portal.",
+    "alt": {
+      "coffee": "tasa ng kape"
+    }
+  }
+}

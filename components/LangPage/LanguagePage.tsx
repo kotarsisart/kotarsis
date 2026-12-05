@@ -18,11 +18,7 @@ interface LanguagePageProps {
 }
 
 /**
- * Language selection modal.
- *
- * – Groups languages by main/sub categories
- * – Persists selected locale
- * – Uses exit animation before unmount
+ * Persists selected locale на Notifies parent when a language is selected.
  */
 export default function LanguagePage({
   onClose,
@@ -30,22 +26,22 @@ export default function LanguagePage({
   messages,
 }: LanguagePageProps) {
 
-  skipNextPreloader();
-
+  
   const [leaving, setLeaving] = useState(false);
-
+  
   function close() {
     setLeaving(true);
     setTimeout(() => onClose(), 300);
   }
-
+  
   function selectLanguage(code: string) {
     const lang = languages.find((l) => l.code === code);
     if (!lang) return;
-
+    
     // UI closes
     setLeaving(true);
     setTimeout(() => {
+      skipNextPreloader();
       onSelect(lang.routeCode);
     }, 300);
   }
@@ -65,10 +61,8 @@ export default function LanguagePage({
     return acc;
   }, {} as Record<LanguageItem["mainGroup"], Record<string, LanguageItem[]>>);
 
-  const enabledLocales = Object.keys(messages);
-
   function isEnabled(lang: LanguageItem) {
-    return enabledLocales.includes(lang.routeCode);
+    return Object.hasOwn(messages, lang.routeCode);
   }
 
   return (

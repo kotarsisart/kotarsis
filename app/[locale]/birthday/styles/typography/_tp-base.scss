@@ -1,6 +1,6 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Balsamiq Sans", "Comfortaa Variable", "Manrope Variable", "Inter Variable", sans-serif;
+  --font-primary: "Jua", "Balsamiq Sans", "Comfortaa Variable", "Manrope Variable", "Inter Variable", sans-serif;
 
   /* === FONT WEIGHTS === */
   --font-weight-light: 300;
@@ -24,4 +24,38 @@ h1, h2, h3, h4, h5, h6 {
   -moz-osx-font-smoothing: grayscale;
   font-family: var(--font-primary);
   font-weight: var(--font-weight-regular);
+}
+
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "Zen Maru Gothic",
+    "M PLUS Rounded 1c",
+    sans-serif;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "Balsamiq Sans",
+    "Jua",
+    "Gowun Dodum",
+    sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary:
+    "Balsamiq Sans",
+    "Jua",
+    "Chiron GoRound TC Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary:
+    "Balsamiq Sans",
+    "Jua",
+    "ZCOOL KuaiLe",
+    "LXGW WenKai",
+    sans-serif;
 }

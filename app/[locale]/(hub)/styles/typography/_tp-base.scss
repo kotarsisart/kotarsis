@@ -1,6 +1,10 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Manrope", "Inter" sans-serif;
+  --font-primary:
+    "M PLUS Rounded 1c",
+    "Manrope Variable",
+    "Inter Variable",
+    sans-serif;
 
   /* === FOR PROJECTS === */
   --font-oraculux: "Cinzel Variable", serif;
@@ -25,7 +29,7 @@
 
 body {
   font-family: var(--font-primary);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-medium);
   color: var(--text-primary);
   line-height: var(--line-height-default);
   -webkit-font-smoothing: antialiased;

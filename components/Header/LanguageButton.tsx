@@ -1,7 +1,5 @@
-"use client";
-
 import { useI18n } from "@/data/I18nProvider";
-import { languages } from "@/data/languages";
+import { languageConfig, type Locale } from "@/data/locales";
 
 import LangGlobe from "@/icons/LangGlobe";
 
@@ -14,22 +12,22 @@ export default function LanguageButton({
 }: LanguageButtonProps) {
   const { locale } = useI18n();
 
-  const langObj = languages.find(
-    (l) => l.routeCode === locale
-  );
+  const language =
+    locale in languageConfig
+      ? languageConfig[locale as Locale]
+      : null;
 
   return (
-    <div
+    <button
+      type="button"
       className="header__langs"
       onClick={onClick}
     >
-      <p className="header__langs-text">
-        {langObj?.name ?? locale.toUpperCase()}
-      </p>
+      <span className="header__langs-text">
+        {language?.name ?? locale.toUpperCase()}
+      </span>
 
-      <LangGlobe
-        className="header__langs-icon"
-      />
-    </div>
+      <LangGlobe className="header__langs-icon" />
+    </button>
   );
 }

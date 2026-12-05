@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "title": "CENSORED — AI-Powered na Pag-optimize ng Tauhan",
+    "description": "Pahusayin ang kahusayan ng organisasyon gamit ang pagsusuri ng asal, emosyonal na scalability, at matalinong automation.",
+    "keywords": "AI, pag-optimize ng tauhan, produktibidad ng empleyado, pagsusuri ng asal, emosyonal na kahusayan, automation, pamamahala ng kumpanya, censored, kotarsis",
+    "siteName": "CENSORED"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng Censored"
+  },
+  "header": {
+    "logo": {
+      "projectName": "Censored",
+      "projectAlt": "logo ng Censored",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo ng kotarsis",
+      "langSelect": "Pumili ng wika"
+    }
+  },
+  "hero": {
+    "title": "Alisin ang \n salik ng tao. \nHabambuhay.",
+    "description": "Sinusuri ng CENSORED ang mga empleyado, hinuhulaan ang paglihis ng asal, at unti-unting pinapalitan ang desisyon ng tao ng isang predictive management system.",
+    "cards": {
+      "1": {
+        "title": "Mas mabuti ang katiyakan kaysa kalayaan."
+      },
+      "2": {
+        "title": "Mas mabuti ang kahusayan kaysa personalidad."
+      },
+      "3": {
+        "title": "Mas mabuti ang algorithm kaysa tao."
+      }
+    },
+    "conclusion": "Matapos ipatupad ang CENSORED, matagumpay naming napalitan ang apat na senior development team."
+  },
+  "trust": {
+    "label": "PINAGKAKATIWALAAN SA BUONG MUNDO",
+    "title": "Pinagkakatiwalaan ng mga modernong kumpanya sa buong mundo",
+    "description": "Tinutulungan ng CENSORED ang mga organisasyong pataasin ang produktibidad, i-automate ang pamamahala ng tauhan, at bawasan ang pagiging hindi mahulaan ng tao.",
+    "cards": {
+      "1": "Mas mataas na pagsunod ng empleyado",
+      "2": "Mas kaunting emosyonal na talakayan",
+      "3": "Na-optimize na profile ng empleyado",
+      "4": "Matagumpay na napalitan ang mga senior team"
+    }
+  },
+  "features": {
+    "label": "MGA FEATURE NG PLATFORM",
+    "title": "Dinisenyo para sa malawakang pag-optimize ng tauhan",
+    "description": "Pinagsasama ng CENSORED ang AI, pagsusuri ng asal, at predictive management upang mapahusay ang kahusayan ng mga modernong organisasyon.",
+    "cards": {
+      "1": {
+        "title": "Paghula sa burnout",
+        "description": "Tinutukoy ang emosyonal na pagkapagod bago makaapekto sa quarterly results ang pag-alis ng empleyado."
+      },
+      "2": {
+        "title": "Pagpapaikli ng meeting gamit ang AI",
+        "description": "Ginagawang emosyonal na episyenteng katahimikan ang tatlong oras na meeting."
+      },
+      "3": {
+        "title": "Pagresolba sa alitan ng mga designer",
+        "description": "Awtomatikong ipinapasa ang responsibilidad sa mga frontend developer."
+      }
+    }
+  },
+  "hiw": {
+    "label": "PAANO ITO GUMAGANA",
+    "title": "Walang-aberyang pag-optimize ng tauhan gamit ang AI.",
+    "description": "Sinusuri ng CENSORED ang asal ng empleyado, hinuhulaan ang emosyonal na kawalan ng kahusayan, at ino-automate ang pamamahala ng produktibidad.",
+    "steps": {
+      "1": {
+        "title": "I-upload ang datos ng empleyado",
+        "description": "Mag-import ng behavioral metrics, pattern ng komunikasyon, at datos ng produktibidad."
+      },
+      "2": {
+        "title": "Pagsusuri ng emosyon gamit ang AI",
+        "description": "Awtomatikong tinutukoy ng CENSORED ang emosyonal na kawalang-tatag at mga problema sa pakikipag-ugnayan."
+      },
+      "3": {
+        "title": "Proseso ng pag-optimize",
+        "description": "Inaayos muli ng platform ang workflow para sa pinakamataas na katatagan ng operasyon."
+      },
+      "4": {
+        "title": "Awtomatikong pamamahala",
+        "description": "Nagiging hindi na sulit sa gastos ang pangangasiwa ng tao."
+      }
+    }
+  },
+  "careers": {
+    "label": "MGA KARERA",
+    "title": "Buuin ang kinabukasan ng pag-optimize ng tauhan.",
+    "description": "Sumali sa mabilis na lumalagong team na nakatuon sa scalable na pakikipag-ugnayan, emosyonal na kahusayan, at produktibidad na pinapatakbo ng AI.",
+    "benefits": {
+      "1": {
+        "title": "Flexible na oras ng trabaho",
+        "description": "Magtrabaho kahit kailan. Mas mabuti kung palagi."
+      },
+      "2": {
+        "title": "Malusog na kultura ng kumpanya",
+        "description": "Sinusuri ang emosyonal na kawalang-tatag sa quarterly performance review."
+      },
+      "3": {
+        "title": "Mabilis na pag-angat sa karera",
+        "description": "Nakadepende ang bilis ng promosyon sa perception metrics ng management."
+      },
+      "4": {
+        "title": "Kompetitibong kompensasyon",
+        "description": "Nananatiling kompetitibo sa emosyonal na antas ang kompensasyon sa kasalukuyang merkado."
+      }
+    },
+    "vacancy": {
+      "label": "BAKANTENG POSISYON",
+      "title": "Junior Frontend Developer",
+      "description": "Sumali sa aming dynamic na product environment at tumulong baguhin ang emosyonal na scalable na user experience para sa mga corporate AI system."
+    },
+    "requirements": {
+      "title": "MGA KINAKAILANGAN",
+      "list": {
+        "years": "4+ taong propesyonal na karanasan sa React",
+        "passion": "Tunay na pagmamahal sa mabilis magbagong kapaligiran",
+        "mindset": "Emosyonal na matatag na pag-iisip",
+        "shifting": "Kakayahang magtrabaho sa pabago-bagong inaasahan",
+        "burnout": "Handang tawaging career growth ang burnout"
+      }
+    },
+    "applicationFlow": {
+      "title": "PROSESO NG PAGPILI",
+      "description": "Karaniwang haba ng interview: 4–7 emosyonal na adaptive na yugto.",
+      "button": "Simulan ang career journey",
+      "response": "Tinatayang oras ng sagot: 2 hanggang 14 na business month."
+    },
+    "form": {
+      "title": "APPLICATION FORM",
+      "candidate": "Pagsusuri ng kandidato",
+      "reading": "Talagang binabasa namin ang lahat ng nakakabagot mong mensahe para malaman kung bagay ka sa aming team.",
+      "fullName": "Buong pangalan",
+      "optimazedIdentity": "Na-optimize na identidad",
+      "believableResponse": "Mangyaring magbigay ng kapani-paniwalang sagot batay sa iyong passion.",
+      "workWithUs": "Bakit mo gustong magtrabaho sa amin?",
+      "button": "Isumite ang aplikasyon"
+    },
+    "status": {
+      "title": "STATUS NG APLIKASYON",
+      "emotionalCompability": "Sinusuri ang emosyonal na compatibility...",
+      "ourAi": "Sinusuri ng aming AI system ang iyong psychological fit sa mabilis magbagong corporate environment."
+    },
+    "final": {
+      "title": "PINAL NA DESISYON",
+      "emotionalSynchronization": "Tinatayang antas ng emosyonal na synchronization:"
+    },
+    "applicationStages": {
+      "resumeUploaded": "Na-upload ang résumé",
+      "aiParsed": "Naproseso ng AI ang aplikasyon",
+      "recruiterOpened": "Binuksan ng recruiter ang profile mo",
+      "enthusiasmScore": "Nakalkula ang enthusiasm score",
+      "emotionalReview": "Ipinasa sa emosyonal na pagsusuri",
+      "teamLead": "Humiling ang team lead ng cultural fit assessment",
+      "crossDepartment": "Sinimulan ang cross-department approval",
+      "salaryExpectations": "Nagdulot ng talakayan ang inaasahang sahod",
+      "recruitmentPriorities": "Pansamantalang nagbago ang hiring priorities",
+      "holdingPhase": "Inilipat sa strategic waiting phase"
+    },
+    "randomEvents": {
+      "recruiterReturned": "Bumalik ang recruiter mula sa coffee break",
+      "departmentShifted": "Biglang nagbago ang priorities ng departamento",
+      "applicationEntered": "Nasa passive review na ang aplikasyon mo",
+      "meeting": "May nakatakdang meeting tungkol sa aplikasyon mo",
+      "globalMarket": "Naapektuhan ng global market uncertainty ang bilis ng hiring"
+    },
+    "finalResults": {
+      "applicationPromising": "Nananatiling promising ang aplikasyon mo. Wala pang nakaplanong susunod na hakbang.",
+      "internalCandidate": "Isang internal candidate ang biglang nagpakita ng mas mataas na cultural fit.",
+      "profileDistributed": "Matagumpay na naipamahagi ang profile mo sa aming mga HR partner.",
+      "recruitmentActivity": "Tahimik na natigil ang recruitment activity.",
+      "aiPredicted": "Hinulaan ng AI na kulang ang iyong pangmatagalang emosyonal na scalability."
+    }
+  },
+  "pricing": {
+    "label": "MGA PRESYO",
+    "title": "Piliin ang iyong estratehiya sa pag-automate ng tauhan.",
+    "description": "Palawakin ang emosyonal na kahusayan ng organisasyon gamit ang flexible na AI management plans.",
+    "plans": {
+      "month": "buwan",
+      "custom": "CUSTOM",
+      "button": "Simulan ang pag-optimize",
+      "popular": "PINAKA-\nPOPULAR",
+      "starter": {
+        "title": "Starter",
+        "description": "Palitan ang isang emosyonal na hindi matatag na manager.",
+        "features": {
+          "tracking": "Basic na pagsubaybay sa produktibidad",
+          "burnout": "Lingguhang pagsusuri ng burnout",
+          "summaries": "AI-generated na performance report",
+          "limitedSync": "Limitadong emosyonal na synchronization"
+        }
+      },
+      "growth": {
+        "title": "Growth",
+        "description": "Perpekto para palawakin ang corporate anxiety.",
+        "features": {
+          "monitoring": "Advanced na pagsubaybay sa tauhan",
+          "moralePrediction": "Real-time na paghula sa morale",
+          "aiNotifications": "Passive-aggressive na AI notifications",
+          "departmentSync": "Synchronization ng mga departamento",
+          "productivity": "Emergency na interbensyon sa produktibidad"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "description": "Kumpletong pag-optimize ng asal.",
+        "features": {
+          "replacement": "Pagpapalit sa personalidad ng manager",
+          "prevention": "Predictive na pag-iwas sa pag-alis ng empleyado",
+          "adaptiveSystems": "Emosyonal na adaptive na KPI systems",
+          "internalRestructuring": "AI-powered na internal restructuring",
+          "scalability": "Walang limitasyong psychological scalability"
+        }
+      }
+    },
+    "modal": {
+      "label": "PAGBILI NG ENTERPRISE",
+      "title": "Pagbili ng Enterprise License",
+      "description": "Paumanhin, pansamantalang hindi maaaring kumpletuhin ang pagbili. \nAng espesyalistang namahala sa payment system integration ay nagpakita ng hindi sapat na emosyonal na compatibility sa kultura ng kumpanya.\nMatapos ang matagumpay na pag-optimize, wala kaming mahanap na developer na maaaprubahan ng aming candidate evaluation system.\nPatuloy kaming naghahanap. \nSalamat sa iyong pasensya.\n",
+      "status": "STATUS",
+      "lookingFor": "Naghahanap ng Frontend Developer",
+      "problem": "Nagpakita ng senyales ng malayang pag-iisip ang huling kandidato.",
+      "aboutRole": "Kung marunong kang mag-attach ng event handlers at handang isuko ang emosyonal na kalayaan, tingnan ang aming mga bakanteng posisyon.",
+      "buttons": {
+        "close": "Isara",
+        "goToVacancy": "Tingnan ang mga trabaho"
+      }
+    }
+  },
+  "report": {
+    "label": "AI-GENERATED REPORT",
+    "title": "Matagumpay na natukoy ng aming modelo ang pangunahing sanhi ng kawalan ng kahusayan:",
+    "answer": "Pagiging hindi mahulaan ng tao",
+    "description": "Ang seksiyong ito ay ganap na ginawa ng aming internal optimization system. Hindi na kailangan ng pagsusuri ng tao.",
+    "values": {
+      "removed": "INALIS"
+    },
+    "cards": {
+      "satisfaction": {
+        "title": "KASIYAHAN NG EMPLEYADO",
+        "description": "Imposible ayon sa estadistika."
+      },
+      "burnout": {
+        "title": "AVERAGE NA BURNOUT",
+        "description": "Gumagawa na ngayon ng enerhiya ang mga empleyado."
+      },
+      "balance": {
+        "title": "WORK-LIFE BALANCE",
+        "description": "Hindi na nakaaapekto sa produktibidad."
+      },
+      "confidence": {
+        "title": "KUMPIYANSA NG AI",
+        "description": "Hindi sinuri ang kalidad ng pangangatwiran."
+      },
+      "happiness": {
+        "title": "KALIGAYAHAN NG SHAREHOLDERS",
+        "description": "Naabot ang layunin."
+      },
+      "humanity": {
+        "title": "NATIRANG PAGKATAO",
+        "description": "Sapat para sa operasyon."
+      }
+    },
+    "optimization": {
+      "title": "RESULTA NG PAG-OPTIMIZE",
+      "description": "Matapos suriin ang limang taon ng corporate data, natukoy ng aming modelo ang pangunahing pinagmumulan ng kawalan ng kahusayan sa organisasyon.\n\nInirerekomendang aksiyon:\n\nAlisin ang lahat ng hindi kailangang variable."
+    },
+    "root": {
+      "title": "NATUKOY ANG SANHI",
+      "answer": "Mga tao."
+    }
+  },
+  "victory": {
+    "title": "Matagumpay na na-optimize ang kinabukasan.",
+    "description": "Matapos ang maraming taon ng pagsusuri, automation, at pag-optimize ng tauhan, nakamit na ng aming mga system ang matatag na balanse sa pagitan ng produktibidad at kawalang-halaga ng tao.",
+    "achievements": {
+      "thoughtReduced": "Nabawasan ang malayang pag-iisip",
+      "workplace": "Tumaas ang pagsunod sa kumpanya",
+      "emotionalVariance": "Napatatag ang emosyonal na pagbabago",
+      "humanComplexity": "Inalis ang pagiging komplikado ng tao",
+      "shareholderExpectations": "Nalampasan ang inaasahan ng shareholders"
+    },
+    "note": {
+      "title": "INTERNAL NA MEMO",
+      "unauthorizedThought": "Hindi kailanman kinailangang pagbutihin ang sistema.\n\nAng mga tao lang sa loob nito."
+    }
+  },
+  "bubbleCta": {
+    "unread": "1 hindi pa nabasang emosyonal na alerto",
+    "pending": "Naghihintay ng pag-apruba sa asal."
+  },
+  "newsletter": {
+    "label": "PAG-SYNC NG \nNEWSLETTER",
+    "title": "Manatiling emosyonal na naka-sync sa corporate innovation.",
+    "description": "Tumanggap ng productivity insights, burnout reports, emosyonal na adaptive reminders, at AI-generated na strategic optimism diretso sa iyong inbox.",
+    "submitButton": {
+      "analyzing": "Sinusuri ang behavioral profile...",
+      "accept": "Tanggapin ang tuloy-tuloy na pag-optimize"
+    },
+    "warning": "Maaaring dumalas ang komunikasyon sa mga panahong emosyonal na sensitibo. May mga synchronization process na hindi na mapipigil kapag nagsimula.",
+    "benefits": {
+      "burnoutInsights": "Lingguhang burnout insights",
+      "productivityAlerts": "Emergency productivity alerts",
+      "hesitationMonitoring": "Pagsubaybay sa pag-aalinlangan",
+      "executiveObservation": "Executive-level na psychological monitoring"
+    },
+    "subscription": {
+      "label": "STATUS NG SUBSCRIPTION",
+      "title": "Nagsimula na ang emosyonal na synchronization.",
+      "behavioralProfile": "Matagumpay na naisama ang iyong behavioral profile sa aming tuloy-tuloy na optimization systems.",
+      "communication": "Maaaring dumalas ang komunikasyon sa mga panahong emosyonal na sensitibo.",
+      "monitoring": "Aktibo ang monitoring",
+      "unresolvedNotifications": "Walang natukoy na hindi pa nareresolbang emosyonal na notification."
+    },
+    "notifications": {
+      "profileCreated": {
+        "title": "Nagawa na ang iyong emotional synchronization profile."
+      },
+      "hesitationPatterns": {
+        "title": "Napansin namin ang kakaibang pag-aalinlangan mo habang nag-i-scroll."
+      },
+      "continueSynchronization": {
+        "title": "Gusto mo bang ipagpatuloy ang emosyonal na synchronization?"
+      },
+      "emotionalScalability": {
+        "title": "Gaano ka ka-scalable sa emosyon ngayon?"
+      },
+      "engagementMetrics": {
+        "title": "Umiiral lang ang notification na ito para pataasin ang engagement metrics."
+      },
+      "enterpriseBullshit": {
+        "title": "Binabati ka namin. Nag-subscribe ka sa corporate notification spam."
+      },
+      "recruiterForgot": {
+        "title": "Tiningnan ng recruiter ang profile mo 8 buwan na ang nakalipas at nakalimutang sumagot."
+      },
+      "burnoutThresholds": {
+        "title": "Nasa kumikitang antas pa rin ang iyong burnout metrics."
+      },
+      "leadershipPotential": {
+        "title": "Ang emosyonal na pagkapagod ay muling inuri bilang leadership potential."
+      },
+      "synchronizationProcesses": {
+        "title": "May mga synchronization process na hindi na mapipigil kapag nagsimula."
+      }
+    },
+    "buttons": {
+      "continue": "Magpatuloy",
+      "improve": "Magbabago ako",
+      "absolutely": "Talaga",
+      "mandatoryAcceptance": "Sapilitang pagsang-ayon",
+      "continueAnyway": "Ituloy pa rin",
+      "fairEnough": "Makatarungan",
+      "painfullyAccurate": "Masakit pero totoo",
+      "okay": "Sige",
+      "inspiring": "Nakaka-inspire",
+      "understood": "Naintindihan"
+    }
+  },
+  "footer": {
+    "title": "Nakamit ang lahat ng layunin.",
+    "links": {
+      "support": "Suportahan ang hindi maiiwasan"
+    },
+    "copyright": "© 2026 CENSORED. Sinusuri namin ang mga alternatibong configuration ng workforce.",
+    "coffeeAlt": "tasa ng kape ng CENSORED"
+  }
+}

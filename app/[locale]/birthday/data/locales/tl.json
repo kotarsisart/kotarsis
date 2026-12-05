@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — Gumawa ng Birthday Card!",
+    "description": "Gumawa ng espesyal na birthday card para sa taong mahalaga sa iyo at batiin siya sa kanyang kaarawan!",
+    "keywords": "kaarawan, pagbati, birthday card, selebrasyon, regalo, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Preview na larawan ng Birthday Capsule"
+  },
+  "preloader": {
+    "kotarsisAlt": "logo ng kotarsis",
+    "projectAlt": "logo ng Birthday Capsule"
+  },
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "logo ng Birthday Capsule",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "logo ng kotarsis",
+      "langSelect": "Pumili ng wika"
+    }
+  },
+  "input": {
+    "title": "Sino ang babatiin mo?",
+    "name": "Pangalan (o palayaw)",
+    "from": "Mula kay",
+    "birthday": "Petsa ng kapanganakan",
+    "age": "Edad",
+    "message": "Mensahe",
+    "submit": "Gumawa ng pagbati",
+    "resultTitle": "Handa na ang link mo!",
+    "copy": "Kopyahin",
+    "preview": "Silipin",
+    "error": {
+      "failAlt": "babala",
+      "invalidAge": "Maglagay ng wastong edad",
+      "required": "Ilagay ang edad o petsa"
+    }
+  },
+  "hero": {
+    "title": "Maligayang Kaarawan",
+    "subtitle": "Espesyal ang pagbating ito para sa iyo 🎂",
+    "from": "Pagbati mula kay {{name}}",
+    "messageTitle": "May gustong sabihin si {{name}}:",
+    "defaultFrom": "Isang espesyal na tao",
+    "defaultMessage": "Sana'y mapasaiyo ang lahat ng pinakamabuti!",
+    "altCelebratingIcon": "icon ng pagdiriwang"
+  },
+  "facts": {
+    "title": "Alam mo ba?",
+    "liveAlready": "Nabuhay ka na nang",
+    "days": "araw",
+    "hoursApprox": "Katumbas ito ng humigit-kumulang",
+    "hours": "oras",
+    "heartbeats": "Tumibok na ang puso mo nang",
+    "beats": "beses",
+    "populationBorn": "Mula nang ipanganak ka, nadagdagan ng",
+    "people": "tao ang mundo",
+    "stage": "Nasa yugto ka ng",
+    "stages": {
+      "childhood": "Pagkabata",
+      "teen": "Pagbibinata at pagdadalaga",
+      "youth": "Kabataan",
+      "maturity": "Pagtanda",
+      "experience": "Karanasan"
+    },
+    "outro": {
+      "line1": "At simula pa lang ito,",
+      "line2": "marami pang taon ang darating"
+    },
+    "altBirthdayStar": "bituin ng kaarawan"
+  },
+  "footer": {
+    "title": "Maligayang Kaarawan!",
+    "links": {
+      "support": "Suportahan ang mga sandaling ito"
+    },
+    "copyright": "© 2026 Birthday Capsule. Higit ka pa sa isang petsa.",
+    "coffeeAlt": "tasa ng kape ng Birthday Capsule"
+  }
+}

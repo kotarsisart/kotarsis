@@ -26,6 +26,7 @@
   &__promotion {
     --availability-promotion-zone: #f66f07;
     @include mx.centered;
+    width: 100%;
     background-color: var(--availability-promotion-zone);
     padding-block: s.$space-s;
     overflow-x: hidden;
