@@ -29,6 +29,15 @@ import "@fontsource/shippori-mincho/800.css";
 import "@fontsource/gowun-batang/400.css";
 import "@fontsource/gowun-batang/700.css";
 
+import "@fontsource-variable/m-plus-1-code/wght.css";
+import "@fontsource/nanum-gothic-coding/400.css";
+import "@fontsource/nanum-gothic-coding/700.css";
+
+import "@fontsource/lxgw-wenkai/500.css";
+
+import "@fontsource/lxgw-wenkai-mono-tc/400.css";
+import "@fontsource/lxgw-wenkai-mono-tc/700.css";
+
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
 
 import type { Metadata } from "next";

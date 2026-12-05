@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Redacted — このエラーは修正できない",
+    "description": "コントロールを失うことをテーマにしたデジタル体験。もっと強く押して。もっと速くクリックして。もう一度試して。Redactedは、システムエラーの裏に潜む混沌を探ります。",
+    "keywords": "redacted, エラー, 受容, 否認, 怒り, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Redactedのプレビュー画像"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsisのロゴ",
+    "projectAlt": "Redactedプロジェクトのロゴ"
+  },
+
+  "entry": {
+    "title": "おっと、問題が発生しました。",
+    "subline": "こんな始まり方をするはずじゃなかった。",
+    "paragraph": "でも、ここに来たのなら——あなたなら直せるかもしれません。",
+    "button": "続ける"
+  },
+
+  "contrast": {
+    "title": "ページの表示がおかしい",
+    "text": "コントラストを調整してみて",
+    "button": "次へ"
+  },
+
+  "focus": {
+    "title": "おっと、mainボタンが消えました",
+    "subline": "代わりになるボタンを選んで",
+    "button": "main"
+  },
+
+  "clarity": {
+    "phrase": "すべては制御下にある",
+    "hint": "現実をつかまえて",
+    "subHint": "（押し続けて）"
+  },
+
+  "ship": {
+    "text": "これで十分",
+    "cupHintAlt": "目標位置",
+    "cupMoveAlt": "動かせるトロフィー"
+  },
+
+  "header": {
+    "logo": {
+      "projectAlt": "Redactedプロジェクトのロゴ",
+      "kotarsisAlt": "kotarsisのロゴ",
+      "languageIconAlt": "言語を選択"
+    }
+  },
+
+  "hero": {
+    "projectAlt": "Redactedプロジェクトのシンボル",
+    "title": "Redacted?",
+    "subline": "予期されていた不具合。",
+    "button": {
+      "default": "受け入れる",
+      "hover": "受け入れる？",
+      "accepted": "受け入れた"
+    },
+    "errors": [
+      "エラーは失敗ではない",
+      "エラーは情報だ",
+      "エラーは一歩だ"
+    ]
+  },
+
+  "denial": {
+    "title": "すべて正常です",
+    "checks": [
+      {
+        "id": "system",
+        "title": "システムチェック",
+        "result": "システムは正常に動作しています"
+      },
+      {
+        "id": "issues",
+        "title": "不具合チェック",
+        "result": "重大な問題は見つかりませんでした"
+      },
+      {
+        "id": "loading",
+        "title": "読み込みチェック",
+        "result": "読み込みは安定しています"
+      }
+    ],
+    "outro": "すべてのチェックに合格しました。\n（警告を1件無視しました）"
+  },
+
+  "anger": {
+    "title": "主導権を取り戻せ",
+    "subline": "全部直せ。やり方はわかっているだろう。",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "今すぐ直せ！",
+      "second": "すべて正常だ",
+      "third": "それで何が変わる？",
+      "fourth": "これは修復じゃない。\nただの怒りだ。"
+    }
+  },
+
+  "bargaining": {
+    "title": "あと少しで動く",
+    "subline": "もっと安全な方法があるとしたら？",
+    "select": "役に立ちそうなものを選んで。",
+    "press": "何かが変わると思うなら、applyを押して。",
+    "button": "apply changes",
+    "loading": "選択したオプションを適用中…",
+    "processing": "処理中…",
+    "options": {
+      "enableFallback": "代替機能を有効化",
+      "reduceLoad": "負荷を減らす",
+      "safeMode": "セーフモード",
+      "retryGently": "慎重に再試行"
+    },
+    "altCheck": "選択状態のインジケーター"
+  },
+
+  "overflow": {
+    "title": [
+      "私たちはいつも",
+      "すべてを制御しなければならないの？"
+    ],
+    "square": "私たちは完璧を求めすぎている。",
+    "triangle": [
+      "私たちは",
+      "苦しくても",
+      "自分自身を",
+      "無理に",
+      "押し縮める",
+      "˚"
+    ],
+    "triangleAlt": "三角形",
+    "circle": [
+      "でも、たまには",
+      "枠を越えてもいいんじゃない？"
+    ]
+  },
+
+  "depression": {
+    "title": "応答なし",
+    "text1": "応答なし",
+    "text2": "もう待たなくていい",
+    "text3": "相変わらず",
+    "text4": "何も変わらない",
+    "text5": "意味なんてない",
+    "text6": "違いなんてない",
+    "text7": "どこにもたどり着かない",
+    "text8": "何も変わっていない",
+    "text9": "効果なし",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+
+  "acceptance": {
+    "title": "まだ機能している",
+    "factsLeft": [
+      "これでもいい",
+      "まだ動いている"
+    ],
+    "factsRight": [
+      "いくつかのエラーは残っている",
+      "これ以上の対応は必要ない"
+    ],
+    "note": [
+      "このプロジェクトは何度も壊れた。",
+      "予定どおりには動かなかった。",
+      "それこそが、このプロジェクトの意味だった。"
+    ],
+    "conclusion": {
+      "crossed": "直すことは、消すことじゃない。",
+      "underline": "直すことは、受け入れて一つにすること。"
+    },
+    "restart": "いつでも最初からやり直せる。何も最終的に決まったわけじゃない"
+  },
+
+  "footer": {
+    "title": "レポート終了。",
+    "links": {
+      "support": "不完全さを応援する"
+    },
+    "copyright": "© 2026 Redacted. エラーを中心に生まれたプロジェクト。",
+    "coffeeAlt": "Redactedのコーヒーカップ"
+  }
+}

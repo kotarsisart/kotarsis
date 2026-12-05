@@ -25,3 +25,33 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
   font-weight: var(--font-weight-regular);
 }
+
+:root[data-script="japanese"] {
+  --font-primary:
+    "JetBrains Mono Variable",
+    "M PLUS 1 Code Variable",
+    "Noto Sans JP Variable",
+    monospace;
+}
+
+:root[data-script="hangul"] {
+  --font-primary:
+    "JetBrains Mono Variable",
+    "Nanum Gothic Coding",
+    "Noto Sans KR Variable",
+    monospace;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary:
+    "Exo 2 Variable",
+    "Noto Sans SC Variable",
+    sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary:
+    "Exo 2 Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
+}

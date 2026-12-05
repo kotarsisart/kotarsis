@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Redacted — 这个错误无法修复",
+    "description": "一场关于失去控制的数字体验。再用力按一点。再快一点点击。再试一次。Redacted 探索隐藏在系统错误背后的混乱。",
+    "keywords": "redacted, 错误, 接纳, 否认, 愤怒, kotarsis",
+    "siteName": "Redacted",
+    "imgAlt": "Redacted 预览图片"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis 标志",
+    "projectAlt": "Redacted 项目标志"
+  },
+
+  "entry": {
+    "title": "糟糕，出错了。",
+    "subline": "事情本不该这样开始。",
+    "paragraph": "但既然你来了——也许你能帮忙修好它。",
+    "button": "继续"
+  },
+
+  "contrast": {
+    "title": "页面看起来不太对劲",
+    "text": "试着调整对比度",
+    "button": "下一步"
+  },
+
+  "focus": {
+    "title": "糟糕，我们的 main 按钮不见了",
+    "subline": "选一个来代替它",
+    "button": "main"
+  },
+
+  "clarity": {
+    "phrase": "一切尽在掌控",
+    "hint": "紧握现实",
+    "subHint": "（按住不放）"
+  },
+
+  "ship": {
+    "text": "这样就行",
+    "cupHintAlt": "目标位置",
+    "cupMoveAlt": "可移动的奖杯"
+  },
+
+  "header": {
+    "logo": {
+      "projectAlt": "Redacted 项目标志",
+      "kotarsisAlt": "kotarsis 标志",
+      "languageIconAlt": "选择语言"
+    }
+  },
+
+  "hero": {
+    "projectAlt": "Redacted 项目符号",
+    "title": "Redacted?",
+    "subline": "意料之中的故障。",
+    "button": {
+      "default": "接受",
+      "hover": "接受？",
+      "accepted": "已接受"
+    },
+    "errors": [
+      "错误不代表失败",
+      "错误也是信息",
+      "错误也是一步"
+    ]
+  },
+
+  "denial": {
+    "title": "一切正常",
+    "checks": [
+      {
+        "id": "system",
+        "title": "系统检查",
+        "result": "系统运行正常"
+      },
+      {
+        "id": "issues",
+        "title": "故障检查",
+        "result": "未发现严重问题"
+      },
+      {
+        "id": "loading",
+        "title": "加载检查",
+        "result": "加载状态稳定"
+      }
+    ],
+    "outro": "所有检查均已通过。\n（已忽略 1 项警告）"
+  },
+
+  "anger": {
+    "title": "夺回控制权",
+    "subline": "把一切修好。你知道该怎么做。",
+    "button": "FIX ERROR",
+    "states": {
+      "first": "现在就修好！",
+      "second": "一切正常",
+      "third": "那又有什么用？",
+      "fourth": "这不是修复。\n这是愤怒。"
+    }
+  },
+
+  "bargaining": {
+    "title": "差一点就好了",
+    "subline": "如果有更安全的办法呢？",
+    "select": "选择可能有帮助的选项。",
+    "press": "如果你觉得这能改变什么，就点击 apply。",
+    "button": "apply changes",
+    "loading": "正在应用所选选项…",
+    "processing": "处理中…",
+    "options": {
+      "enableFallback": "启用备用方案",
+      "reduceLoad": "降低负载",
+      "safeMode": "安全模式",
+      "retryGently": "轻轻重试"
+    },
+    "altCheck": "选中状态指示器"
+  },
+
+  "overflow": {
+    "title": [
+      "难道我们总是",
+      "非得掌控一切不可吗？"
+    ],
+    "square": "我们太想做到完美了。",
+    "triangle": [
+      "我们",
+      "拼命压抑自己，",
+      "努力缩进",
+      "狭小的空间，",
+      "即使很难受",
+      "˚"
+    ],
+    "triangleAlt": "三角形",
+    "circle": [
+      "但偶尔",
+      "试着勇敢地跨越界限又何妨？"
+    ]
+  },
+
+  "depression": {
+    "title": "没有回应",
+    "text1": "没有回应",
+    "text2": "你不必再等了",
+    "text3": "依然如此",
+    "text4": "这改变不了什么",
+    "text5": "这毫无意义",
+    "text6": "没有任何区别",
+    "text7": "这不会有结果",
+    "text8": "什么都没改变",
+    "text9": "毫无效果",
+    "apply": "apply changes",
+    "anger": "FIX ERROR"
+  },
+
+  "acceptance": {
+    "title": "依然能够运行",
+    "factsLeft": [
+      "这样也可以",
+      "仍然能运行"
+    ],
+    "factsRight": [
+      "有些错误依然存在",
+      "无需采取进一步行动"
+    ],
+    "note": [
+      "这个项目曾经崩溃不止一次。",
+      "它没有按照原本的计划运行。",
+      "而这正是它的意义。"
+    ],
+    "conclusion": {
+      "crossed": "修复，不代表抹除。",
+      "underline": "修复，意味着接纳并整合。"
+    },
+    "restart": "你随时都能回到起点。没有什么是永远不变的"
+  },
+
+  "footer": {
+    "title": "报告结束。",
+    "links": {
+      "support": "支持不完美"
+    },
+    "copyright": "© 2026 Redacted。围绕错误而生。",
+    "coffeeAlt": "Redacted 咖啡杯"
+  }
+}
