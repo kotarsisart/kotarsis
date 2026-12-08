@@ -8,3 +8,6 @@ import "@fontsource/rajdhani/devanagari-400.css";
 import "@fontsource/rajdhani/devanagari-500.css";
 import "@fontsource/rajdhani/devanagari-600.css";
 import "@fontsource/rajdhani/devanagari-700.css";
+
+import "@fontsource/amita/devanagari-400.css";
+import "@fontsource/amita/devanagari-700.css";

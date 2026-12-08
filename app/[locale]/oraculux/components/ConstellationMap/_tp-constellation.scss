@@ -27,6 +27,12 @@
   @include mx.mq(break-1280) {
     font-size: var(--constellation-subline-1280);
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin constellation-hover-description {

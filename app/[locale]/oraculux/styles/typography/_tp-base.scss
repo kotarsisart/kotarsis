@@ -58,3 +58,13 @@ h1, h2, h3, h4, h5, h6 {
   --font-primary-script: "Noto Serif SC Variable";
   --font-scale: 1.2;
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Amita";
+  --font-scale: 1.15;
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Tiro Bangla";
+  --font-scale: 1.12;
+}

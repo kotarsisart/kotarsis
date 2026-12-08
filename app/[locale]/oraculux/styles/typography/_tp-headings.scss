@@ -55,4 +55,10 @@
   @include mx.mq(break-1440) {
     font-size: mx.font-scale(var(--h2-1440));
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
