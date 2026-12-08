@@ -78,3 +78,11 @@ h1, h2, h3, h4, h5, h6 {
     "ZCOOL KuaiLe",
     "LXGW WenKai";
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Baloo 2 Variable";
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Baloo Da 2 Variable";
+}

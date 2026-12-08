@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — জন্মদিনের শুভেচ্ছা কার্ড তৈরি করো!",
+    "description": "এমন একটি জায়গা, যেখানে তুমি প্রিয়জনের জন্য কার্ড তৈরি করে তাকে জন্মদিনের শুভেচ্ছা জানাতে পারো!",
+    "keywords": "জন্মদিন, শুভেচ্ছা, শুভেচ্ছা কার্ড, উৎসব, উপহার, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Birthday Capsule-এর প্রিভিউ ছবি"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis-এর লোগো",
+    "projectAlt": "Birthday Capsule প্রকল্পের লোগো"
+  },
+
+  "header": {
+    "logo": {
+      "birthday": "Birthday",
+      "birthdayAlt": "Birthday Capsule প্রকল্পের লোগো",
+      "kotarsis": "kotarsis",
+      "kotarsisAlt": "kotarsis-এর লোগো",
+      "langSelect": "ভাষা নির্বাচন করুন"
+    }
+  },
+
+  "input": {
+    "title": "কাকে শুভেচ্ছা জানাতে চান?",
+    "name": "নাম (বা ডাকনাম)",
+    "from": "প্রেরক",
+    "birthday": "জন্মতারিখ",
+    "age": "বয়স",
+    "message": "বার্তা",
+    "submit": "শুভেচ্ছা তৈরি করুন",
+
+    "resultTitle": "আপনার লিংক তৈরি হয়েছে!",
+    "copy": "কপি করুন",
+    "preview": "প্রিভিউ",
+
+    "error": {
+      "failAlt": "সতর্কতা",
+      "invalidAge": "অনুগ্রহ করে সঠিক বয়স লিখুন",
+      "required": "বয়স বা জন্মতারিখ উল্লেখ করো"
+    }
+  },
+
+  "hero": {
+    "title": "শুভ জন্মদিন",
+    "subtitle": "এই শুভেচ্ছা বিশেষভাবে তোমার জন্য 🎂",
+
+    "from": "{{name}}-এর পক্ষ থেকে শুভেচ্ছা",
+    "messageTitle": "{{name}} তোমাকে বলতে চায়:",
+
+    "defaultFrom": "বিশেষ কেউ",
+    "defaultMessage": "তোমার জন্য রইল সবকিছুর সেরা শুভকামনা!",
+    "altCelebratingIcon": "উদ্‌যাপনের আইকন"
+  },
+
+  "facts": {
+    "title": "আচ্ছা, যদি তোমার জানতে ইচ্ছে করে:",
+    "liveAlready": "তুমি ইতিমধ্যেই বেঁচে আছ",
+    "days": "দিন",
+    "hoursApprox": "এটি প্রায়",
+    "hours": "ঘণ্টা",
+    "heartbeats": "তোমার হৃদয় স্পন্দিত হয়েছে",
+    "beats": "বার",
+    "populationBorn": "তোমার জন্মের পর জন্ম নিয়েছে",
+    "people": "জন মানুষ",
+    "stage": "তুমি এখন জীবনের যে পর্যায়ে আছ",
+
+    "stages": {
+      "childhood": "শৈশব",
+      "teen": "কৈশোর",
+      "youth": "যৌবন",
+      "maturity": "পরিণত বয়স",
+      "experience": "অভিজ্ঞতা"
+    },
+
+    "outro": {
+      "line1": "আর এ তো কেবল শুরু,",
+      "line2": "সামনে আরও অনেক বছর"
+    },
+    "altBirthdayStar": "জন্মদিনের তারা"
+  },
+
+  "footer": {
+    "title": "শুভ জন্মদিন!",
+    "links": {
+      "support": "এমন মুহূর্তগুলোকে সমর্থন করো"
+    },
+    "copyright": "© 2026 Birthday Capsule. তুমি শুধু একটি তারিখের চেয়েও বেশি কিছু।",
+    "coffeeAlt": "Birthday Capsule-এর কফির কাপ"
+  }
+}
