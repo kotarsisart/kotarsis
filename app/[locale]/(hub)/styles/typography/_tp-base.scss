@@ -50,3 +50,11 @@ body {
 :root:lang(zh) {
   --font-primary-script: "LXGW WenKai";
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Baloo 2 Variable";
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Baloo Da 2 Variable";
+}
