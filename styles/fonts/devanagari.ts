@@ -11,3 +11,5 @@ import "@fontsource/rajdhani/devanagari-700.css";
 
 import "@fontsource/amita/devanagari-400.css";
 import "@fontsource/amita/devanagari-700.css";
+
+import "@fontsource-variable/teko";
