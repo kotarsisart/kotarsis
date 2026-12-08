@@ -36,6 +36,7 @@
 
   &__title {
     @include pc.project-card-title;
+    direction: ltr;
   }
 
   &__description {
