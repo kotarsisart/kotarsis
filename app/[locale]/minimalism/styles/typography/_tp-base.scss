@@ -45,3 +45,11 @@ h1, h2, h3, h4, h5, h6 {
 :root:lang(zh) {
   --font-primary-script: "LXGW WenKai";
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Poppins";
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Hind Siliguri";
+}
