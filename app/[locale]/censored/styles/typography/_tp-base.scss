@@ -46,3 +46,11 @@ h1, h2, h3, h4, h5, h6 {
 :root[data-script="han-traditional"] {
   --font-primary-script: "Noto Sans TC Variable";
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Noto Sans Devanagari Variable";
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Noto Sans Bengali Variable";
+}

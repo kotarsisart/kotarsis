@@ -16,3 +16,5 @@ import "@fontsource-variable/teko";
 
 import "@fontsource-variable/baloo-2";
 import "@fontsource/kalam/devanagari-400.css";
+
+import "@fontsource-variable/noto-sans-devanagari";
