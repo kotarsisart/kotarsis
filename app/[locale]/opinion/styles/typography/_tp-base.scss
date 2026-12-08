@@ -54,3 +54,17 @@ h1, h2, h3, h4, h5, h6 {
     "Noto Sans TC Variable",
     sans-serif;
 }
+
+:root[data-script="bengali"] {
+  --font-primary:
+    "Jost Variable",
+    "Anek Bangla Variable",
+    sans-serif;
+}
+
+:root[data-script="devanagari"] {
+  --font-primary:
+    "Jost Variable",
+    "Poppins",
+    sans-serif;
+}
