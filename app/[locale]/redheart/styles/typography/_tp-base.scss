@@ -58,3 +58,19 @@ h1, h2, h3, h4, h5, h6 {
 ) {
   --font-h1: var(--font-primary);
 }
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Baloo 2 Variable";
+
+  --font-h1:
+    "Kalam",
+    var(--font-primary);
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Baloo Da 2 Variable";
+
+  --font-h1:
+    "Galada",
+    var(--font-primary);
+}
