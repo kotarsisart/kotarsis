@@ -1,6 +1,16 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Jost Variable", "Manrope Variable", "Inter Variable", sans-serif;
+  --font-primary-base:
+    "Jost Variable",
+    "Manrope Variable",
+    "Inter Variable";
+
+  --font-primary-script: sans-serif;
+
+  --font-primary:
+    var(--font-primary-base),
+    var(--font-primary-script),
+    sans-serif;
 
   /* === FONT WEIGHTS === */
   --font-weight-light: 300;
@@ -9,7 +19,7 @@
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
   --font-weight-extrabold: 800;
-  
+
   /* === LINE HEIGHTS === */
   --line-height-default: 1.4;
   --line-height-light: 1;
@@ -26,45 +36,29 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: var(--font-weight-regular);
 }
 
+/* === SCRIPT FALLBACKS === */
 :root[data-script="japanese"] {
-  --font-primary:
-    "Jost Variable",
-    "Zen Kaku Gothic New",
-    sans-serif;
+  --font-primary-script: "Zen Kaku Gothic New";
 }
 
 :root[data-script="hangul"] {
-  --font-primary:
-    "Jost Variable",
-    "Do Hyeon",
-    sans-serif;
+  --font-primary-script: "Do Hyeon";
 }
 
 :root[data-script="han-simplified"] {
-  --font-primary:
-    "Jost Variable",
-    "Noto Sans SC Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans SC Variable";
 }
 
 :root[data-script="han-traditional"] {
-  --font-primary:
-    "Jost Variable",
+  --font-primary-script:
     "Chiron Hei HK",
-    "Noto Sans TC Variable",
-    sans-serif;
+    "Noto Sans TC Variable";
 }
 
 :root[data-script="bengali"] {
-  --font-primary:
-    "Jost Variable",
-    "Anek Bangla Variable",
-    sans-serif;
+  --font-primary-script: "Anek Bangla Variable";
 }
 
 :root[data-script="devanagari"] {
-  --font-primary:
-    "Jost Variable",
-    "Poppins",
-    sans-serif;
+  --font-primary-script: "Poppins";
 }

@@ -13,7 +13,13 @@ h1, h2, h3, h4, h5, h6 {
 
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Exo 2 Variable", "Manrope", "Inter", sans-serif;
+  --font-primary-base: "Exo 2 Variable", "Manrope", "Inter";
+  --font-primary-script: sans-serif;
+
+  --font-primary:
+    var(--font-primary-base),
+    var(--font-primary-script),
+    sans-serif;
 
   /* === FONT WEIGHTS === */
   --font-weight-regular: 400;
@@ -27,44 +33,27 @@ h1, h2, h3, h4, h5, h6 {
   --line-height-light: 1.1;
 }
 
+/* === SCRIPT FALLBACKS === */
 :root[data-script="japanese"] {
-  --font-primary:
-  "Exo 2 Variable",
-  "Noto Sans JP Variable",
-  sans-serif;
+  --font-primary-script: "Noto Sans JP Variable";
 }
 
 :root[data-script="hangul"] {
-  --font-primary:
-  "Exo 2 Variable",
-  "Noto Sans KR Variable",
-  sans-serif;
+  --font-primary-script: "Noto Sans KR Variable";
 }
 
 :root[data-script="han-simplified"] {
-  --font-primary:
-    "Exo 2 Variable",
-    "Noto Sans SC Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans SC Variable";
 }
 
 :root[data-script="han-traditional"] {
-  --font-primary:
-    "Exo 2 Variable",
-    "Noto Sans TC Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans TC Variable";
 }
 
 :root[data-script="devanagari"] {
-  --font-primary:
-    "Exo 2 Variable",
-    "Rajdhani",
-    sans-serif;
+  --font-primary-script: "Rajdhani";
 }
 
 :root[data-script="bengali"] {
-  --font-primary:
-    "Exo 2 Variable",
-    "Anek Bangla Variable",
-    sans-serif;
+  --font-primary-script: "Anek Bangla Variable";
 }

@@ -1,7 +1,16 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Manrope Variable", "Inter Variable", sans-serif;
-// "Roboto Slab"
+  --font-primary-base:
+    "Manrope Variable",
+    "Inter Variable";
+
+  --font-primary-script: sans-serif;
+
+  --font-primary:
+    var(--font-primary-base),
+    var(--font-primary-script),
+    sans-serif;
+
   /* === FONT WEIGHTS === */
   --font-weight-light: 300;
   --font-weight-regular: 400;
@@ -9,7 +18,7 @@
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
   --font-weight-extrabold: 800;
-  
+
   /* === LINE HEIGHTS === */
   --line-height-default: 1.4;
   --line-height-light: 1;
@@ -20,34 +29,20 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
 }
 
+/* === SCRIPT FALLBACKS === */
+
 :root[data-script="japanese"] {
-  --font-primary:
-    "Manrope Variable",
-    "Inter Variable",
-    "Noto Sans JP Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans JP Variable";
 }
 
 :root[data-script="hangul"] {
-  --font-primary:
-    "Manrope Variable",
-    "Inter Variable",
-    "Noto Sans KR Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans KR Variable";
 }
 
 :root[data-script="han-simplified"] {
-  --font-primary:
-    "Manrope Variable",
-    "Inter Variable",
-    "Noto Sans SC Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans SC Variable";
 }
 
 :root[data-script="han-traditional"] {
-  --font-primary:
-    "Manrope Variable",
-    "Inter Variable",
-    "Noto Sans TC Variable",
-    sans-serif;
+  --font-primary-script: "Noto Sans TC Variable";
 }

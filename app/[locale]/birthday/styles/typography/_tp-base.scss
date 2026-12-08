@@ -1,6 +1,18 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Jua", "Balsamiq Sans", "Comfortaa Variable", "Manrope Variable", "Inter Variable", sans-serif;
+  --font-primary-base:
+    "Jua",
+    "Balsamiq Sans",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable";
+
+  --font-primary-script: sans-serif;
+
+  --font-primary:
+    var(--font-primary-base),
+    var(--font-primary-script),
+    sans-serif;
 
   /* === FONT WEIGHTS === */
   --font-weight-light: 300;
@@ -9,7 +21,7 @@
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
   --font-weight-extrabold: 800;
-  
+
   /* === LINE HEIGHTS === */
   --line-height-default: 1.4;
   --line-height-light: 1;
@@ -26,36 +38,43 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: var(--font-weight-regular);
 }
 
-
+/* === SCRIPT FALLBACKS === */
 :root[data-script="japanese"] {
-  --font-primary:
+  --font-primary-base:
     "Zen Maru Gothic",
     "M PLUS Rounded 1c",
-    sans-serif;
+    "Jua",
+    "Balsamiq Sans",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable";
+}
+
+:root:is(
+  [data-script="hangul"],
+  [data-script="han-simplified"],
+  [data-script="han-traditional"]
+) {
+  --font-primary-base:
+    "Balsamiq Sans",
+    "Jua",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable";
 }
 
 :root[data-script="hangul"] {
-  --font-primary:
-    "Balsamiq Sans",
-    "Jua",
-    "Gowun Dodum",
-    sans-serif;
+  --font-primary-script: "Gowun Dodum";
 }
 
 :root[data-script="han-traditional"] {
-  --font-primary:
-    "Balsamiq Sans",
-    "Jua",
+  --font-primary-script:
     "Chiron GoRound TC Variable",
-    "Noto Sans TC Variable",
-    sans-serif;
+    "Noto Sans TC Variable";
 }
 
 :root[data-script="han-simplified"] {
-  --font-primary:
-    "Balsamiq Sans",
-    "Jua",
+  --font-primary-script:
     "ZCOOL KuaiLe",
-    "LXGW WenKai",
-    sans-serif;
+    "LXGW WenKai";
 }
