@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "redheart": "Redheart",
+      
       "redheartAlt": "Логотип проекта Redheart",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Логотип kotarsis",
       "langSelect": "Выберите язык"
     }

@@ -24,6 +24,13 @@
   @include mx.mq(break-1024) {
     font-size: mx.font-scale(var(--hero-subline-1024));
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin hero-modal-content {

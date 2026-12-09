@@ -12,7 +12,7 @@
 @mixin interpretation-sense {
   font-size: var(--interpetation-sense-350);
   font-weight: var(--font-weight-semibold);
-  text-align: left;
+  text-align: start;
   letter-spacing: 5%;
 
   @include mx.mq(break-768) {

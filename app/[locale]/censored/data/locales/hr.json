@@ -12,9 +12,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Logotip projekta Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logotip kotarsis",
       "langSelect": "Odaberite jezik"
     }
@@ -112,7 +112,7 @@
     },
     "vacancy": {
       "label": "OTVORENA POZICIJA",
-      "title": "Junior Frontend Developer",
+      
       "description": "Pridružite se našem dinamičnom proizvodnom okruženju i pomozite redefinirati emocionalno skalabilno korisničko iskustvo za korporativne AI sustave."
     },
     "requirements": {

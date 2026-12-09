@@ -28,6 +28,13 @@
     font-size: var(--benefits-description-1024);
     letter-spacing: 0.2em;
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin benefits-card-title {

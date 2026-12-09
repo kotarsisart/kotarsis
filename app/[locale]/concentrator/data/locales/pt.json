@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo do projeto Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo da kotarsis"
     },
     "slogan": "Estabilize sua energia cognitiva.",
@@ -28,7 +28,6 @@
   },
   "hero": {
     "slogan": "Concentre-se sem esforço",
-    "title": "Concentrator™",
     "outro": "Tecnologia de foco da nova geração",
     "button": {
       "default": "Ativar o foco",

@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logotip projekta Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logotip kotarsis"
     },
     "slogan": "Stabiliziraj raven svoje energije.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Koncentriraj se brez napora",
-    "title": "Concentrator™",
     "outro": "Tehnologija fokusa nove generacije",
     "button": {
       "default": "Aktiviraj fokus",

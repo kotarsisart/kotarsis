@@ -132,14 +132,14 @@
     position: absolute;
     transition: all 0.3s ease;
     cursor: pointer;
-    right: 16px;
+    inset-inline-end: 16px;
     top: 24px;
     
     @include mx.mq(break-360) {
       top: 32px
     }
     @include mx.mq(break-390) {
-      right: 32px
+      inset-inline-end: 32px
     }
     
     &:hover {

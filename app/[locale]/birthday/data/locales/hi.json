@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — जन्मदिन का शुभकामना कार्ड बनाओ!",
+    "description": "एक ऐसी जगह जहाँ तुम अपने किसी प्रिय व्यक्ति के लिए कार्ड बना सकते हो और उसे जन्मदिन की शुभकामनाएँ दे सकते हो!",
+    "keywords": "जन्मदिन, शुभकामनाएँ, ग्रीटिंग कार्ड, उत्सव, उपहार, kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "Birthday Capsule की पूर्वावलोकन छवि"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "kotarsis का लोगो",
+    "projectAlt": "Birthday Capsule प्रोजेक्ट का लोगो"
+  },
+
+  "header": {
+    "logo": {
+      
+      "birthdayAlt": "Birthday Capsule प्रोजेक्ट का लोगो",
+      
+      "kotarsisAlt": "kotarsis का लोगो",
+      "langSelect": "भाषा चुनें"
+    }
+  },
+
+  "input": {
+    "title": "आप किसे शुभकामनाएँ देना चाहते हैं?",
+    "name": "नाम (या उपनाम)",
+    "from": "किसकी ओर से",
+    "birthday": "जन्मतिथि",
+    "age": "उम्र",
+    "message": "संदेश",
+    "submit": "शुभकामना कार्ड बनाएँ",
+
+    "resultTitle": "आपका लिंक तैयार है!",
+    "copy": "कॉपी करें",
+    "preview": "पूर्वावलोकन",
+
+    "error": {
+      "failAlt": "चेतावनी",
+      "invalidAge": "कृपया सही उम्र दर्ज करें",
+      "required": "उम्र या जन्मतिथि बताओ"
+    }
+  },
+
+  "hero": {
+    "title": "जन्मदिन मुबारक हो",
+    "subtitle": "ये शुभकामनाएँ खास तुम्हारे लिए हैं 🎂",
+
+    "from": "{{name}} की ओर से शुभकामनाएँ",
+    "messageTitle": "{{name}} का तुम्हारे लिए संदेश:",
+
+    "defaultFrom": "कोई खास",
+    "defaultMessage": "तुम्हें ढेर सारी शुभकामनाएँ!",
+    "altCelebratingIcon": "उत्सव का आइकन"
+  },
+
+  "facts": {
+    "title": "वैसे, अगर तुम्हें जानने की उत्सुकता है:",
+    "liveAlready": "तुम्हें जीते हुए हो गए हैं",
+    "days": "दिन",
+    "hoursApprox": "यानी लगभग",
+    "hours": "घंटे",
+    "heartbeats": "तुम्हारा दिल धड़क चुका है",
+    "beats": "बार",
+    "populationBorn": "तुम्हारे जन्म के बाद जन्म ले चुके हैं",
+    "people": "लोग",
+    "stage": "तुम अभी जीवन के इस चरण में हो",
+
+    "stages": {
+      "childhood": "बचपन",
+      "teen": "किशोरावस्था",
+      "youth": "युवावस्था",
+      "maturity": "परिपक्वता",
+      "experience": "अनुभव"
+    },
+
+    "outro": {
+      "line1": "और यह तो बस शुरुआत है,",
+      "line2": "अभी कई साल आगे हैं"
+    },
+    "altBirthdayStar": "जन्मदिन का सितारा"
+  },
+
+  "footer": {
+    "title": "जन्मदिन मुबारक हो!",
+    "links": {
+      "support": "ऐसे पलों का समर्थन करो"
+    },
+    "copyright": "© 2026 Birthday Capsule. तुम सिर्फ एक तारीख से कहीं बढ़कर हो।",
+    "coffeeAlt": "Birthday Capsule का कॉफी कप"
+  }
+}

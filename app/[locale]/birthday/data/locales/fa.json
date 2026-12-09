@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — یک کارت تبریک تولد بساز!",
+    "description": "جایی که می‌توانی برای یکی از عزیزانت کارت تبریک بسازی و تولدش را تبریک بگویی!",
+    "keywords": "تولد، تبریک، کارت تبریک، جشن، هدیه، kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "تصویر پیش‌نمایش Birthday Capsule"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "لوگوی kotarsis",
+    "projectAlt": "لوگوی پروژه Birthday Capsule"
+  },
+
+  "header": {
+    "logo": {
+      
+      "birthdayAlt": "لوگوی پروژه Birthday Capsule",
+      
+      "kotarsisAlt": "لوگوی kotarsis",
+      "langSelect": "زبان را انتخاب کنید"
+    }
+  },
+
+  "input": {
+    "title": "می‌خواهید تولد چه کسی را تبریک بگویید؟",
+    "name": "نام (یا نام مستعار)",
+    "from": "از طرف",
+    "birthday": "تاریخ تولد",
+    "age": "سن",
+    "message": "پیام",
+    "submit": "ساخت کارت تبریک",
+
+    "resultTitle": "لینک شما آماده است!",
+    "copy": "کپی",
+    "preview": "پیش‌نمایش",
+
+    "error": {
+      "failAlt": "هشدار",
+      "invalidAge": "لطفاً سن معتبری وارد کنید",
+      "required": "سن یا تاریخ تولد را وارد کن"
+    }
+  },
+
+  "hero": {
+    "title": "تولدت مبارک",
+    "subtitle": "این تبریک مخصوص توست 🎂",
+
+    "from": "تبریک از طرف {{name}}",
+    "messageTitle": "{{name}} می‌خواهد به تو بگوید:",
+
+    "defaultFrom": "یک نفر خاص",
+    "defaultMessage": "بهترین‌ها را برایت آرزو می‌کنم!",
+    "altCelebratingIcon": "نماد جشن"
+  },
+
+  "facts": {
+    "title": "راستی، اگر برایت جالب است:",
+    "liveAlready": "تا به حال زندگی کرده‌ای",
+    "days": "روز",
+    "hoursApprox": "یعنی تقریباً",
+    "hours": "ساعت",
+    "heartbeats": "قلبت تا به حال تپیده است",
+    "beats": "بار",
+    "populationBorn": "از زمان تولدت تاکنون به دنیا آمده‌اند",
+    "people": "نفر",
+    "stage": "تو اکنون در مرحلهٔ",
+
+    "stages": {
+      "childhood": "کودکی",
+      "teen": "نوجوانی",
+      "youth": "جوانی",
+      "maturity": "پختگی",
+      "experience": "تجربه"
+    },
+
+    "outro": {
+      "line1": "و این تازه آغاز راه است،",
+      "line2": "هنوز سال‌های زیادی پیش رو داری"
+    },
+    "altBirthdayStar": "ستارهٔ تولد"
+  },
+
+  "footer": {
+    "title": "تولدت مبارک!",
+    "links": {
+      "support": "از چنین لحظه‌هایی حمایت کن"
+    },
+    "copyright": "© 2026 Birthday Capsule. تو فراتر از یک تاریخ ساده هستی.",
+    "coffeeAlt": "فنجان قهوه Birthday Capsule"
+  }
+}

@@ -9,7 +9,7 @@
   --bargaining-bg-end: #242B71;
 
   @include mx.centered;
-  text-align: left;
+  text-align: start;
   flex-direction: column;
   gap: s.$space-m;
   padding-inline: s.$space-m;

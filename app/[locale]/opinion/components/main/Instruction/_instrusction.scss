@@ -43,7 +43,7 @@
     flex-direction: column;
     align-items: start;
     justify-content: start;
-    text-align: left;
+    text-align: start;
     gap: s.$space-m;
     width: 100%;
     max-width: 800px;
@@ -108,7 +108,7 @@
       flex-direction: column;
       align-items: start;
       justify-content: start;
-      text-align: left;
+      text-align: start;
       gap: s.$space-l;
       padding: s.$space-m;
 
@@ -171,7 +171,7 @@
     flex-direction: column;
     align-items: start;
     justify-content: start;
-    text-align: left;
+    text-align: start;
     gap: s.$space-l;
     width: 100%;
     color: #F0F5FF;
@@ -205,6 +205,10 @@
     &-icon {
       width: 15px;
       transition: transform 0.2s ease;
+
+      :root[dir="rtl"] & {
+        transform: scaleX(-1);
+      }
 
       @include mx.mq(break-768) {
         width: 20px;

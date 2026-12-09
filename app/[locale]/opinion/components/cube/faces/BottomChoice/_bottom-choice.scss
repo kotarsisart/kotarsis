@@ -48,4 +48,12 @@
       }
     }
   }
+
+  &-arrow {
+    display: inline-block;
+
+    :root[dir="rtl"] & {
+      transform: scaleX(-1);
+    }
+  }
 }

@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Concentrator™ 專案標誌",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis 標誌"
     },
     "slogan": "穩定您的認知能量。",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "不費力，超專注",
-    "title": "Concentrator™",
     "outro": "新世代專注科技",
     "button": {
       "default": "啟動專注",

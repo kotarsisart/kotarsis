@@ -17,13 +17,13 @@ export default function BottomChoice() {
 
       <div className="choice__separation">
         <p className="choice__separation-text">
-          <span aria-hidden="true">←</span>{" "}
+          <span className="choice-arrow" aria-hidden="true">←</span>{" "}
           {t("bottom.pessimists")}
         </p>
 
         <p className="choice__separation-text">
           {t("bottom.optimists")}{" "}
-          <span aria-hidden="true">→</span>
+          <span className="choice-arrow" aria-hidden="true">→</span>
         </p>
       </div>
     </section>

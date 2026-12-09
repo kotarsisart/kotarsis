@@ -36,6 +36,13 @@
     font-size: var(--graffiti-mystical-1280);
     letter-spacing: 0.15em;
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin graffiti-accent {
@@ -51,6 +58,13 @@
     font-size: var(--graffiti-accent-1440);
     letter-spacing: 0.15em;
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin graffiti-common {
@@ -61,6 +75,13 @@
   }
   @include mx.mq(break-1440) {
     font-size: var(--graffiti-common-1440);
+  }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
   }
 }
 
@@ -75,6 +96,13 @@
     font-size: var(--graffiti-hint-1280);
     letter-spacing: 0.3em;
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin graffiti-humor {
@@ -87,5 +115,12 @@
   }
   @include mx.mq(break-1440) {
     font-size: var(--graffiti-humor-1440);
+  }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
   }
 }

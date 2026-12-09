@@ -67,7 +67,7 @@ export default function Hero() {
           </p>
 
           <h1 className="hero__title">
-            {t("hero.title")}
+            Concentrator™
           </h1>
 
           <p className="hero-outro">

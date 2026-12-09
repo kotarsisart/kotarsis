@@ -37,6 +37,7 @@
   }
   &__subline {
     @include h.h3;
+    text-align: end;
   }
   &__outro {
     font-size: 28px;
@@ -45,7 +46,7 @@
   &__finish {
     font-size: 16px;
     white-space: pre-line;
-    text-align: right;
+    text-align: end;
     color: #c2c2c2;
     cursor: pointer;
     transition: color 0.2s ease;

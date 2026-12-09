@@ -48,9 +48,12 @@ An interactive experiment about perception, influence, and independent thinking.
 
 ## Features
 
-- **22 supported languages**
+- **32 supported locales**
 - Multilingual experiences with shared internationalization infrastructure
-- Script-aware typography for Latin, Cyrillic, Greek, Japanese, Korean, and Chinese writing systems
+- Script-aware typography across 9 writing-system configurations
+- Right-to-left (RTL) support for Arabic and Persian
+- Locale-aware interface layouts and directional elements
+- Centralized font management and script-specific font fallbacks
 - Support for Simplified and Traditional Chinese
 - Server-side rendering (Next.js)
 - Dynamic SEO metadata
@@ -64,7 +67,7 @@ An interactive experiment about perception, influence, and independent thinking.
 
 ## Internationalization
 
-kotarsis currently supports **22 languages**, organized into three regional groups.
+kotarsis currently supports **32 locales**, organized into three language groups.
 
 ### Slavic Languages
 
@@ -113,14 +116,41 @@ kotarsis currently supports **22 languages**, organized into three regional grou
 - Filipino (`tl`)
 - Vietnamese (`vi`)
 
-### Planned Languages
-
+**South Asian**
 - Hindi (`hi`)
 - Bengali (`bn`)
+
+**Middle East**
 - Arabic (`ar`)
 - Persian (`fa`)
 
-The localization system is designed to accommodate different writing systems, font requirements, and future right-to-left layouts.
+### Writing Systems
+
+The internationalization architecture supports the following writing-system configurations:
+
+- Latin
+- Cyrillic
+- Japanese
+- Hangul
+- Simplified Chinese
+- Traditional Chinese
+- Devanagari
+- Bengali
+- Arabic
+
+Each project maintains its own typographic identity while sharing centralized script detection, font management, and text direction infrastructure.
+
+### Right-to-Left Support
+
+Arabic and Persian are supported through a shared RTL architecture, including:
+
+- Automatic document direction based on the active locale
+- Direction-aware layouts and interface alignment
+- Adapted navigation and directional elements
+- Script-specific typography
+- Project-specific RTL adjustments
+
+The localization system is designed to accommodate additional languages and writing systems without requiring fundamental architectural changes.
 
 ---
 
@@ -129,7 +159,7 @@ The localization system is designed to accommodate different writing systems, fo
 - **Framework:** Next.js (App Router)
 - **UI:** React
 - **Language:** TypeScript
-- **Styling:** SCSS
+- **Styling:** SCSS, Tailwind CSS
 - **Rendering:** SSR
 - **Internationalization:** Custom i18n architecture
 - **Deployment:** Vercel

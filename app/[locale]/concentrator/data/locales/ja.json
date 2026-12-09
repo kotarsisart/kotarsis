@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Concentrator™プロジェクトのロゴ",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsisのロゴ"
     },
     "slogan": "認知エネルギーを安定させよう。",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "努力せずに、集中する",
-    "title": "Concentrator™",
     "outro": "次世代の集中テクノロジー",
     "button": {
       "default": "集中モード起動",

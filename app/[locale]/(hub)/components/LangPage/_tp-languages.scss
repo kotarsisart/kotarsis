@@ -19,7 +19,7 @@
 @mixin lang-page-lang {
   font-size: var(--lang-page-lang-320);
   font-weight: var(--font-weight-semibold);
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-1440) {
     font-size: var(--lang-page-lang-1440);
@@ -29,7 +29,7 @@
 @mixin lang-page-geography {
   font-size: var(--lang-page-geography-320);
   font-weight: var(--font-weight-bold);
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-1440) {
     font-size: var(--lang-page-geography-1440);
@@ -39,7 +39,7 @@
 @mixin lang-page-internal {
   font-size: var(--lang-page-internal-320);
   font-weight: var(--font-weight-bold);
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-1440) {
     font-size: var(--lang-page-internal-1440);

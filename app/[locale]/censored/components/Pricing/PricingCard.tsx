@@ -40,7 +40,7 @@ export default function PricingCard({
           <div
             className="
               w-30 bp-lg:w-auto
-              absolute right-4 top-2 bp-lg:top-6
+              absolute inset-e-4 top-2 bp-lg:top-6
               rounded-full
               bg-violet-500
               px-4 py-2

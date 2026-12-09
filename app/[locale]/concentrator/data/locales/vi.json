@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo dự án Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo kotarsis"
     },
     "slogan": "Ổn định năng lượng trí não.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Tập trung dễ dàng",
-    "title": "Concentrator™",
     "outro": "Công nghệ tập trung thế hệ mới",
     "button": {
       "default": "Bật tập trung",

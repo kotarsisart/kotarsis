@@ -19,12 +19,16 @@ import fr from "./locales/fr.json";
 import it from "./locales/it.json";
 import pt from "./locales/pt.json";
 import ro from "./locales/ro.json";
-import vi from "./locales/vi.json";
-import tl from "./locales/tl.json";
+import vi from './locales/vi.json'
+import tl from './locales/tl.json'
 import ja from "./locales/ja.json";
 import ko from "./locales/ko.json";
 import zh from "./locales/zh.json";
 import zhTW from "./locales/zh-TW.json";
+import bn from './locales/bn.json';
+import hi from './locales/hi.json';
+import ar from './locales/ar.json';
+import fa from './locales/fa.json';
 
 /*
 |--------------------------------------------------------------------------
@@ -64,6 +68,10 @@ export const messages = {
   ko,
   zh,
   "zh-TW": zhTW,
+  bn,
+  hi,
+  ar,
+  fa,
 };
 
 export type Locale = keyof typeof messages;

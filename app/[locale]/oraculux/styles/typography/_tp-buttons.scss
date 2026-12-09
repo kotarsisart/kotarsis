@@ -15,4 +15,11 @@
   @include mx.mq(break-768) {
     font-size: mx.font-scale(var(--button-768));
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }

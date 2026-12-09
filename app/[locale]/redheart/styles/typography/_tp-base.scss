@@ -1,6 +1,13 @@
 :root {
   /* === FONT FAMILY === */
-  --font-primary: "Comfortaa Variable", sans-serif;
+  --font-primary-base: "Comfortaa Variable";
+  --font-primary-script: sans-serif;
+
+  --font-primary:
+    var(--font-primary-base),
+    var(--font-primary-script),
+    sans-serif;
+
   --font-h1: "Great Vibes", sans-serif;
 
   /* === FONT WEIGHTS === */
@@ -10,7 +17,7 @@
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
   --font-weight-extrabold: 800;
-  
+
   /* === LINE HEIGHTS === */
   --line-height-default: 1.4;
   --line-height-light: 1;
@@ -27,28 +34,21 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: var(--font-weight-regular);
 }
 
-
+/* === SCRIPT FALLBACKS === */
 :root[data-script="japanese"] {
-  --font-primary:
-    "M PLUS Rounded 1c",
-    "Hiragino Maru Gothic ProN",
-    "Hiragino Kaku Gothic ProN",
-    sans-serif;
+  --font-primary-script: "M PLUS Rounded 1c";
 }
 
 :root[data-script="hangul"] {
-  --font-primary:
+  --font-primary-script:
     "Gowun Dodum",
-    "M PLUS Rounded 1c",
-    "Apple SD Gothic Neo",
-    sans-serif;
+    "M PLUS Rounded 1c";
 }
 
 :root:lang(zh) {
-  --font-primary:
+  --font-primary-script:
     "LXGW WenKai",
-    "M PLUS Rounded 1c",
-    sans-serif;
+    "M PLUS Rounded 1c";
 }
 
 :root:is(
@@ -57,4 +57,20 @@ h1, h2, h3, h4, h5, h6 {
   :lang(zh)
 ) {
   --font-h1: var(--font-primary);
+}
+
+:root[data-script="devanagari"] {
+  --font-primary-script: "Baloo 2 Variable";
+
+  --font-h1:
+    "Kalam",
+    var(--font-primary);
+}
+
+:root[data-script="bengali"] {
+  --font-primary-script: "Baloo Da 2 Variable";
+
+  --font-h1:
+    "Galada",
+    var(--font-primary);
 }

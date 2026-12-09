@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Redheart - ١٠٠٠ سبب لحب أصحاب الشعر الأحمر",
+    "description": "١٠٠٠ سبب. من الساحرات والنار إلى الأغطية الدافئة واللحظات اللطيفة. بيان متسلسل عن أصحاب الشعر الأحمر ولماذا يستحيل تجاهلهم.",
+    "keywords": "فتاة حمراء الشعر، الشعر الأحمر، ١٠٠٠ سبب، بيان، حب، أصحاب الشعر الأحمر، الندرة، الشخصية، الدفء، الخريف، كاتارسيس، kotarsis",
+    "siteName": "Redheart",
+    "imgAlt": "صورة معاينة Redheart"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "شعار kotarsis",
+    "projectAlt": "شعار مشروع Redheart"
+  },
+
+  "header": {
+    "logo": {
+      
+      "redheartAlt": "شعار مشروع Redheart",
+      
+      "kotarsisAlt": "شعار kotarsis",
+      "langSelect": "اختر اللغة"
+    }
+  },
+
+  "hero": {
+    "title": "١٠٠٠\nسبب لحب ذوي الشعر الأحمر"
+  },
+
+  "reasons": {
+    "hint": "لقد أقنعتني بالفعل."
+  },
+
+  "footer": {
+    "title": "أحبوا بعضكم بعضًا.",
+    "links": {
+      "support": "ادعم الحب"
+    },
+    "copyright": "© 2026 Redheart. صُنع بحب لأصحاب الشعر الأحمر.",
+    "coffeeAlt": "فنجان قهوة Redheart"
+  }
+}

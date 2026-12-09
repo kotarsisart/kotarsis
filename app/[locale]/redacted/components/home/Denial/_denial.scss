@@ -48,7 +48,7 @@
     flex-direction: column;
     align-items: start;
     justify-content: start;
-    text-align: left;
+    text-align: start;
     gap: s.$space-s;
     padding-inline: s.$space-m;
     padding-block: s.$space-s;
@@ -108,7 +108,7 @@
       @include denial-checkbox-result;
       color: var(--denial-checkbox-percent);
       position: absolute;
-      right: 15px;
+      inset-inline-end: 15px;
       text-decoration: none;
     }
 

@@ -13,9 +13,9 @@
 
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "CENSORED 專案標誌",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis 標誌",
       "langSelect": "選擇語言"
     }
@@ -120,7 +120,7 @@
 
     "vacancy": {
       "label": "招募職缺",
-      "title": "Junior Frontend Developer",
+      
       "description": "加入我們充滿活力的產品開發環境，為企業級 AI 系統重新定義具備情緒擴展能力的使用者體驗。"
     },
 

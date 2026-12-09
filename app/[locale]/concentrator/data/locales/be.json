@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Лагатып праекта Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Лагатып kotarsis"
     },
     "slogan": "Стабілізуйце ўзровень энергіі.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Канцэнтруйцеся без высілкаў",
-    "title": "Concentrator™",
     "outro": "Тэхналогія фокусу новага пакалення",
     "button": {
       "default": "Актываваць фокус",

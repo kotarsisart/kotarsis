@@ -61,9 +61,9 @@ export default function Hero() {
 
       <div className="hero__content">
         <div className="hero__left">
-          {/* Main title */}
+          {/* Main 1 */}
           <h1 className="hero__title">
-            {t("hero.title")}
+            Redacted?
           </h1>
 
           {/* Supporting text */}

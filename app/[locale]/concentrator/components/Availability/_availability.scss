@@ -43,8 +43,12 @@
       &.is-up {
         animation-direction: normal;
       }
+
+      &.is-up,
       &.is-down {
-        // animation-direction: reverse;
+        :root[dir="rtl"] & {
+          animation-direction: reverse;
+        }
       }
 
       &::after {
@@ -91,7 +95,7 @@
 
   &__title {
     @include h.h2;
-    text-align: left;
+    text-align: start;
   }
 
   &__progress {
@@ -127,7 +131,7 @@
 
   &__timer {
     @include availability-timer;
-    text-align: left;
+    text-align: start;
   }
 
   &__button {
@@ -172,7 +176,7 @@
     
     &-text {
       @include availability-message;
-      text-align: left;
+      text-align: start;
     }
     
     &.is-unavailable {

@@ -42,6 +42,13 @@
   @include mx.mq(break-768) {
     font-size: var(--form-placeholder-768);
   }
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }
 
 @mixin form-response {

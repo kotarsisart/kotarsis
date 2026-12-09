@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "birthday": "Birthday",
+      
       "birthdayAlt": "Birthday Capsuleのロゴ",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsisのロゴ",
       "langSelect": "言語を選択"
     }

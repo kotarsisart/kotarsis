@@ -45,7 +45,7 @@
   },
   "hero": {
     "projectAlt": "symbol för projektet Redacted",
-    "title": "Redacted?",
+    
     "subline": "Förväntat fel.",
     "button": {
       "default": "acceptera",

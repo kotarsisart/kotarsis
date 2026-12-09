@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "birthday": "Birthday",
+      
       "birthdayAlt": "Birthday Capsule logo",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis logo",
       "langSelect": "Select language"
     }

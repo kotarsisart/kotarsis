@@ -64,4 +64,11 @@
   font-weight: var(--font-weight-light);
   letter-spacing: 0.2em;
   color: var(--text-footer-easter-egg);
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
 }

@@ -12,6 +12,10 @@ export default function Facts() {
   const { t, locale } = useI18n();
   const params = useSearchParams();
 
+  const numberFormatter = new Intl.NumberFormat(locale, {
+    numberingSystem: locale === "ar" ? "arab" : undefined,
+  });
+
   const birthday = params.get("birthday");
   const age = params.get("age");
 
@@ -39,7 +43,7 @@ export default function Facts() {
   else if (years < 50) stageKey = "maturity";
   else stageKey = "experience";
 
-  const format = (num: number) => num.toLocaleString(locale);
+  const format = (num: number) => numberFormatter.format(num);
 
   const cards = [
     {

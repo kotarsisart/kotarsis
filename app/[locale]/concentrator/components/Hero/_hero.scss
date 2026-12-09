@@ -91,7 +91,7 @@
     @include mx.mq(break-768) {
       padding-inline: s.$space-l;
       padding-block: s.$space-m;
-      text-align: left;
+      text-align: start;
       align-items: flex-start;
     }
 
@@ -112,6 +112,7 @@
 
   &__title {
     @include h.h1;
+    direction: ltr;
   }
 
   &-outro {

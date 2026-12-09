@@ -18,7 +18,7 @@
 @mixin reviews-text {
   font-size: var(--reviews-text-320);
   font-weight: var(--font-weight-medium);
-  text-align: left;
+  text-align: start;
   font-style: italic;
 
   @include mx.mq(break-360) {

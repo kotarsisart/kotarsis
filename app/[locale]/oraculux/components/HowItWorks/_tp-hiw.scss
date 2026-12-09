@@ -24,13 +24,23 @@
     font-size: var(--hiw-quote-430);
     letter-spacing: 0.1em;
   }
+
   @include mx.mq(break-834) {
     font-size: var(--hiw-quote-834);
     letter-spacing: 0.2em;
   }
+
   @include mx.mq(break-1280) {
     font-size: var(--hiw-quote-1280);
     letter-spacing: 0.3em;
+  }
+
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
   }
 }
 

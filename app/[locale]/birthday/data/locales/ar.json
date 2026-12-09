@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Birthday Capsule — أنشئ بطاقة تهنئة بعيد الميلاد!",
+    "description": "مكان يمكنك فيه إنشاء بطاقة تهنئة لشخص عزيز عليك وتهنئته بعيد ميلاده!",
+    "keywords": "عيد ميلاد، تهنئة، بطاقة تهنئة، احتفال، هدية، kotarsis",
+    "siteName": "Birthday Capsule",
+    "imgAlt": "صورة معاينة Birthday Capsule"
+  },
+
+  "preloader": {
+    "kotarsisAlt": "شعار kotarsis",
+    "projectAlt": "شعار مشروع Birthday Capsule"
+  },
+
+  "header": {
+    "logo": {
+      
+      "birthdayAlt": "شعار مشروع Birthday Capsule",
+      
+      "kotarsisAlt": "شعار kotarsis",
+      "langSelect": "اختر اللغة"
+    }
+  },
+
+  "input": {
+    "title": "من تريد تهنئته؟",
+    "name": "الاسم (أو اللقب)",
+    "from": "من",
+    "birthday": "تاريخ الميلاد",
+    "age": "العمر",
+    "message": "الرسالة",
+    "submit": "أنشئ بطاقة التهنئة",
+
+    "resultTitle": "رابطك جاهز!",
+    "copy": "نسخ",
+    "preview": "معاينة",
+
+    "error": {
+      "failAlt": "تحذير",
+      "invalidAge": "يرجى إدخال عمر صحيح",
+      "required": "أدخل العمر أو تاريخ الميلاد"
+    }
+  },
+
+  "hero": {
+    "title": "عيد ميلاد سعيد",
+    "subtitle": "هذه التهنئة لك خصيصًا 🎂",
+
+    "from": "تهنئة من {{name}}",
+    "messageTitle": "{{name}} يريد أن يقول لك:",
+
+    "defaultFrom": "شخص مميز",
+    "defaultMessage": "أتمنى لك كل الخير!",
+    "altCelebratingIcon": "أيقونة الاحتفال"
+  },
+
+  "facts": {
+    "title": "بالمناسبة، إن كنت مهتمًا:",
+    "liveAlready": "لقد عشت حتى الآن",
+    "days": "يومًا",
+    "hoursApprox": "أي ما يقارب",
+    "hours": "ساعة",
+    "heartbeats": "لقد نبض قلبك",
+    "beats": "نبضة",
+    "populationBorn": "منذ ولادتك، وُلد",
+    "people": "شخص",
+    "stage": "أنت الآن في مرحلة",
+
+    "stages": {
+      "childhood": "الطفولة",
+      "teen": "المراهقة",
+      "youth": "الشباب",
+      "maturity": "النضج",
+      "experience": "الخبرة"
+    },
+
+    "outro": {
+      "line1": "وهذه ليست سوى البداية،",
+      "line2": "فلا تزال أمامك سنوات كثيرة"
+    },
+    "altBirthdayStar": "نجمة عيد الميلاد"
+  },
+
+  "footer": {
+    "title": "عيد ميلاد سعيد!",
+    "links": {
+      "support": "ادعم مثل هذه اللحظات"
+    },
+    "copyright": "© 2026 Birthday Capsule. أنت أكثر من مجرد تاريخ.",
+    "coffeeAlt": "فنجان قهوة Birthday Capsule"
+  }
+}

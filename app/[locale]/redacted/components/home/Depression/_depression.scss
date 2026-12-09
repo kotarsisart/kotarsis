@@ -14,7 +14,7 @@
 
   color: var(--depression-text);
   @include mx.centered;
-  text-align: left;
+  text-align: start;
   flex-direction: column;
   gap: s.$space-s;
   padding-inline: s.$space-m;

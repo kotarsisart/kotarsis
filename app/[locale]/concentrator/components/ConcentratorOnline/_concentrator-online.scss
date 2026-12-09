@@ -206,9 +206,9 @@
 .concentrator-notification {
   position: fixed;
   z-index: 1000;
-  right: 16px;
-  bottom: 16px;
-  left: 16px;
+  inset-inline-start: 16px;
+  inset-inline-end: 16px;
+  inset-block-end: 16px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -244,7 +244,9 @@
     line-height: 1;
     cursor: pointer;
   }
-  @media (min-width: 390px) { left: auto; }
+  @media (min-width: 390px) {
+    inset-inline-start: auto;
+  }
 }
 
 @keyframes concentrator-notification-in {

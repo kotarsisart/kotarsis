@@ -12,9 +12,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Logotyp för projektet Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis logotyp",
       "langSelect": "Välj språk"
     }
@@ -112,7 +112,7 @@
     },
     "vacancy": {
       "label": "LEDIG TJÄNST",
-      "title": "Junior Frontend Developer",
+      
       "description": "Bli en del av vår dynamiska produktutvecklingsmiljö och hjälp till att omdefiniera en emotionellt skalbar användarupplevelse för företagsbaserade AI-system."
     },
     "requirements": {

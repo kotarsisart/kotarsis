@@ -67,7 +67,7 @@ export default function NewsLetterModal({
           <button
             onClick={onClose}
             className="
-              absolute right-6 top-4 bp-md:top-6
+              absolute inset-e-6 top-4 bp-md:top-6
               text-lg
               text-zinc-500
               transition hover:text-white

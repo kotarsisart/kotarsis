@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo-ul proiectului Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo kotarsis"
     },
     "slogan": "Stabilizează-ți energia cognitivă.",
@@ -28,7 +28,6 @@
   },
   "hero": {
     "slogan": "Concentrează-te fără efort",
-    "title": "Concentrator™",
     "outro": "Tehnologie de focus de nouă generație",
     "button": {
       "default": "Activează focusul",

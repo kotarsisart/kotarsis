@@ -34,7 +34,7 @@
 @mixin about-description {
   font-size: var(--description-320);
   font-weight: var(--font-weight-medium);
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-360) {
     font-size: var(--description-360);

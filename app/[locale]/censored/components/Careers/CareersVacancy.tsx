@@ -43,7 +43,7 @@ export default function CareersVacancy({
             text-2xl bp-lg:text-4xl font-semibold tracking-tight text-white
             "
           >
-            {t("careers.vacancy.title")}
+            Junior Frontend Developer
           </h3>
 
           <p 

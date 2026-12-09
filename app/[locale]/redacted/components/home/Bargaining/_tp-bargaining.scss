@@ -61,7 +61,7 @@
   --bargaining-checkbox-text: #5FDCFF;
   font-size: var(--bargaining-parameter-350);
   font-weight: var(--font-weight-medium);
-  text-align: left;
+  text-align: start;
   color: var(--bargaining-checkbox-text);
 
   @include mx.mq(break-768) {
