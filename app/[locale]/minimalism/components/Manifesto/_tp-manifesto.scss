@@ -13,7 +13,7 @@
   font-size: var(--manifesto-text-350);
   font-weight: var(--font-weight-semibold);
   line-height: 180%;
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-768) {
     font-size: var(--manifesto-text-768);
