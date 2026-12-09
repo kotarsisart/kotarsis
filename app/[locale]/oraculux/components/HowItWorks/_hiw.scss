@@ -108,6 +108,11 @@
 
       @include mx.mq(break-360) {
         flex-direction: row;
+        :root:is(
+          [data-script="arabic"]
+        ) & {
+          flex-direction: row-reverse;
+        }
       }
     }
 
