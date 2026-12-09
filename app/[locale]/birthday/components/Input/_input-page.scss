@@ -187,12 +187,13 @@
       justify-content: space-between;
       width: 100%;
       min-width: 0;
-
+      
       border: 2px solid var(--input-page-link-bg);
       border-radius: var(--input-page-link-border-radius);
     }
-
+    
     &-link {
+      direction: ltr;
       @include input-page-link;
       border: none;
 

@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "birthday": "Birthday",
+      
       "birthdayAlt": "Logotipo del proyecto Birthday Capsule",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logotipo de kotarsis",
       "langSelect": "Selecciona un idioma"
     }

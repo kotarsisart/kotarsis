@@ -41,6 +41,9 @@
     flex-direction: column;
     gap: s.$space-s;
 
+    width: 100%;
+    min-width: 0;
+
     @include mx.mq(break-768) {
       gap: s.$space-m;
     }
@@ -59,8 +62,9 @@
         var(--facts-card-number-end));
 
       @include facts-card-number;
-      word-break: break-all;
-      word-break: break-word;
+      word-break: normal;
+      overflow-wrap: anywhere;
+      line-height: 1.6;
     }
 
     &-outro {
