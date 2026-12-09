@@ -44,7 +44,7 @@
       var(--anger-button-bg-end),
     );
     padding: s.$space-l;
-    padding-left: s.$space-xl;
+    padding-inline-start: s.$space-xl;
     border-radius: var(--main-radius);
     box-shadow: var(--shadow-anger-button-default);
 

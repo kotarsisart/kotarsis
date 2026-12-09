@@ -53,7 +53,7 @@
 
   "hero": {
     "projectAlt": "Redactedプロジェクトのシンボル",
-    "title": "Redacted?",
+    
     "subline": "予期されていた不具合。",
     "button": {
       "default": "受け入れる",

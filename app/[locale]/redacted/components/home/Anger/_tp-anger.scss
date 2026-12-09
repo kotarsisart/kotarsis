@@ -22,6 +22,14 @@
   letter-spacing: 0.05em;
   color: var(--anger-subline);
 
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
+
   @include mx.mq(break-768) {
     font-size: var(--anger-subline-768);
   }
@@ -45,6 +53,15 @@
   font-size: var(--anger-state-350);
   font-weight: var(--font-weight-medium);
   letter-spacing: 0.05em;
+
+  :root:is(
+    [data-script="devanagari"],
+    [data-script="bengali"],
+    [data-script="arabic"]
+  ) & {
+    letter-spacing: normal;
+  }
+
   color: var(--anger-state);
 
   @include mx.mq(break-768) {

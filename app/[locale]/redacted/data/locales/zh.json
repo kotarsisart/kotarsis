@@ -53,7 +53,7 @@
 
   "hero": {
     "projectAlt": "Redacted 项目符号",
-    "title": "Redacted?",
+    
     "subline": "意料之中的故障。",
     "button": {
       "default": "接受",

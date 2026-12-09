@@ -24,11 +24,30 @@
   }
 
   &__rgb {
-    @include mx.contrast-rgb;
+    --gradient-direction: to right;
+
+    background: linear-gradient(
+      var(--gradient-direction),
+      #FF0000,
+      #FF9000,
+      #DEFF07,
+      #6BFF01,
+      #02FF81,
+      #00EEFF,
+      #1E00FF,
+      #9705FF,
+      #FF00EA,
+      #EE0A47
+    );
+
     width: 100%;
     max-width: 400px;
     height: 30px;
     border-radius: 20px;
+
+    :root[dir="rtl"] & {
+      --gradient-direction: to left;
+    }
 
     @include mx.mq(break-768) {
       height: 50px;

@@ -25,22 +25,6 @@
   }
 }
 
-@mixin contrast-rgb {
-  background: linear-gradient(
-    to right,
-    #FF0000,
-    #FF9000,
-    #DEFF07,
-    #6BFF01,
-    #02FF81,
-    #00EEFF,
-    #1E00FF,
-    #9705FF,
-    #FF00EA,
-    #EE0A47
-  );
-}
-
 @mixin contrast-slider-bg {
   background: linear-gradient(
     to right,

@@ -4,6 +4,7 @@
 @use '../tp-headings-crash' as ch;
 
 .focus {
+  direction: ltr;
   width: 100vw;
   height: 100vh;
   background: var(--crash-section-bg);

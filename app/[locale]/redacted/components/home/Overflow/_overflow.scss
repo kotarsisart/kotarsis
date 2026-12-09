@@ -104,7 +104,7 @@
     flex-direction: column;
     gap: s.$space-xs;
     padding-inline: s.$space-l;
-    text-align: left;
+    text-align: start;
     border-radius: var(--overflow-circle-radius);
     &-text {
       @include overflow-figure-circle;

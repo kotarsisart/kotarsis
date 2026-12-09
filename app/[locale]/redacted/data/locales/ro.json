@@ -45,7 +45,7 @@
   },
   "hero": {
     "projectAlt": "Simbolul proiectului Redacted",
-    "title": "Redacted?",
+    
     "subline": "Eșec așteptat.",
     "button": {
       "default": "acceptă",

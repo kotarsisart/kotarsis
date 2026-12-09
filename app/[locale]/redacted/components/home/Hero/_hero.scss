@@ -69,12 +69,12 @@
     justify-content: start;
     align-items: start;
     gap: s.$space-l;
-    text-align: left;
+    text-align: start;
   }
 
   &__title {
     @include h.h1;
-
+    direction: ltr;
   }
 
   &__subline {
@@ -125,7 +125,7 @@
     justify-content: start;
     align-items: start;
     gap: s.$space-xxl;
-    text-align: left;
+    text-align: start;
 
     @include mx.mq(break-768) {
       gap: s.$space-xxxl;

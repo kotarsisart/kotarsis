@@ -45,7 +45,7 @@
   },
   "hero": {
     "projectAlt": "Symbole du projet Redacted",
-    "title": "Redacted?",
+    
     "subline": "Panne attendue.",
     "button": {
       "default": "accepter",

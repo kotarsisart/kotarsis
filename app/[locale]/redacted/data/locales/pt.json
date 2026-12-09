@@ -45,7 +45,7 @@
   },
   "hero": {
     "projectAlt": "Símbolo do projeto Redacted",
-    "title": "Redacted?",
+    
     "subline": "Falha esperada.",
     "button": {
       "default": "aceitar",

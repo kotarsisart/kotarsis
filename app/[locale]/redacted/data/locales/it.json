@@ -45,7 +45,7 @@
   },
   "hero": {
     "projectAlt": "Simbolo del progetto Redacted",
-    "title": "Redacted?",
+    
     "subline": "Errore previsto.",
     "button": {
       "default": "accetta",

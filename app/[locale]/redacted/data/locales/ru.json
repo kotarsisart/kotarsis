@@ -53,7 +53,7 @@
 
   "hero": {
     "projectAlt": "Символ проекта Redacted",
-    "title": "Redacted?",
+    
     "subline": "Ожидаемый сбой.",
     "button": {
       "default": "принять",
