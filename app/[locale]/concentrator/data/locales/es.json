@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logotipo del proyecto Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logotipo de kotarsis"
     },
     "slogan": "Estabiliza tu energía cognitiva.",
@@ -28,7 +28,6 @@
   },
   "hero": {
     "slogan": "Concéntrate sin esfuerzo",
-    "title": "Concentrator™",
     "outro": "Tecnología de enfoque de nueva generación",
     "button": {
       "default": "Activar el enfoque",

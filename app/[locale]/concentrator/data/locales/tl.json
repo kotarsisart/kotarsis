@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo ng proyektong Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo ng kotarsis"
     },
     "slogan": "Patatagin ang enerhiya ng isip.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Magpokus nang walang hirap",
-    "title": "Concentrator™",
     "outro": "Bagong henerasyon ng teknolohiya sa pokus",
     "button": {
       "default": "I-activate ang pokus",

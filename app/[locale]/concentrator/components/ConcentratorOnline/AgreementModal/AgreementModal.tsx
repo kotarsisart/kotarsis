@@ -9,6 +9,8 @@ KeyboardEvent,
 ReactNode,
 } from "react";
 
+import { getLocaleDirection } from "@/data/locales";
+
 import { downloadAgreementHtml } from "../agreement/export";
 import { agreementReferences } from "../agreement/references";
 import { createPortal } from "react-dom";
@@ -47,6 +49,7 @@ export default function AgreementModal({
 
   const params = useParams<{ locale: string }>();
   const locale = resolveAgreementLocale(params.locale ?? "en");
+  const isRTL = getLocaleDirection(params.locale ?? "en") === "rtl";
 
   const dialogRef = useRef<HTMLDialogElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -160,18 +163,21 @@ export default function AgreementModal({
 
   const handleDialogKeyDown = (event: KeyboardEvent<HTMLDialogElement>) => {
     const target = event.target;
+
     if (
-    target instanceof HTMLElement &&
-    target.closest("input, button, textarea, select, [contenteditable='true']")
-  ) return;
+      target instanceof HTMLElement &&
+      target.closest("input, button, textarea, select, [contenteditable='true']")
+    ) return;
+
     if (event.key === "ArrowLeft") {
-    event.preventDefault();
-    changePage(page - 1);
-  }
+      event.preventDefault();
+      changePage(page + (isRTL ? 1 : -1));
+    }
+
     if (event.key === "ArrowRight") {
-    event.preventDefault();
-    changePage(page + 1);
-  }
+      event.preventDefault();
+      changePage(page + (isRTL ? -1 : 1));
+    }
   };
 
   const downloadAgreement = () => {
@@ -312,7 +318,10 @@ export default function AgreementModal({
 
         <div className="agreement-modal__document-meta">
           <span className="agreement-modal__page-info">
-            {t("agreementModal.pageInfo.prefix")} {formatPage(totalPages ? page + 1 : 0)} / {formatPage(totalPages)}
+            {t("agreementModal.pageInfo.prefix")}{" "}
+            <bdi dir="ltr">
+              {formatPage(totalPages ? page + 1 : 0)} / {formatPage(totalPages)}
+            </bdi>
           </span>
           <span className="agreement-modal__document-status">
             C–001 / {formatPage(totalPages ? page + 1 : 0)}
@@ -373,8 +382,11 @@ export default function AgreementModal({
                 className="agreement-modal__return"
                 onClick={returnToReference}
               >
-                ← {t("agreementModal.pageInfo.returnToClause")}{" "}
-                {pages[referenceHistory.at(-1)!]?.id}
+                <span aria-hidden="true">{isRTL ? "→" : "←"}</span>
+                {t("agreementModal.pageInfo.returnToClause")}{" "}
+                <bdi dir="ltr">
+                  {pages[referenceHistory.at(-1)!]?.id}
+                </bdi>
               </button>
             )}
               <div className="agreement-modal__paragraphs">
@@ -394,11 +406,15 @@ export default function AgreementModal({
             type="button"
             disabled={loading || error || page === 0}
             onClick={() => changePage(page - 1)}>
-            <span aria-hidden="true">←</span>
+            <span aria-hidden="true">{isRTL ? "→" : "←"}</span>
             {t("agreementModal.navigation.previous")}
           </button>
 
-          <form className="agreement-modal__jump" onSubmit={submitPage}>
+          <form
+            className="agreement-modal__jump"
+            onSubmit={submitPage}
+            dir="ltr"
+          >
             <input
               ref={pageInputRef}
               type="text"
@@ -433,7 +449,7 @@ export default function AgreementModal({
             disabled={loading || error || page >= totalPages - 1}
             onClick={() => changePage(page + 1)}>
             {t("agreementModal.navigation.next")}
-            <span aria-hidden="true">→</span>
+            <span aria-hidden="true">{isRTL ? "←" : "→"}</span>
           </button>
         </nav>
 

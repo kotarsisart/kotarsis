@@ -29,7 +29,7 @@
   font-family: var(--font-primary);
   font-size: var(--faq-question-320);
   font-weight: var(--font-weight-semibold);
-  text-align: left;
+  text-align: start;
   color: var(--text-faq-question);
   
   @include mx.mq(break-768) {
@@ -44,7 +44,7 @@
   --text-faq-answer: #536175;
   font-size: var(--faq-answer-320);
   font-weight: var(--font-weight-regular);
-  text-align: left;
+  text-align: start;
   color: var(--text-faq-answer);
 
   @include mx.mq(break-768) {

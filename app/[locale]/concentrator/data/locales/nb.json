@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo for prosjektet Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo for kotarsis"
     },
     "slogan": "Stabiliser din kognitive energi.",
@@ -28,7 +28,6 @@
   },
   "hero": {
     "slogan": "Konsentrer deg uten strev",
-    "title": "Concentrator™",
     "outro": "Neste generasjons fokusteknologi",
     "button": {
       "default": "Aktiver fokus",

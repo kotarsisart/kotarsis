@@ -50,20 +50,25 @@ export default function Reviews() {
 
     let isPaused = false;
 
+    const isRTL =
+      getComputedStyle(container).direction === "rtl";
+
+    const direction = isRTL ? -1 : 1;
+
     const autoScroll = () => {
       if (isPaused) return;
 
-      container.scrollLeft += 1;
+      container.scrollLeft += direction;
 
       const maxScroll =
-        innerTrack.scrollWidth;
+        container.scrollWidth - container.clientWidth;
 
       const current =
-        container.scrollLeft;
+        Math.abs(container.scrollLeft);
 
       if (current > maxScroll * 0.7) {
         container.scrollLeft =
-          maxScroll * 0.3;
+          maxScroll * 0.3 * direction;
       }
     };
 

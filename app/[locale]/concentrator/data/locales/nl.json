@@ -13,9 +13,9 @@
   },
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Logo van het project Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo van kotarsis"
     },
     "slogan": "Stabiliseer je cognitieve energie.",
@@ -28,7 +28,6 @@
   },
   "hero": {
     "slogan": "Concentreer je moeiteloos",
-    "title": "Concentrator™",
     "outro": "Focustechnologie van de nieuwe generatie",
     "button": {
       "default": "Activeer je focus",

@@ -78,6 +78,10 @@
 
     &-arrow {
       @include tp.hiw-arrow;
+
+      :root[dir="rtl"] & {
+        transform: scaleX(-1);
+      }
     }
   }
 }

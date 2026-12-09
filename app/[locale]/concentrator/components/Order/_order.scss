@@ -276,73 +276,73 @@
       }
 
       &--1 {
-        left: 4px;
+        inset-inline-start: 4px;
         top: 16px;
       }
 
       &--2 {
-        left: 31px;
+        inset-inline-start: 31px;
         top: 174px;
-        
+
         @include mx.mq(break-360) {
-          left: 41px;
+          inset-inline-start: 41px;
           top: 186px;
         }
         @include mx.mq(break-390) {
-          left: 56px;
+          inset-inline-start: 56px;
         }
         @include mx.mq(break-430) {
-          left: 76px;
+          inset-inline-start: 76px;
         }
         @include mx.mq(break-768) {
-          left: 250px;
+          inset-inline-start: 250px;
           top: 66px;
         }
         @include mx.mq(break-1024) {
-          left: 248px;
+          inset-inline-start: 248px;
           top: 16px;
         }
         @include mx.mq(break-1280) {
-          left: 242px;
+          inset-inline-start: 242px;
           top: 66px;
         }
         @include mx.mq(break-1440) {
-          left: 260px;
+          inset-inline-start: 260px;
           top: 72px;
         }
       }
 
       &--3 {
-        left: 58px;
+        inset-inline-start: 58px;
         top: 332px;
-        
+
         @include mx.mq(break-360) {
-          left: 78px;
+          inset-inline-start: 78px;
           top: 356px;
         }
         @include mx.mq(break-390) {
-          left: 108px;
+          inset-inline-start: 108px;
         }
         @include mx.mq(break-430) {
-          left: 148px;
+          inset-inline-start: 148px;
           top: 360px;
         }
         @include mx.mq(break-768) {
-          left: 496px;
+          inset-inline-start: 496px;
           top: 116px;
         }
         @include mx.mq(break-1024) {
-          left: 126px;
+          inset-inline-start: 126px;
           top: 186px;
         }
         @include mx.mq(break-1280) {
-          left: 480px;
+          inset-inline-start: 480px;
           top: 116px;
         }
         @include mx.mq(break-1440) {
-          left: 516px;
+          inset-inline-start: 516px;
         }
-      }
+      }    
     }
   }
 }

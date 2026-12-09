@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Concentrator™ প্রকল্পের লোগো",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis-এর লোগো"
     },
     "slogan": "জ্ঞানীয় শক্তি স্থিতিশীল করুন।",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "অনায়াসে মনোযোগ দিন",
-    "title": "Concentrator™",
     "outro": "নতুন প্রজন্মের ফোকাস প্রযুক্তি",
     "button": {
       "default": "ফোকাস সক্রিয় করুন",

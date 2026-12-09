@@ -27,6 +27,8 @@ import zh from './zh.json';
 import zhTW from './zh-TW.json';
 import bn from './bn.json';
 import hi from './hi.json';
+import ar from './ar.json';
+import fa from './fa.json';
 
 export const commonMessages = {
   be,
@@ -58,4 +60,6 @@ export const commonMessages = {
   "zh-TW": zhTW,
   bn,
   hi,
+  ar,
+  fa,
 }

@@ -50,10 +50,11 @@
       padding-block: s.$space-m;
       padding-inline: s.$space-l;
     }
-
-
+    
+    
     &-title {
       @include preloader-project;
+      direction: ltr;
     }
   }
 }

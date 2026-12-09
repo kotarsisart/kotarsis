@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Concentrator™ project logo",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis logo"
     },
     "slogan": "Stabilize your cognitive energy levels.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Concentrate without effort",
-    "title": "Concentrator™",
     "outro": "Next-generation focus technology",
     "button": {
       "default": "Activate Focus",

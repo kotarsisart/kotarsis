@@ -14,9 +14,9 @@
 
   "header": {
     "logo": {
-      "project": "Concentrator™",
+      
       "projectAlt": "Логотип проєкту Concentrator™",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Логотип kotarsis"
     },
     "slogan": "Стабілізуйте рівень когнітивної енергії.",
@@ -30,7 +30,6 @@
 
   "hero": {
     "slogan": "Концентруйся без зусиль",
-    "title": "Concentrator™",
     "outro": "Технологія фокусу нового покоління",
     "button": {
       "default": "Активувати фокус",

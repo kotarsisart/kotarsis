@@ -14,7 +14,7 @@
 @mixin story-text {
   font-size: var(--story-text-320);
   font-weight: (--font-weight-regular);
-  text-align: left;
+  text-align: start;
 
   @include mx.mq(break-430) {
     font-size: var(--story-text-430);
@@ -27,7 +27,7 @@
 @mixin story-quote {
   font-size: var(--story-quote-320);
   font-weight: (--font-weight-regular);
-  text-align: left;
+  text-align: start;
   font-style: italic;
 
   @include mx.mq(break-430) {

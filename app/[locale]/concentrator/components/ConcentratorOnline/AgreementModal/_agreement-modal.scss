@@ -1,6 +1,7 @@
 @use '../../../styles/system/index' as mx;
 @use "@/styles/tokens/spacing" as s;
 
+
 .agreement-modal {
   // Concentrator™ document palette
   --agreement-ink: #192b22;
@@ -9,6 +10,12 @@
   --agreement-line: #c6cec3;
   --agreement-paper: #f8f9f3;
   --agreement-surface: #e8ebe2;
+
+  --agreement-progress-direction: to right;
+
+  :root[dir="rtl"] & {
+    --agreement-progress-direction: to left;
+  }
 
   width: calc(100vw - 16px);
   max-width: none;
@@ -136,6 +143,8 @@
   }
 
   &__brand {
+    direction: ltr;
+    unicode-bidi: isolate;
     font-size: 0.95rem;
     font-weight: 800;
     line-height: 1.1;
@@ -241,6 +250,9 @@
 
     @include mx.mq(break-768) {
       font-size: 1.8rem;
+    }
+    :root[data-script="arabic"] & {
+      letter-spacing: normal;
     }
   }
 
@@ -536,11 +548,13 @@
     -webkit-appearance: none;
     border: 0;
     border-radius: 0;
-    background: linear-gradient(to right,
+    background: linear-gradient(
+      var(--agreement-progress-direction),
       var(--agreement-green) 0%,
       var(--agreement-green) var(--progress),
       var(--agreement-line) var(--progress),
-      var(--agreement-line) 100%);
+      var(--agreement-line) 100%
+    );
     background-size: 100% 3px;
     background-repeat: no-repeat;
     background-position: center;
@@ -716,5 +730,15 @@
     *::after {
       transition: none !important;
     }
+  }
+
+  &__section-code,
+  &__section-reference,
+  &__document-code,
+  &__document-status,
+  &__eyebrow,
+  &__department {
+    direction: ltr;
+    unicode-bidi: isolate;
   }
 }
