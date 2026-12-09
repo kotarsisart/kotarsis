@@ -58,8 +58,8 @@ export default function PricingPurchaseModal({
               h-10
               absolute 
               z-1
-              right-1 top-1
-              bp-md:right-4 bp-md:top-2
+              inset-e-1 top-1
+              bp-md:inset-e-4 bp-md:top-2
               text-lg
               text-zinc-500
               cursor-pointer

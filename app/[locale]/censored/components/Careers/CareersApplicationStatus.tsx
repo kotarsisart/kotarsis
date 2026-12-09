@@ -32,7 +32,7 @@ export default function CareersApplicationStatus({
       <button
         onClick={onClose}
         className="
-          absolute right-6 bp-lg:right-4 bp-lg:top-4
+          absolute inset-e-6 bp-lg:inset-e-4 bp-lg:top-4
           text-lg
           text-zinc-500
           transition hover:text-white

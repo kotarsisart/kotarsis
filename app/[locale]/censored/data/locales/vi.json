@@ -11,9 +11,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "logo dự án Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "logo kotarsis",
       "langSelect": "Chọn ngôn ngữ"
     }
@@ -111,7 +111,7 @@
     },
     "vacancy": {
       "label": "VỊ TRÍ ĐANG TUYỂN",
-      "title": "Junior Frontend Developer",
+      
       "description": "Gia nhập môi trường sản phẩm năng động và giúp định nghĩa lại trải nghiệm người dùng có khả năng mở rộng cảm xúc cho hệ thống AI doanh nghiệp."
     },
     "requirements": {

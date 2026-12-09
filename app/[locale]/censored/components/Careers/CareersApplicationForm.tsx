@@ -34,7 +34,7 @@ export default function CareersApplicationForm({
         <button
           onClick={onClose}
           className="
-            absolute right-4 bp-lg:top-2
+            absolute inset-e-4 bp-lg:top-2
             text-lg
             text-zinc-500
             cursor-pointer

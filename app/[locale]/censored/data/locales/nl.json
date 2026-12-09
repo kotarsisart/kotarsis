@@ -12,9 +12,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Logo van het project Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo van kotarsis",
       "langSelect": "Selecteer een taal"
     }
@@ -112,7 +112,7 @@
     },
     "vacancy": {
       "label": "OPENSTAANDE VACATURE",
-      "title": "Junior Frontend Developer",
+      
       "description": "Word onderdeel van onze dynamische productomgeving en help een emotioneel schaalbare gebruikerservaring voor zakelijke AI-systemen opnieuw vorm te geven."
     },
     "requirements": {

@@ -13,9 +13,9 @@
 
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "CENSOREDプロジェクトのロゴ",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsisのロゴ",
       "langSelect": "言語を選択"
     }
@@ -120,7 +120,7 @@
 
     "vacancy": {
       "label": "募集中のポジション",
-      "title": "Junior Frontend Developer",
+      
       "description": "ダイナミックな製品開発環境に参加し、企業向けAIシステムのための、感情的に拡張可能なユーザー体験を再定義しましょう。"
     },
 

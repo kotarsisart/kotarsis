@@ -11,9 +11,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Лагатып праекта Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Лагатып kotarsis",
       "langSelect": "Выберыце мову"
     }
@@ -111,7 +111,7 @@
     },
     "vacancy": {
       "label": "АДКРЫТАЯ ВАКАНСІЯ",
-      "title": "Junior Frontend Developer",
+      
       "description": "Далучайцеся да нашага дынамічнага прадуктовага асяроддзя і дапамагайце пераасэнсоўваць эмацыйна маштабаваны карыстальніцкі досвед для карпаратыўных ШІ-сістэм."
     },
     "requirements": {

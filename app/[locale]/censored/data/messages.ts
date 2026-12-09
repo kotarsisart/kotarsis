@@ -27,6 +27,8 @@ import zh from "./locales/zh.json";
 import zhTW from "./locales/zh-TW.json";
 import bn from './locales/bn.json';
 import hi from './locales/hi.json';
+import ar from './locales/ar.json';
+import fa from './locales/fa.json';
 
 /*
 |--------------------------------------------------------------------------
@@ -68,6 +70,8 @@ export const messages = {
   "zh-TW": zhTW,
   bn,
   hi,
+  ar,
+  fa,
 };
 
 export type Locale = keyof typeof messages;

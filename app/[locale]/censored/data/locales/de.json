@@ -12,9 +12,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Logo des Projekts Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "Logo von kotarsis",
       "langSelect": "Sprache auswählen"
     }
@@ -112,7 +112,7 @@
     },
     "vacancy": {
       "label": "OFFENE STELLE",
-      "title": "Junior Frontend Developer",
+      
       "description": "Werden Sie Teil unseres dynamischen Produktumfelds und helfen Sie dabei, eine emotional skalierbare Benutzererfahrung für KI-Systeme in Unternehmen neu zu definieren."
     },
     "requirements": {

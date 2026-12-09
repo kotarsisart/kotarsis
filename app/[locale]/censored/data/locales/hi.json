@@ -13,9 +13,9 @@
 
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "Censored प्रोजेक्ट का लोगो",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "kotarsis का लोगो",
       "langSelect": "भाषा चुनें"
     }
@@ -120,7 +120,7 @@
 
     "vacancy": {
       "label": "रिक्त पद",
-      "title": "Junior Frontend Developer",
+      
       "description": "हमारे गतिशील प्रोडक्ट वातावरण में शामिल हों और कॉर्पोरेट एआई प्रणालियों के लिए भावनात्मक रूप से स्केलेबल उपयोगकर्ता अनुभव को नए सिरे से परिभाषित करने में मदद करें।"
     },
 

@@ -11,9 +11,9 @@
   },
   "header": {
     "logo": {
-      "projectName": "Censored",
+      
       "projectAlt": "logo ng Censored",
-      "kotarsis": "kotarsis",
+      
       "kotarsisAlt": "logo ng kotarsis",
       "langSelect": "Pumili ng wika"
     }
@@ -111,7 +111,7 @@
     },
     "vacancy": {
       "label": "BAKANTENG POSISYON",
-      "title": "Junior Frontend Developer",
+      
       "description": "Sumali sa aming dynamic na product environment at tumulong baguhin ang emosyonal na scalable na user experience para sa mga corporate AI system."
     },
     "requirements": {

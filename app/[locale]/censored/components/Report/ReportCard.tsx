@@ -41,7 +41,9 @@ export default function ReportCard({
           text-slate-300
         "
       >
-        {value}
+        <bdi dir={value?.endsWith("%") ? "ltr" : "auto"}>
+          {value}
+        </bdi>
       </p>
 
       <p 
