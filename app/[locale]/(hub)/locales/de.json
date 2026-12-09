@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 Gründe, Rothaarige zu lieben, denn ein einziger reicht niemals aus."
+      "description": "1000 Gründe, Rothaarige zu lieben, denn ein einziger reicht niemals aus.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Gründe, Rothaarige zu lieben"
+      }
     },
 
     "birthday": {

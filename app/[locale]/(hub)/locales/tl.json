@@ -30,7 +30,11 @@
       "description": "Tinanggap ang pagkakamali. \nTinanggihan ang kontrol. \nHindi na maaaring itama ang pagkakamaling ito."
     },
     "redheart": {
-      "description": "1000 dahilan para mahalin ang mga taong may pulang buhok, dahil hindi kailanman sapat ang isa lamang."
+      "description": "1000 dahilan para mahalin ang mga taong may pulang buhok, dahil hindi kailanman sapat ang isa lamang.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Dahilan para mahalin ang mga taong pula ang buhok"
+      }
     },
     "birthday": {
       "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali."

@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — onde os pensamentos se tornam transparentes",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 razões para amar pessoas ruivas, porque uma só nunca é suficiente."
+      "description": "1000 razões para amar pessoas ruivas, porque uma só nunca é suficiente.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Motivos para amar os ruivos"
+      }
     },
 
     "birthday": {

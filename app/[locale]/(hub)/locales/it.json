@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — dove i pensieri diventano trasparenti",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 ragioni per amare le persone dai capelli rossi, perché una sola non basta mai."
+      "description": "1000 ragioni per amare le persone dai capelli rossi, perché una sola non basta mai.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Motivi per amare i rossi di capelli"
+      }
     },
 
     "birthday": {

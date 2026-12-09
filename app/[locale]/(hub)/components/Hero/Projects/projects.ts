@@ -77,7 +77,12 @@ export const projects = [
     title: "Redheart",
     descriptionKey: "projects.redheart.description",
     link: "/redheart",
-    image: "/previews/redheart.jpg",
+    image: "/previews/redheart-bg.jpg",
+
+    preview: {
+      titleKey: "projects.redheart.preview.title",
+      subtitleKey: "projects.redheart.preview.subtitle",
+    },
 
     font: "redheart-font",
 

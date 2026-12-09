@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — der tanker blir gjennomsiktige",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 grunner til å elske rødhårede, fordi én aldri er nok."
+      "description": "1000 grunner til å elske rødhårede, fordi én aldri er nok.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Grunner til å elske rødhårede"
+      }
     },
 
     "birthday": {

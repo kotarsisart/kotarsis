@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 důvodů milovat zrzky, protože jeden nikdy nestačí."
+      "description": "1000 důvodů milovat zrzky, protože jeden nikdy nestačí.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Důvodů milovat zrzky"
+      }
     },
 
     "birthday": {

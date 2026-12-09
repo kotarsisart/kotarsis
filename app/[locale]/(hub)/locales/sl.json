@@ -37,7 +37,11 @@
     },
 
     "redheart": {
-      "description": "1000 razlogov za ljubezen do rdečelasih, ker eden nikoli ni dovolj."
+      "description": "1000 razlogov za ljubezen do rdečelasih, ker eden nikoli ni dovolj.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razlogov za ljubezen do rdečelasih"
+      }
     },
 
     "birthday": {

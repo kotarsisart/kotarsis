@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 reasons to love redheads, because one is never enough."
+      "description": "1000 reasons to love redheads, because one is never enough.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Reasons to Love Redheads"
+      }
     },
 
     "birthday": {

@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — waar gedachten transparant worden",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 redenen om van roodharigen te houden, want één reden is nooit genoeg."
+      "description": "1000 redenen om van roodharigen te houden, want één reden is nooit genoeg.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Redenen om van roodharigen te houden"
+      }
     },
 
     "birthday": {

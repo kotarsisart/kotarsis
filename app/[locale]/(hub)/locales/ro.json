@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — acolo unde gândurile devin transparente",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 de motive să iubești persoanele roșcate, pentru că unul singur nu este niciodată suficient."
+      "description": "1000 de motive să iubești persoanele roșcate, pentru că unul singur nu este niciodată suficient.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "De motive să iubești roșcații"
+      }
     },
 
     "birthday": {

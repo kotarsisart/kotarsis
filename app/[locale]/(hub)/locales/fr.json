@@ -37,7 +37,11 @@
     },
 
     "redheart": {
-      "description": "1000 raisons d'aimer les roux et les rousses, parce qu'une seule ne suffit jamais."
+      "description": "1000 raisons d'aimer les roux et les rousses, parce qu'une seule ne suffit jamais.",
+      "preview": {
+        "title": "१०००",
+        "subtitle": "लाल बालों वाले लोगों से प्यार करने के कारण"
+      }
     },
 
     "birthday": {

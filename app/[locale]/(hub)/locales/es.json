@@ -37,7 +37,11 @@
     },
 
     "redheart": {
-      "description": "1000 razones para amar a las personas pelirrojas, porque una sola nunca es suficiente."
+      "description": "1000 razones para amar a las personas pelirrojas, porque una sola nunca es suficiente.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razones para amar a los pelirrojos"
+      }
     },
 
     "birthday": {

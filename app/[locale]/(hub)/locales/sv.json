@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — där tankar blir genomskinliga",
@@ -37,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 anledningar att älska rödhåriga, för en enda räcker aldrig."
+      "description": "1000 anledningar att älska rödhåriga, för en enda räcker aldrig.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razloga da volimo crvenokose"
+      }
     },
 
     "birthday": {

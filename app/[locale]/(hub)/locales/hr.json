@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 razloga voljeti riđokose, jer jedan nikada nije dovoljan."
+      "description": "1000 razloga voljeti riđokose, jer jedan nikada nije dovoljan.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razloga za voljeti crvenokose"
+      }
     },
 
     "birthday": {

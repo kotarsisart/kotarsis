@@ -30,7 +30,11 @@
       "description": "Lỗi đã được chấp nhận. \nQuyền kiểm soát bị từ chối. \nKhông thể sửa chữa lỗi này."
     },
     "redheart": {
-      "description": "1000 lý do để yêu những người tóc đỏ, bởi một lý do thôi chẳng bao giờ là đủ."
+      "description": "1000 lý do để yêu những người tóc đỏ, bởi một lý do thôi chẳng bao giờ là đủ.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Lý do để yêu những người tóc đỏ"
+      }
     },
     "birthday": {
       "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc."

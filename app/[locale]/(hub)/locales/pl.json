@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 powodów, by kochać rudych, bo jeden zawsze to za mało."
+      "description": "1000 powodów, by kochać rudych, bo jeden zawsze to za mało.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Powodów, by kochać rudowłosych"
+      }
     },
 
     "birthday": {

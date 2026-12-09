@@ -1,0 +1,58 @@
+.project-preview {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  container-type: inline-size;
+
+  &__image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+  }
+
+  &__content {
+    position: absolute;
+
+    top: var(--preview-text-y, 50%);
+    left: var(--preview-text-x, 50%);
+
+    transform: translate(-50%, -50%);
+
+    width: var(--preview-text-width, 90%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    font-family: var(--preview-font, inherit);
+    font-size: var(--preview-font-size, 8cqw);
+    font-weight: 400;
+    line-height: var(--preview-line-height, 1.1);
+
+    color: var(--preview-color, #ffffff);
+  }
+
+  &__title,
+  &__subtitle {
+    font: inherit;
+    max-width: 100%;
+  }
+
+  &--redheart {
+    --preview-text-x: 50%;
+    --preview-text-y: 54.37%;
+    --preview-text-width: 90%;
+
+    --preview-font: var(--font-redheart);
+    --preview-font-size: 8cqw;
+    --preview-line-height: 1.1;
+    --preview-color: #F1EEFF;
+  }
+}

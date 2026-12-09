@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "爱上红发之人的1000个理由，因为只有一个理由，永远都不够。"
+      "description": "爱上红发之人的1000个理由，因为只有一个理由，永远都不够。",
+      "preview": {
+        "title": "1000",
+        "subtitle": "爱上红发人士的理由"
+      }
     },
 
     "birthday": {

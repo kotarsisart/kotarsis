@@ -36,7 +36,11 @@
     },
 
     "redheart": {
-      "description": "1000 dôvodov milovať ryšavých, pretože jeden nikdy nestačí."
+      "description": "1000 dôvodov milovať ryšavých, pretože jeden nikdy nestačí.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Dôvodov milovať ryšavých"
+      }
     },
 
     "birthday": {
