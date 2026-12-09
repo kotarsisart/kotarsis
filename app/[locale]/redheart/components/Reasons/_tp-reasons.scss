@@ -25,7 +25,7 @@ html:not(.font-custom) {
   font-size: var(--reasons-font-size);
   font-weight: var(--font-weight-semibold);
   line-height: 1.4;
-  text-align: left;
+  text-align: start;
   color: var(--reasons-text);
 
   @include mx.mq(break-768) {

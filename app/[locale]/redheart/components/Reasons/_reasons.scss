@@ -34,8 +34,10 @@
   &__whisper-skip {
     @include reasons-skip;
 
+    --whisper-offset: 4px;
+
     position: fixed;
-    right: 4px;
+    right: var(--whisper-offset);
     top: 50%;
 
     writing-mode: vertical-rl;
@@ -52,7 +54,12 @@
       pointer-events: auto;
     }
 
-    // Японский и китайский — естественное вертикальное письмо
+    :root[dir="rtl"] & {
+      right: auto;
+      left: var(--whisper-offset);
+      transform: translateY(-50%);
+    }
+
     &:lang(ja),
     &:lang(zh),
     &:lang(zh-TW) {
@@ -61,11 +68,11 @@
     }
 
     @include mx.mq(break-768) {
-      right: 24px;
+      --whisper-offset: 24px;
     }
 
     @include mx.mq(break-1024) {
-      right: 40px;
+      --whisper-offset: 40px;
     }
   }
 }

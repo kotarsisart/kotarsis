@@ -8,6 +8,11 @@ import { useState, useEffect, useRef } from "react";
 export default function Reasons() {
   const { t, locale } = useI18n();
 
+  const numberFormatter = new Intl.NumberFormat(locale, {
+    useGrouping: false,
+    numberingSystem: locale === "ar" ? "arab" : undefined,
+  });
+
   const reasons =
     reasonsMessages[
       locale as keyof typeof reasonsMessages
@@ -90,9 +95,9 @@ export default function Reasons() {
             key={`${locale}-${index}`}
             className="reasons__reason"
           >
-            <span className="reasons__number">
-              {index + 1}.
-            </span>{" "}
+          <span className="reasons__number">
+            {numberFormatter.format(index + 1)}.
+          </span>{" "}
             {reason}
           </p>
         ))}
