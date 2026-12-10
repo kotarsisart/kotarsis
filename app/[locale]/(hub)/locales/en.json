@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Are you lacking concentration? I know the solution to your problem:"
+      "description": "Are you lacking concentration? I know the solution to your problem:",
+      "preview": {
+        "subtitle": "A revolutionary device that will help you focus. Now available!"
+      }
     },
 
     "minimalism": {

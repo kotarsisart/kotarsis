@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "总是无法集中注意力吗？我知道该怎么解决你的问题："
+      "description": "总是无法集中注意力吗？我知道该怎么解决你的问题：",
+      "preview": {
+        "subtitle": "助你专注的革命性设备。现已上市！"
+      }
     },
 
     "minimalism": {

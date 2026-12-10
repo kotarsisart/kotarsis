@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Fai fatica a concentrarti? Conosco la soluzione al tuo problema:"
+      "description": "Fai fatica a concentrarti? Conosco la soluzione al tuo problema:",
+      "preview": {
+        "subtitle": "Un dispositivo rivoluzionario che ti aiuterà a concentrarti. Ora disponibile!"
+      }
     },
 
     "minimalism": {

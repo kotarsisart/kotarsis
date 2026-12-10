@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Kun je je moeilijk concentreren? Ik weet de oplossing voor jouw probleem:"
+      "description": "Kun je je moeilijk concentreren? Ik weet de oplossing voor jouw probleem:",
+      "preview": {
+        "subtitle": "Een revolutionair apparaat dat je helpt focussen. Nu verkrijgbaar!"
+      }
     },
 
     "minimalism": {

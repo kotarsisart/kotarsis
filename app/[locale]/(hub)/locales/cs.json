@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Chybí ti soustředění? Znám řešení tvého problému:"
+      "description": "Chybí ti soustředění? Znám řešení tvého problému:",
+      "preview": {
+        "subtitle": "Revoluční zařízení, které ti pomůže se soustředit. Už v prodeji!"
+      }
     },
 
     "minimalism": {

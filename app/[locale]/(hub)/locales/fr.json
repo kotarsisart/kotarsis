@@ -28,7 +28,10 @@
     },
 
     "concentrator": {
-      "description": "Tu as du mal à te concentrer ? Je connais la solution à ton problème :"
+      "description": "Tu as du mal à te concentrer ? Je connais la solution à ton problème :",
+      "preview": {
+        "subtitle": "Un appareil révolutionnaire pour t’aider à te concentrer. Déjà disponible !"
+      }
     },
 
     "minimalism": {

@@ -24,7 +24,10 @@
       }
     },
     "concentrator": {
-      "description": "集中できなくて困ってる？ その悩みを解決する方法があるよ："
+      "description": "集中できなくて困ってる？ その悩みを解決する方法があるよ：",
+      "preview": {
+        "subtitle": "集中力を高める革新的なデバイス。ついに発売！"
+      }
     },
     "minimalism": {
       "description": "黒、白\nそして\nその間の余白"

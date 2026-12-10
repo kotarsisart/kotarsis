@@ -31,7 +31,11 @@ export const projects = [
     title: "Concentrator™",
     descriptionKey: "projects.concentrator.description",
     link: "/concentrator",
-    image: "/previews/concentrator.jpg",
+    image: "/previews/concentrator-bg.jpg",
+
+    preview: {
+      subtitleKey: "projects.concentrator.preview.subtitle",
+    },
 
     font: "concentrator-font",
 

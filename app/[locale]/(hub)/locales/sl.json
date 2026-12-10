@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Manjka ti koncentracije? Poznam rešitev tvojega problema:"
+      "description": "Manjka ti koncentracije? Poznam rešitev tvojega problema:",
+      "preview": {
+        "subtitle": "Revolucionarna naprava, ki ti bo pomagala pri zbranosti. Že na voljo!"
+      }
     },
 
     "minimalism": {

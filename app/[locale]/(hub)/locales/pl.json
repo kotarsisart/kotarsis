@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Brakuje Ci koncentracji? Znam rozwiązanie Twojego problemu:"
+      "description": "Brakuje Ci koncentracji? Znam rozwiązanie Twojego problemu:",
+      "preview": {
+        "subtitle": "Rewolucyjne urządzenie, które pomoże Ci się skupić. Już dostępne!"
+      }
     },
 
     "minimalism": {

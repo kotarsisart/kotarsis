@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Está com dificuldade para se concentrar? Eu conheço a solução para o seu problema:"
+      "description": "Está com dificuldade para se concentrar? Eu conheço a solução para o seu problema:",
+      "preview": {
+        "subtitle": "Um dispositivo revolucionário que ajuda você a se concentrar. Já disponível!"
+      }
     },
 
     "minimalism": {

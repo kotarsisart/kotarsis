@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Fällt es dir schwer, dich zu konzentrieren? Ich kenne die Lösung für dein Problem:"
+      "description": "Fällt es dir schwer, dich zu konzentrieren? Ich kenne die Lösung für dein Problem:",
+      "preview": {
+        "subtitle": "Ein revolutionäres Gerät, das dir hilft, dich zu konzentrieren. Jetzt erhältlich!"
+      }
     },
 
     "minimalism": {

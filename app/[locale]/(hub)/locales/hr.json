@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Nedostaje ti koncentracije? Znam rješenje tvog problema:"
+      "description": "Nedostaje ti koncentracije? Znam rješenje tvog problema:",
+      "preview": {
+        "subtitle": "Revolucionarni uređaj koji će ti pomoći da se usredotočiš. Sada u prodaji!"
+      }
     },
 
     "minimalism": {

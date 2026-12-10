@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "집중하기 어려운가요? 그 문제를 해결할 방법을 알고 있어요:"
+      "description": "집중하기 어려운가요? 그 문제를 해결할 방법을 알고 있어요:",
+      "preview": {
+        "subtitle": "집중을 도와주는 혁신적인 기기. 드디어 출시!"
+      }
     },
 
     "minimalism": {

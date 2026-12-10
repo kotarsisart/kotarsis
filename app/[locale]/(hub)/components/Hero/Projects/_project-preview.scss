@@ -134,4 +134,32 @@
       }
     }
   }
+
+  /* === CONCENTRATOR === */
+  &--concentrator {
+    --preview-text-x: 72%;
+    --preview-text-y: 55%;
+    --preview-text-width: 48%;
+    --preview-translate-y: 0%;
+
+    --preview-font: var(--font-concentrator);
+    --preview-font-size: 4cqw;
+    --preview-font-weight: 600;
+    --preview-line-height: 1.4;
+    --preview-color: #000000;
+
+    .project-preview__subtitle {
+      width: 100%;
+
+      font-size: mx.font-scale(var(--preview-font-size));
+      text-align: start;
+
+      :root[data-script="hangul"] &,
+      :root[data-script="japanese"] &,
+      :root[data-script="arabic"] &,
+      :root:lang(zh) & {
+        --font-scale: 1.15;
+      }
+    }
+  }
 }

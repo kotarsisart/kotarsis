@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Îți este greu să te concentrezi? Știu soluția problemei tale:"
+      "description": "Îți este greu să te concentrezi? Știu soluția problemei tale:",
+      "preview": {
+        "subtitle": "Un dispozitiv revoluționar care te ajută să te concentrezi. Acum disponibil!"
+      }
     },
 
     "minimalism": {

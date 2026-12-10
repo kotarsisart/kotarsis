@@ -24,7 +24,10 @@
       }
     },
     "concentrator": {
-      "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:"
+      "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:",
+      "preview": {
+        "subtitle": "Thiết bị mang tính cách mạng giúp bạn tập trung. Đã có mặt!"
+      }
     },
     "minimalism": {
       "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa"

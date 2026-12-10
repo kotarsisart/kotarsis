@@ -24,7 +24,10 @@
       }
     },
     "concentrator": {
-      "description": "Nahihirapan ka bang magpokus? Alam ko ang solusyon sa problema mo:"
+      "description": "Nahihirapan ka bang magpokus? Alam ko ang solusyon sa problema mo:",
+      "preview": {
+        "subtitle": "Rebolusyonaryong aparato na tutulong sa iyong magpokus. Mabibili na!"
+      }
     },
     "minimalism": {
       "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan"

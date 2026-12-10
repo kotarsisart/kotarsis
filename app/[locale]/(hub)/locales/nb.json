@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Sliter du med å konsentrere deg? Jeg vet løsningen på problemet ditt:"
+      "description": "Sliter du med å konsentrere deg? Jeg vet løsningen på problemet ditt:",
+      "preview": {
+        "subtitle": "En revolusjonerende enhet som hjelper deg å fokusere. Nå tilgjengelig!"
+      }
     },
 
     "minimalism": {

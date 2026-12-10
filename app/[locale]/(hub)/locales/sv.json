@@ -27,7 +27,10 @@
     },
 
     "concentrator": {
-      "description": "Har du svårt att koncentrera dig? Jag vet lösningen på ditt problem:"
+      "description": "Har du svårt att koncentrera dig? Jag vet lösningen på ditt problem:",
+      "preview": {
+        "subtitle": "En revolutionerande enhet som hjälper dig att fokusera. Nu tillgänglig!"
+      }
     },
 
     "minimalism": {
