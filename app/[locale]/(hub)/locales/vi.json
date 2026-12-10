@@ -18,7 +18,10 @@
     "go": "→ đến trang dự án",
     "comingSoon": "Sắp ra mắt",
     "oraculux": {
-      "description": "Muốn một chút phép màu? Muốn biết số phận của mình? Hãy hỏi Oraculux!"
+      "description": "Muốn một chút phép màu? Muốn biết số phận của mình? Hãy hỏi Oraculux!",
+      "preview": {
+        "subtitle": "Biết cả những điều bạn chưa từng nghĩ đến"
+      }
     },
     "concentrator": {
       "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:"

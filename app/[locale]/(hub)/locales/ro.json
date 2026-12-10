@@ -20,7 +20,10 @@
     "go": "→ mergi la pagină",
     "comingSoon": "În curând",
     "oraculux": {
-      "description": "Vrei puțină magie? Vrei să-ți afli destinul? Întreabă-l pe Oraculux!"
+      "description": "Vrei puțină magie? Vrei să-ți afli destinul? Întreabă-l pe Oraculux!",
+      "preview": {
+        "subtitle": "Știe lucruri la care nici nu te-ai gândit"
+      }
     },
 
     "concentrator": {

@@ -20,7 +20,10 @@
     "go": "→ idi na stranicu",
     "comingSoon": "Uskoro",
     "oraculux": {
-      "description": "Želiš malo magije? Želiš da saznaš svoju sudbinu? Pitanj Oraculux!"
+      "description": "Želiš malo magije? Želiš da saznaš svoju sudbinu? Pitanj Oraculux!",
+      "preview": {
+        "subtitle": "Zna i ono o čemu nikada nisi razmišljao"
+      }
     },
 
     "concentrator": {

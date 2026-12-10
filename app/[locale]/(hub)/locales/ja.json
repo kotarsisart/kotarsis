@@ -18,7 +18,10 @@
     "go": "→ ページへ移動",
     "comingSoon": "近日公開",
     "oraculux": {
-      "description": "少し魔法に触れてみたい？ 自分の運命を知りたい？ Oraculuxに聞いてみよう！"
+      "description": "少し魔法に触れてみたい？ 自分の運命を知りたい？ Oraculuxに聞いてみよう！",
+      "preview": {
+        "subtitle": "思いもよらぬことを知る"
+      }
     },
     "concentrator": {
       "description": "集中できなくて困ってる？ その悩みを解決する方法があるよ："

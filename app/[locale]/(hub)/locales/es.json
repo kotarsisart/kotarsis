@@ -21,7 +21,10 @@
     "go": "→ ir a la página",
     "comingSoon": "Próximamente",
     "oraculux": {
-      "description": "¿Quieres un poco de magia? ¿Quieres conocer tu destino? ¡Pregúntale a Oraculux!"
+      "description": "¿Quieres un poco de magia? ¿Quieres conocer tu destino? ¡Pregúntale a Oraculux!",
+      "preview": {
+        "subtitle": "Sabe lo que nunca se te ocurrió"
+      }
     },
 
     "concentrator": {

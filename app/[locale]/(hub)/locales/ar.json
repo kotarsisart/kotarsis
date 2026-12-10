@@ -20,7 +20,10 @@
     "go": "← الانتقال إلى الصفحة",
     "comingSoon": "قريبًا",
     "oraculux": {
-      "description": "أتريد قليلًا من السحر؟ أتريد معرفة مصيرك؟ اسأل Oraculux!"
+      "description": "أتريد قليلًا من السحر؟ أتريد معرفة مصيرك؟ اسأل Oraculux!",
+      "preview": {
+        "subtitle": "يعرف ما لم يخطر ببالك قط"
+      }
     },
 
     "concentrator": {

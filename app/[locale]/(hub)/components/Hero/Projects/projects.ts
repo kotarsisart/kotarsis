@@ -10,7 +10,11 @@ export const projects = [
     title: "Oraculux",
     descriptionKey: "projects.oraculux.description",
     link: "/oraculux",
-    image: "/previews/oraculux.jpg",
+    image: "/previews/oraculux-bg.jpg",
+
+    preview: {
+      subtitleKey: "projects.oraculux.preview.subtitle",
+    },
 
     font: "oraculux-font",
 

@@ -21,7 +21,10 @@
     "comingSoon": "Хутка",
     "oraculux": {
       "title": "Oraculux",
-      "description": "Хочаш крыху магіі? Хочаш даведацца свой лёс? Спытайся ў Oraculux!"
+      "description": "Хочаш крыху магіі? Хочаш даведацца свой лёс? Спытайся ў Oraculux!",
+      "preview": {
+        "subtitle": "Ведае тое, пра што ты і не думаў"
+      }
     },
 
     "concentrator": {

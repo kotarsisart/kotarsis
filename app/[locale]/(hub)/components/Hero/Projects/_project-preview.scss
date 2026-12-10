@@ -1,3 +1,5 @@
+@use '@/styles/system/mixins' as mx;
+
 .project-preview {
   position: relative;
 
@@ -21,7 +23,10 @@
     top: var(--preview-text-y, 50%);
     left: var(--preview-text-x, 50%);
 
-    transform: translate(-50%, -50%);
+    transform: translate(
+      -50%,
+      var(--preview-translate-y, -50%)
+    );
 
     width: var(--preview-text-width, 90%);
 
@@ -33,10 +38,12 @@
 
     font-family: var(--preview-font, inherit);
     font-size: var(--preview-font-size, 8cqw);
-    font-weight: 400;
+    font-weight: var(--preview-font-weight, 400);
     line-height: var(--preview-line-height, 1.1);
 
     color: var(--preview-color, #ffffff);
+
+    pointer-events: none;
   }
 
   &__title,
@@ -45,14 +52,86 @@
     max-width: 100%;
   }
 
+  /* === ORACULUX === */
+  &--oraculux {
+    --preview-text-x: 50%;
+    --preview-text-y: 72%;
+    --preview-text-width: 92%;
+    --preview-translate-y: 0%;
+
+    --preview-font: var(--font-oraculux);
+    --preview-font-size: 3.6cqw;
+    --preview-font-weight: 700;
+    --preview-line-height: 1.353;
+    --preview-color: #F1EEFF;
+    
+    .project-preview__subtitle {
+      font-size: mx.font-scale(var(--preview-font-size, 8cqw));
+      text-wrap: balance;
+
+      :root[data-script="japanese"] & {
+        --font-scale: 1.5;
+      }
+
+      :root[data-script="hangul"] & {
+        --font-scale: 1.4;
+      }
+
+      :root:lang(zh) & {
+        --font-scale: 1.7;
+      }
+
+      :root[data-script="devanagari"] & {
+        --font-scale: 1.25;
+      }
+
+      :root[data-script="bengali"] & {
+        --font-scale: 1.5;
+      }
+
+      :root[data-script="arabic"] & {
+        --font-scale: 1.8;
+      }
+    }
+  }
+
+  /* === REDHEART === */
   &--redheart {
     --preview-text-x: 50%;
     --preview-text-y: 54.37%;
     --preview-text-width: 90%;
 
     --preview-font: var(--font-redheart);
-    --preview-font-size: 8cqw;
+    --preview-font-size: 8.25cqw;
     --preview-line-height: 1.1;
     --preview-color: #F1EEFF;
+
+    .project-preview__subtitle {
+      font-size: mx.font-scale(var(--preview-font-size, 9cqw));
+
+      :root:lang(mk) &,
+      :root:lang(nl) &,
+      :root:lang(bn) &,
+      :root:lang(tl) &,
+      :root:lang(bg) & {
+        --font-scale: 0.9;
+      }
+      
+      :root[data-script="hangul"] &,
+      :root:lang(hi) & {
+        --font-scale: 0.7;
+      }
+
+      :root:lang(uk) &,
+      :root:lang(be) & {
+        --font-scale: 1.05;
+      }
+
+      :root:lang(fr) &,
+      :root:lang(pt) &,
+      :root:lang(cs) & {
+        --font-scale: 1.1;
+      }
+    }
   }
 }

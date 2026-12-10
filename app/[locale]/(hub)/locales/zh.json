@@ -20,7 +20,10 @@
     "go": "→ 前往页面",
     "comingSoon": "即将推出",
     "oraculux": {
-      "description": "想体验一点魔法吗？想知道自己的命运吗？问问 Oraculux 吧！"
+      "description": "想体验一点魔法吗？想知道自己的命运吗？问问 Oraculux 吧！",
+      "preview": {
+        "subtitle": "知晓你从未想过的事"
+      }
     },
 
     "concentrator": {

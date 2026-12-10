@@ -20,7 +20,10 @@
     "go": "→ gå til siden",
     "comingSoon": "Kommer snart",
     "oraculux": {
-      "description": "Har du lyst på litt magi? Vil du kjenne skjebnen din? Spør Oraculux!"
+      "description": "Har du lyst på litt magi? Vil du kjenne skjebnen din? Spør Oraculux!",
+      "preview": {
+        "subtitle": "Vet det du aldri har tenkt på"
+      }
     },
 
     "concentrator": {

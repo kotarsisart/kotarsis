@@ -20,7 +20,10 @@
     "go": "→ gå till sidan",
     "comingSoon": "Kommer snart",
     "oraculux": {
-      "description": "Vill du ha lite magi? Vill du veta ditt öde? Fråga Oraculux!"
+      "description": "Vill du ha lite magi? Vill du veta ditt öde? Fråga Oraculux!",
+      "preview": {
+        "subtitle": "Vet det du aldrig har tänkt på"
+      }
     },
 
     "concentrator": {

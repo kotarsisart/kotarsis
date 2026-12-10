@@ -20,7 +20,10 @@
     "go": "→ přejít na stránku",
     "comingSoon": "Již brzy",
     "oraculux": {
-      "description": "Chceš trochu magie? Chceš poznat svůj osud? Zeptej se Oraculux!"
+      "description": "Chceš trochu magie? Chceš poznat svůj osud? Zeptej se Oraculux!",
+      "preview": {
+        "subtitle": "Ví i to, co tě nikdy nenapadlo"
+      }
     },
 
     "concentrator": {

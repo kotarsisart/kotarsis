@@ -3,7 +3,7 @@ import { useI18n } from "@/data/I18nProvider";
 import "./_project-preview.scss";
 
 export interface ProjectPreviewContent {
-  titleKey: string;
+  titleKey?: string;
   subtitleKey?: string;
 }
 
@@ -31,23 +31,25 @@ export default function ProjectPreview({
 
   return (
     <div className={`project-preview project-preview--${id}`}>
-    <Image
-      src={image}
-      className="project-preview__image"
-      alt={preview ? "" : title}
-      fill
-      sizes="(min-width: 1024px) 420px,
-            (min-width: 390px) 355px,
-            (min-width: 360px) 340px,
-            300px"
-      priority={priority}
-    />
+      <Image
+        src={image}
+        className="project-preview__image"
+        alt={preview?.titleKey ? "" : title}
+        fill
+        sizes="(min-width: 1024px) 420px,
+              (min-width: 390px) 355px,
+              (min-width: 360px) 340px,
+              300px"
+        priority={priority}
+      />
 
       {preview && (
         <div className="project-preview__content">
-          <span className="project-preview__title">
-            {t(preview.titleKey)}
-          </span>
+          {preview.titleKey && (
+            <span className="project-preview__title">
+              {t(preview.titleKey)}
+            </span>
+          )}
 
           {preview.subtitleKey && (
             <span className="project-preview__subtitle">

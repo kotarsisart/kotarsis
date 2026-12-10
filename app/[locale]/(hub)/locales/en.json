@@ -20,7 +20,10 @@
     "go": "→ go to the page",
     "comingSoon": "Coming Soon",
     "oraculux": {
-      "description": "How about some magic? Do you want to know your fate? Ask Oraculux!"
+      "description": "How about some magic? Do you want to know your fate? Ask Oraculux!",
+      "preview": {
+        "subtitle": "Knows what you never thought about"
+      }
     },
 
     "concentrator": {

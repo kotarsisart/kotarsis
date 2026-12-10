@@ -20,7 +20,10 @@
     "go": "→ przejdź do strony",
     "comingSoon": "Już wkrótce",
     "oraculux": {
-      "description": "Masz ochotę na odrobinę magii? Chcesz poznać swoje przeznaczenie? Zapytaj Oraculux!"
+      "description": "Masz ochotę na odrobinę magii? Chcesz poznać swoje przeznaczenie? Zapytaj Oraculux!",
+      "preview": {
+        "subtitle": "Wie to, o czym nawet nie pomyślałeś"
+      }
     },
 
     "concentrator": {

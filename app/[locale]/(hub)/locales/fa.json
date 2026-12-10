@@ -20,7 +20,10 @@
     "go": "← رفتن به صفحه",
     "comingSoon": "به‌زودی",
     "oraculux": {
-      "description": "کمی جادو می‌خواهی؟ می‌خواهی سرنوشتت را بدانی؟ از Oraculux بپرس!"
+      "description": "کمی جادو می‌خواهی؟ می‌خواهی سرنوشتت را بدانی؟ از Oraculux بپرس!",
+      "preview": {
+        "subtitle": "يعرف ما لم يخطر ببالك قط"
+      }
     },
 
     "concentrator": {

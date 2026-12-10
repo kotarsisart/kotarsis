@@ -20,7 +20,10 @@
     "go": "→ naar de pagina",
     "comingSoon": "Binnenkort",
     "oraculux": {
-      "description": "Zin in een beetje magie? Wil je je lot ontdekken? Vraag het aan Oraculux!"
+      "description": "Zin in een beetje magie? Wil je je lot ontdekken? Vraag het aan Oraculux!",
+      "preview": {
+        "subtitle": "Weet waar je nooit aan hebt gedacht"
+      }
     },
 
     "concentrator": {

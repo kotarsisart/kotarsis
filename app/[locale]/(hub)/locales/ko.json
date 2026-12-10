@@ -20,7 +20,10 @@
     "go": "→ 페이지로 이동",
     "comingSoon": "곧 공개",
     "oraculux": {
-      "description": "마법을 조금 경험해 보고 싶나요? 자신의 운명이 궁금한가요? Oraculux에게 물어보세요!"
+      "description": "마법을 조금 경험해 보고 싶나요? 자신의 운명이 궁금한가요? Oraculux에게 물어보세요!",
+      "preview": {
+        "subtitle": "당신이 생각조차 못한 것을 알고 있다"
+      }
     },
 
     "concentrator": {
