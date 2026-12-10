@@ -9,7 +9,7 @@ export interface ProjectPreviewContent {
 
 interface ProjectPreviewProps {
   id: string;
-  image: string;
+  image?: string;
   title: string;
   priority?: boolean;
   preview?: ProjectPreviewContent;
@@ -31,17 +31,19 @@ export default function ProjectPreview({
 
   return (
     <div className={`project-preview project-preview--${id}`}>
-      <Image
-        src={image}
-        className="project-preview__image"
-        alt={preview?.titleKey ? "" : title}
-        fill
-        sizes="(min-width: 1024px) 420px,
-              (min-width: 390px) 355px,
-              (min-width: 360px) 340px,
-              300px"
-        priority={priority}
-      />
+      {image && (
+        <Image
+          src={image}
+          className="project-preview__image"
+          alt={preview?.titleKey ? "" : title}
+          fill
+          sizes="(min-width: 1024px) 420px,
+                (min-width: 390px) 355px,
+                (min-width: 360px) 340px,
+                300px"
+          priority={priority}
+        />
+      )}
 
       {preview && (
         <div className="project-preview__content">

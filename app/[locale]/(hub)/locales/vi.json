@@ -30,7 +30,10 @@
       }
     },
     "minimalism": {
-      "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa"
+      "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa",
+      "preview": {
+        "title": "Tối giản"
+      }
     },
     "redacted": {
       "description": "Lỗi đã được chấp nhận. \nQuyền kiểm soát bị từ chối. \nKhông thể sửa chữa lỗi này."

@@ -52,7 +52,10 @@ export const projects = [
     title: "Minimalism",
     descriptionKey: "projects.minimalism.description",
     link: "/minimalism",
-    image: "/previews/minimalism.jpg",
+
+    preview: {
+      titleKey: "projects.minimalism.preview.title",
+    },
 
     font: "minimalism-font",
 

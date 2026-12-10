@@ -34,7 +34,10 @@
     },
 
     "minimalism": {
-      "description": "검정, 하양\n그리고\n그 사이의 여백"
+      "description": "검정, 하양\n그리고\n그 사이의 여백",
+      "preview": {
+        "title": "미니멀리즘"
+      }
     },
 
     "redacted": {

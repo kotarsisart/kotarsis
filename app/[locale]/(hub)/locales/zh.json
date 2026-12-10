@@ -34,7 +34,10 @@
     },
 
     "minimalism": {
-      "description": "黑、白\n以及\n两者之间的留白"
+      "description": "黑、白\n以及\n两者之间的留白",
+      "preview": {
+        "title": "极简主义"
+      }
     },
 
     "redacted": {

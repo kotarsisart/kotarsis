@@ -7,7 +7,7 @@ import ProjectPreview, {
 
 interface ProjectCardProps {
   id: string;
-  image: string;
+  image?: string;
   preview?: ProjectPreviewContent;
   priority?: boolean;
   title: string;

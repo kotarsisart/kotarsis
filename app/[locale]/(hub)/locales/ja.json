@@ -30,7 +30,10 @@
       }
     },
     "minimalism": {
-      "description": "黒、白\nそして\nその間の余白"
+      "description": "黒、白\nそして\nその間の余白",
+      "preview": {
+        "title": "ミニマリズム"
+      }
     },
     "redacted": {
       "description": "エラーは受理された。\n制御は拒否された。\nこのエラーは修正できない。"

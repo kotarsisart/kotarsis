@@ -51,11 +51,15 @@ body {
 
   --font-oraculux: "Cinzel Variable", "Gowun Batang", serif;
   --font-redheart: "Gowun Dodum", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Noto Sans KR Variable", sans-serif;
+  --font-minimalism: "Gowun Dodum", "Comfortaa Variable", sans-serif;
 }
 
 :root[data-script="japanese"] {
   --font-oraculux: "Cinzel Variable", "Shippori Mincho", serif;
   --font-redheart: "M PLUS Rounded 1c", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Noto Sans JP Variable", sans-serif;
+  --font-minimalism: "M PLUS Rounded 1c", "Comfortaa Variable", sans-serif;
 }
 
 :root:lang(zh) {
@@ -63,6 +67,15 @@ body {
 
   --font-oraculux: "Cinzel Variable", "Noto Serif SC Variable", serif;
   --font-redheart: "LXGW WenKai", sans-serif;
+  --font-minimalism: "LXGW WenKai", "Comfortaa Variable", sans-serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-concentrator: "Exo 2 Variable", "Noto Sans SC Variable", sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-concentrator: "Exo 2 Variable", "Noto Sans TC Variable", sans-serif;
 }
 
 :root[data-script="devanagari"] {
@@ -70,6 +83,8 @@ body {
 
   --font-oraculux: "Cinzel Variable", "Amita", serif;
   --font-redheart: "Kalam", "Baloo 2 Variable", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Rajdhani", sans-serif;
+  --font-minimalism: "Baloo 2 Variable", "Comfortaa Variable", sans-serif;
 }
 
 :root[data-script="bengali"] {
@@ -77,6 +92,8 @@ body {
 
   --font-oraculux: "Cinzel Variable", "Tiro Bangla", serif;
   --font-redheart: "Galada", "Baloo Da 2 Variable", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Anek Bangla Variable", sans-serif;
+  --font-minimalism: "Baloo Da 2 Variable", "Comfortaa Variable", sans-serif;
 }
 
 :root[data-script="arabic"] {
@@ -86,4 +103,15 @@ body {
 
   --font-oraculux: "Cinzel Variable", "Aref Ruqaa", serif;
   --font-redheart: "Aref Ruqaa", "Vazirmatn Variable", sans-serif;
+
+  --font-concentrator:
+    "Exo 2 Variable",
+    "Changa Variable",
+    "Vazirmatn Variable",
+    sans-serif;
+
+  --font-minimalism:
+    "M PLUS Rounded 1c",
+    "Vazirmatn Variable",
+    sans-serif;
 }

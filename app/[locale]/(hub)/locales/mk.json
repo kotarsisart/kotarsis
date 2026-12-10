@@ -34,7 +34,10 @@
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Минимализам"
+      }
     },
 
     "redacted": {

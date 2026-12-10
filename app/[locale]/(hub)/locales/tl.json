@@ -30,7 +30,10 @@
       }
     },
     "minimalism": {
-      "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan"
+      "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan",
+      "preview": {
+        "title": "Minimalismo"
+      }
     },
     "redacted": {
       "description": "Tinanggap ang pagkakamali. \nTinanggihan ang kontrol. \nHindi na maaaring itama ang pagkakamaling ito."
