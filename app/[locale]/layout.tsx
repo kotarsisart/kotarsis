@@ -1,7 +1,14 @@
 import {
+  locales,
   getLocaleDirection,
   getLocaleScript,
 } from "@/data/locales";
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({
+    locale,
+  }));
+}
 
 export default async function LocaleLayout({
   children,

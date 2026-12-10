@@ -30,7 +30,7 @@ export default function Footer() {
         coffeeIcon="/projects/oraculux/icons/footer/coffee.svg"
         coffeeWidth={24}
         coffeeHeight={30}
-        coffeeAlt={t("footer.coffeeAlt")}
+        coffeeAlt={t("footer.alt.coffee")}
       />
 
       {/* === CREATION INFO BLOCK === */}
