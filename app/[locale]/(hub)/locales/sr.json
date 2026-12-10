@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Vaš sledeći\nrukovodilac je\nalgoritam."
+      "description": "Vaš sledeći\nrukovodilac je\nalgoritam.",
+      "preview": {
+        "confidential": "POVERLJIVO",
+        "complianceApproved": "USKLAĐENOST POTVRĐENA",
+        "reportId": "BROJ IZVEŠTAJA",
+        "status": "STATUS: ODOBREN",
+        "summary": {
+          "title": "SAŽETAK",
+          "description": "Censored je poboljšao učinak zaposlenih i smanjio nepredvidivost ljudi u svim odeljenjima"
+        },
+        "results": {
+          "title": "KLJUČNI REZULTATI",
+          "compliance": "Stepen usklađenosti",
+          "emotional": "Emocionalna promenljivost",
+          "productivity": "Rast produktivnosti",
+          "replacement": "Zamena ljudi"
+        }
+      }
     },
     "opinion": {
       "description": "A jesi li siguran da je to tvoje mišljenje?"

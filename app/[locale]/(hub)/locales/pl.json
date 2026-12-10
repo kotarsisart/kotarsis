@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Twoim następnym\nprzełożonym będzie\nalgorytm."
+      "description": "Twoim następnym\nprzełożonym będzie\nalgorytm.",
+      "preview": {
+        "confidential": "POUFNE",
+        "complianceApproved": "ZGODNOŚĆ POTWIERDZONA",
+        "reportId": "NR RAPORTU",
+        "status": "STATUS: ZATWIERDZONY",
+        "summary": {
+          "title": "PODSUMOWANIE",
+          "description": "Censored zwiększył wydajność personelu i ograniczył nieprzewidywalność ludzi we wszystkich działach"
+        },
+        "results": {
+          "title": "KLUCZOWE WYNIKI",
+          "compliance": "Wskaźnik zgodności",
+          "emotional": "Zmienność emocjonalna",
+          "productivity": "Wzrost wydajności",
+          "replacement": "Zastąpienie ludzi"
+        }
+      }
     },
     "opinion": {
       "description": "A jesteś pewien, że to twoja opinia?"

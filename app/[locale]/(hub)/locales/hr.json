@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Vaš sljedeći\nnadređeni je\nalgoritam."
+      "description": "Vaš sljedeći\nnadređeni je\nalgoritam.",
+      "preview": {
+        "confidential": "POVJERLJIVO",
+        "complianceApproved": "USKLAĐENOST POTVRĐENA",
+        "reportId": "BROJ IZVJEŠĆA",
+        "status": "STATUS: ODOBRENO",
+        "summary": {
+          "title": "SAŽETAK",
+          "description": "Censored je poboljšao učinak zaposlenika i smanjio nepredvidivost ljudi u svim odjelima"
+        },
+        "results": {
+          "title": "KLJUČNI REZULTATI",
+          "compliance": "Stupanj usklađenosti",
+          "emotional": "Emocionalna promjenjivost",
+          "productivity": "Rast produktivnosti",
+          "replacement": "Zamjena ljudi"
+        }
+      }
     },
     "opinion": {
       "description": "A jesi li siguran da je to tvoje mišljenje?"

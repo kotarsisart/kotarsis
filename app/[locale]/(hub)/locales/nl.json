@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Je volgende\nleidinggevende is\neen algoritme."
+      "description": "Je volgende\nleidinggevende is\neen algoritme.",
+      "preview": {
+        "confidential": "VERTROUWELIJK",
+        "complianceApproved": "NALEVING BEVESTIGD",
+        "reportId": "RAPPORT-ID",
+        "status": "STATUS: GOEDGEKEURD",
+        "summary": {
+          "title": "SAMENVATTING",
+          "description": "Censored heeft op alle afdelingen de prestaties van het personeel verbeterd en de menselijke onvoorspelbaarheid verminderd"
+        },
+        "results": {
+          "title": "KERNRESULTATEN",
+          "compliance": "Nalevingsscore",
+          "emotional": "Emotionele variatie",
+          "productivity": "Productiviteitsgroei",
+          "replacement": "Vervanging van mensen"
+        }
+      }
     },
 
     "opinion": {

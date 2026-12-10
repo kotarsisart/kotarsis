@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useI18n } from "@/data/I18nProvider";
+import CensoredPreview from "./CensoredPreview/CensoredPreview";
 import "./_project-preview.scss";
 
 export interface ProjectPreviewContent {
@@ -45,20 +46,24 @@ export default function ProjectPreview({
         />
       )}
 
-      {preview && (
-        <div className="project-preview__content">
-          {preview.titleKey && (
-            <span className="project-preview__title">
-              {t(preview.titleKey)}
-            </span>
-          )}
+      {id === "censored" ? (
+        <CensoredPreview />
+      ) : (
+        preview && (
+          <div className="project-preview__content">
+            {preview.titleKey && (
+              <span className="project-preview__title">
+                {t(preview.titleKey)}
+              </span>
+            )}
 
-          {preview.subtitleKey && (
-            <span className="project-preview__subtitle">
-              {t(preview.subtitleKey)}
-            </span>
-          )}
-        </div>
+            {preview.subtitleKey && (
+              <span className="project-preview__subtitle">
+                {t(preview.subtitleKey)}
+              </span>
+            )}
+          </div>
+        )
       )}
     </div>
   );

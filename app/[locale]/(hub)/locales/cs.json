@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Váš příští\nnadřízený bude\nalgoritmus."
+      "description": "Váš příští\nnadřízený bude\nalgoritmus.",
+      "preview": {
+        "confidential": "DŮVĚRNÉ",
+        "complianceApproved": "SHODA POTVRZENA",
+        "reportId": "ID ZPRÁVY",
+        "status": "STAV: SCHVÁLENO",
+        "summary": {
+          "title": "SHRNUTÍ",
+          "description": "Censored zvýšil výkonnost zaměstnanců a snížil nepředvídatelnost lidí ve všech odděleních"
+        },
+        "results": {
+          "title": "HLAVNÍ VÝSLEDKY",
+          "compliance": "Míra shody",
+          "emotional": "Emoční proměnlivost",
+          "productivity": "Růst produktivity",
+          "replacement": "Nahrazení lidí"
+        }
+      }
     },
     "opinion": {
       "description": "A jsi si jistý, že je to tvůj názor?"

@@ -52,7 +52,24 @@
       }
     },
     "censored": {
-      "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán."
+      "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán.",
+      "preview": {
+        "confidential": "BẢO MẬT",
+        "complianceApproved": "ĐÃ XÁC NHẬN TUÂN THỦ",
+        "reportId": "MÃ BÁO CÁO",
+        "status": "TRẠNG THÁI: ĐÃ DUYỆT",
+        "summary": {
+          "title": "TÓM TẮT",
+          "description": "Censored đã nâng cao hiệu suất làm việc của nhân viên và giảm tính khó đoán của con người ở tất cả các phòng ban"
+        },
+        "results": {
+          "title": "KẾT QUẢ CHÍNH",
+          "compliance": "Mức độ tuân thủ",
+          "emotional": "Biến động cảm xúc",
+          "productivity": "Tăng năng suất",
+          "replacement": "Tỷ lệ thay thế con người"
+        }
+      }
     },
     "opinion": {
       "description": "Bạn có chắc đó thực sự là ý kiến của mình?"

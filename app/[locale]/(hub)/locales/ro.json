@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Următorul tău\nșef va fi\nun algoritm."
+      "description": "Următorul tău\nșef va fi\nun algoritm.",
+      "preview": {
+        "confidential": "CONFIDENȚIAL",
+        "complianceApproved": "CONFORMITATE VALIDATĂ",
+        "reportId": "ID RAPORT",
+        "status": "STARE: APROBAT",
+        "summary": {
+          "title": "REZUMAT",
+          "description": "Censored a îmbunătățit performanța personalului și a redus imprevizibilitatea umană în toate departamentele"
+        },
+        "results": {
+          "title": "REZULTATE PRINCIPALE",
+          "compliance": "Grad de conformitate",
+          "emotional": "Variabilitate emoțională",
+          "productivity": "Creșterea productivității",
+          "replacement": "Înlocuirea oamenilor"
+        }
+      }
     },
 
     "opinion": {

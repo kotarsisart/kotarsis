@@ -129,7 +129,7 @@ export const projects = [
     title: "CENSORED",
     descriptionKey: "projects.censored.description",
     link: "/censored",
-    image: "/previews/censored.jpg",
+    image: "/previews/censored-bg.jpg",
 
     font: "censor-font",
 

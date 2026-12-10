@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Din neste\nleder er\nen algoritme."
+      "description": "Din neste\nleder er\nen algoritme.",
+      "preview": {
+        "confidential": "KONFIDENSIELT",
+        "complianceApproved": "SAMSVAR BEKREFTET",
+        "reportId": "RAPPORT-ID",
+        "status": "STATUS: GODKJENT",
+        "summary": {
+          "title": "SAMMENDRAG",
+          "description": "Censored har forbedret de ansattes prestasjoner og redusert menneskelig uforutsigbarhet i alle avdelinger"
+        },
+        "results": {
+          "title": "HOVEDRESULTATER",
+          "compliance": "Samsvarsgrad",
+          "emotional": "Følelsesmessige svingninger",
+          "productivity": "Produktivitetsvekst",
+          "replacement": "Erstatning av mennesker"
+        }
+      }
     },
 
     "opinion": {

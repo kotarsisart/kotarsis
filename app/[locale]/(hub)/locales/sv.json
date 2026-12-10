@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Din nästa\nchef är\nen algoritm."
+      "description": "Din nästa\nchef är\nen algoritm.",
+      "preview": {
+        "confidential": "KONFIDENTIELLT",
+        "complianceApproved": "EFTERLEVNAD BEKRÄFTAD",
+        "reportId": "RAPPORT-ID",
+        "status": "STATUS: GODKÄND",
+        "summary": {
+          "title": "SAMMANFATTNING",
+          "description": "Censored har förbättrat personalens prestationer och minskat mänsklig oförutsägbarhet på alla avdelningar"
+        },
+        "results": {
+          "title": "HUVUDRESULTAT",
+          "compliance": "Efterlevnadsgrad",
+          "emotional": "Känslomässig variation",
+          "productivity": "Produktivitetsökning",
+          "replacement": "Ersättning av människor"
+        }
+      }
     },
 
     "opinion": {

@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "你的下一位\n主管，\n將是演算法。"
+      "description": "你的下一位\n主管，\n將是演算法。",
+      "preview": {
+        "confidential": "機密",
+        "complianceApproved": "合規審核通過",
+        "reportId": "報告編號",
+        "status": "狀態：已核准",
+        "summary": {
+          "title": "摘要",
+          "description": "Censored 成功提升了各部門員工的工作績效，降低了人類行為的不可預測性"
+        },
+        "results": {
+          "title": "主要成果",
+          "compliance": "合規評分",
+          "emotional": "情緒波動",
+          "productivity": "生產力提升",
+          "replacement": "人類替代率"
+        }
+      }
     },
 
     "opinion": {

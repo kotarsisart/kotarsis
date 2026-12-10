@@ -28,7 +28,7 @@
     "Manrope Variable",
     "Inter Variable",
     sans-serif;
-  --font-censor: "Roboto Slab", sans-serif;
+  --font-censor: "Roboto Slab Variable", sans-serif;
   --font-opin: "Inter", sans-serif;
 
   /* === FONT WEIGHTS === */
@@ -60,6 +60,7 @@ body {
   --font-concentrator: "Exo 2 Variable", "Noto Sans KR Variable", sans-serif;
   --font-minimalism: "Gowun Dodum", "Comfortaa Variable", sans-serif;
   --font-birthday: "Balsamiq Sans", "Jua", "Gowun Dodum", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans KR Variable", sans-serif;
 }
 
 :root[data-script="japanese"] {
@@ -68,6 +69,7 @@ body {
   --font-concentrator: "Exo 2 Variable", "Noto Sans JP Variable", sans-serif;
   --font-minimalism: "M PLUS Rounded 1c", "Comfortaa Variable", sans-serif;
   --font-birthday: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans JP Variable", sans-serif;
 }
 
 :root:lang(zh) {
@@ -81,6 +83,7 @@ body {
 :root[data-script="han-simplified"] {
   --font-concentrator: "Exo 2 Variable", "Noto Sans SC Variable", sans-serif;
   --font-birthday: "ZCOOL KuaiLe", "LXGW WenKai", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans SC Variable", sans-serif;
 }
 
 :root[data-script="han-traditional"] {
@@ -89,6 +92,7 @@ body {
     "Chiron GoRound TC Variable",
     "Noto Sans TC Variable",
     sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans TC Variable", sans-serif;
 }
 
 :root[data-script="devanagari"] {
@@ -99,6 +103,10 @@ body {
   --font-concentrator: "Exo 2 Variable", "Rajdhani", sans-serif;
   --font-minimalism: "Baloo 2 Variable", "Comfortaa Variable", sans-serif;
   --font-birthday: "Baloo 2 Variable", sans-serif;
+  --font-censor:
+    "Roboto Slab",
+    "Noto Sans Devanagari Variable",
+    sans-serif;
 }
 
 :root[data-script="bengali"] {
@@ -109,6 +117,10 @@ body {
   --font-concentrator: "Exo 2 Variable", "Anek Bangla Variable", sans-serif;
   --font-minimalism: "Baloo Da 2 Variable", "Comfortaa Variable", sans-serif;
   --font-birthday: "Baloo Da 2 Variable", sans-serif;
+  --font-censor:
+    "Roboto Slab",
+    "Noto Sans Bengali Variable",
+    sans-serif;
 }
 
 :root[data-script="arabic"] {
@@ -130,4 +142,9 @@ body {
     "Vazirmatn Variable",
     sans-serif;
   --font-birthday: "Baloo Bhaijaan 2 Variable", sans-serif;
+
+  --font-censor:
+    "Roboto Slab",
+    "IBM Plex Sans Arabic",
+    sans-serif;
 }

@@ -60,7 +60,25 @@
     },
 
     "censored": {
-      "description": "مدیر بعدی شما\nیک الگوریتم\nخواهد بود."
+      "description": "مدیر بعدی شما\nیک الگوریتم\nخواهد بود.",
+      "preview": {
+        "confidential": "محرمانه",
+        "complianceApproved": "انطباق تأیید شد",
+        "reportId": "شناسه گزارش",
+        "status": "وضعیت: تأیید شده",
+        "summary": {
+          "title": "خلاصه",
+          "description": "سامانهٔ Censored عملکرد کارکنان را در همهٔ بخش‌ها بهبود بخشید و پیش‌بینی‌ناپذیری رفتار انسان را کاهش داد"
+        },
+        "results": {
+          "title": "نتایج کلیدی",
+          "compliance": "امتیاز انطباق",
+          "emotional": "نوسان عاطفی",
+          "productivity": "افزایش بهره‌وری",
+          "replacement": "جایگزینی انسان‌ها"
+        }
+      }
+    }
     },
     "opinion": {
       "description": "مطمئنی که این نظر خودت است؟"

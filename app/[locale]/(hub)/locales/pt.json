@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Seu próximo\nchefe será\num algoritmo."
+      "description": "Seu próximo\nchefe será\num algoritmo.",
+      "preview": {
+        "confidential": "CONFIDENCIAL",
+        "complianceApproved": "CONFORMIDADE VALIDADA",
+        "reportId": "ID DO RELATÓRIO",
+        "status": "STATUS: APROVADO",
+        "summary": {
+          "title": "RESUMO",
+          "description": "O Censored melhorou o desempenho da equipe e reduziu a imprevisibilidade humana em todos os departamentos"
+        },
+        "results": {
+          "title": "PRINCIPAIS RESULTADOS",
+          "compliance": "Índice de conformidade",
+          "emotional": "Variabilidade emocional",
+          "productivity": "Ganho de produtividade",
+          "replacement": "Substituição de pessoas"
+        }
+      }
     },
 
     "opinion": {

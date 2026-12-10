@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Dein nächster\nVorgesetzter ist\nein Algorithmus."
+      "description": "Dein nächster\nVorgesetzter ist\nein Algorithmus.",
+      "preview": {
+        "confidential": "VERTRAULICH",
+        "complianceApproved": "KONFORMITÄT BESTÄTIGT",
+        "reportId": "BERICHTS-ID",
+        "status": "STATUS: GENEHMIGT",
+        "summary": {
+          "title": "ZUSAMMENFASSUNG",
+          "description": "Censored hat in allen Abteilungen die Leistung der Belegschaft gesteigert und menschliche Unberechenbarkeit reduziert"
+        },
+        "results": {
+          "title": "KERNERGEBNISSE",
+          "compliance": "Konformitätsgrad",
+          "emotional": "Emotionale Schwankungen",
+          "productivity": "Produktivitätszuwachs",
+          "replacement": "Ersatz von Menschen"
+        }
+      }
     },
 
     "opinion": {

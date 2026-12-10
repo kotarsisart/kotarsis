@@ -52,7 +52,24 @@
       }
     },
     "censored": {
-      "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo."
+      "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo.",
+      "preview": {
+        "confidential": "KUMPIDENSIYAL",
+        "complianceApproved": "NAKUMPIRMA ANG PAGSUNOD",
+        "reportId": "ID NG ULAT",
+        "status": "KATAYUAN: APRUBADO",
+        "summary": {
+          "title": "BUOD",
+          "description": "Pinahusay ng Censored ang pagganap ng mga kawani at binawasan ang di-mahulaang kilos ng tao sa lahat ng departamento"
+        },
+        "results": {
+          "title": "PANGUNAHING RESULTA",
+          "compliance": "Antas ng pagsunod",
+          "emotional": "Pagbabago ng emosyon",
+          "productivity": "Pagtaas ng produktibidad",
+          "replacement": "Pagpapalit sa mga tao"
+        }
+      }
     },
     "opinion": {
       "description": "Sigurado ka bang sarili mo talaga ang opinyong iyan?"

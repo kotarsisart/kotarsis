@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "Il tuo prossimo\nsuperiore sarà\nun algoritmo."
+      "description": "Il tuo prossimo\nsuperiore sarà\nun algoritmo.",
+      "preview": {
+        "confidential": "RISERVATO",
+        "complianceApproved": "CONFORMITÀ VERIFICATA",
+        "reportId": "ID RAPPORTO",
+        "status": "STATO: APPROVATO",
+        "summary": {
+          "title": "SINTESI",
+          "description": "Censored ha migliorato le prestazioni del personale e ridotto l’imprevedibilità umana in tutti i reparti"
+        },
+        "results": {
+          "title": "RISULTATI CHIAVE",
+          "compliance": "Indice di conformità",
+          "emotional": "Variabilità emotiva",
+          "productivity": "Aumento della produttività",
+          "replacement": "Sostituzione degli esseri umani"
+        }
+      }
     },
 
     "opinion": {

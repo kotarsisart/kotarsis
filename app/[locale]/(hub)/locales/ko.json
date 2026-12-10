@@ -60,7 +60,24 @@
     },
 
     "censored": {
-      "description": "당신의 다음\n상사는\n알고리즘입니다."
+      "description": "당신의 다음\n상사는\n알고리즘입니다.",
+      "preview": {
+        "confidential": "기밀",
+        "complianceApproved": "규정 준수 확인",
+        "reportId": "보고서 ID",
+        "status": "상태: 승인 완료",
+        "summary": {
+          "title": "요약",
+          "description": "Censored는 모든 부서에서 직원의 업무 성과를 높이고 인간 행동의 예측 불가능성을 줄였다"
+        },
+        "results": {
+          "title": "주요 결과",
+          "compliance": "규정 준수율",
+          "emotional": "감정 변동성",
+          "productivity": "생산성 향상",
+          "replacement": "인력 대체율"
+        }
+      }
     },
 
     "opinion": {

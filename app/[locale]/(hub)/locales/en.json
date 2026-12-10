@@ -60,7 +60,24 @@
     },
     
     "censored": {
-      "description": "Your next\nmanager is\nan algorithm."
+      "description": "Your next\nmanager is\nan algorithm.",
+      "preview": {
+        "confidential": "CONFIDENTIAL",
+        "complianceApproved": "COMPLIANCE APPROVED",
+        "reportId": "REPORT ID",
+        "status": "STATUS: APPROVED",
+        "summary": {
+          "title": "SUMMARY",
+          "description": "Censored has successfully improved workforce performance and reduced human unpredictability across all departments"
+        },
+        "results": {
+          "title": "KEY RESULTS",
+          "compliance": "Compliance Score",
+          "emotional": "Emotional Variability",
+          "productivity": "Productivity Increase",
+          "replacement": "Human Replacement"
+        }
+      }
     },
     "opinion": {
       "description": "Are you sure that's your own opinion?"
