@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "Osobní narozeninové překvapení, uchované až do té správné chvíle."
+      "description": "Osobní narozeninové překvapení, uchované až do té správné chvíle.",
+      "preview": {
+        "title": "Narozeninová kapsle"
+      }
     },
 
     "censored": {

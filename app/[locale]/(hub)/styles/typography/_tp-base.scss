@@ -21,7 +21,13 @@
   --font-minimalism: "Comfortaa Variable", sans-serif;
   --font-redacted: "JetBrains Mono Variable", sans-serif;
   --font-redheart: "Great Vibes", sans-serif;
-  --font-birthday: "Balsamiq Sans", sans-serif;
+  --font-birthday:
+    "Jua",
+    "Balsamiq Sans",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable",
+    sans-serif;
   --font-censor: "Roboto Slab", sans-serif;
   --font-opin: "Inter", sans-serif;
 
@@ -53,6 +59,7 @@ body {
   --font-redheart: "Gowun Dodum", sans-serif;
   --font-concentrator: "Exo 2 Variable", "Noto Sans KR Variable", sans-serif;
   --font-minimalism: "Gowun Dodum", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Balsamiq Sans", "Jua", "Gowun Dodum", sans-serif;
 }
 
 :root[data-script="japanese"] {
@@ -60,6 +67,7 @@ body {
   --font-redheart: "M PLUS Rounded 1c", sans-serif;
   --font-concentrator: "Exo 2 Variable", "Noto Sans JP Variable", sans-serif;
   --font-minimalism: "M PLUS Rounded 1c", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
 }
 
 :root:lang(zh) {
@@ -72,10 +80,15 @@ body {
 
 :root[data-script="han-simplified"] {
   --font-concentrator: "Exo 2 Variable", "Noto Sans SC Variable", sans-serif;
+  --font-birthday: "ZCOOL KuaiLe", "LXGW WenKai", sans-serif;
 }
 
 :root[data-script="han-traditional"] {
   --font-concentrator: "Exo 2 Variable", "Noto Sans TC Variable", sans-serif;
+  --font-birthday:
+    "Chiron GoRound TC Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
 }
 
 :root[data-script="devanagari"] {
@@ -85,6 +98,7 @@ body {
   --font-redheart: "Kalam", "Baloo 2 Variable", sans-serif;
   --font-concentrator: "Exo 2 Variable", "Rajdhani", sans-serif;
   --font-minimalism: "Baloo 2 Variable", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Baloo 2 Variable", sans-serif;
 }
 
 :root[data-script="bengali"] {
@@ -94,6 +108,7 @@ body {
   --font-redheart: "Galada", "Baloo Da 2 Variable", sans-serif;
   --font-concentrator: "Exo 2 Variable", "Anek Bangla Variable", sans-serif;
   --font-minimalism: "Baloo Da 2 Variable", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Baloo Da 2 Variable", sans-serif;
 }
 
 :root[data-script="arabic"] {
@@ -114,4 +129,5 @@ body {
     "M PLUS Rounded 1c",
     "Vazirmatn Variable",
     sans-serif;
+  --font-birthday: "Baloo Bhaijaan 2 Variable", sans-serif;
 }

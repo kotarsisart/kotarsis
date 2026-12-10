@@ -54,7 +54,10 @@
     },
 
     "birthday": {
-      "description": "Una sorpresa de cumpleaños personal, guardada hasta el momento adecuado."
+      "description": "Una sorpresa de cumpleaños personal, guardada hasta el momento adecuado.",
+      "preview": {
+        "title": "Cápsula de cumpleaños"
+      }
     },
 
     "censored": {

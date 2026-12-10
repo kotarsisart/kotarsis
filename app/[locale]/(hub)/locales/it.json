@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "Una sorpresa di compleanno personale, custodita fino al momento giusto."
+      "description": "Una sorpresa di compleanno personale, custodita fino al momento giusto.",
+      "preview": {
+        "title": "Capsula di compleanno"
+      }
     },
 
     "censored": {

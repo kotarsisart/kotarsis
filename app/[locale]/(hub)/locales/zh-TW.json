@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "一份專屬的生日驚喜，珍藏至那個特別的時刻。"
+      "description": "一份專屬的生日驚喜，珍藏至那個特別的時刻。",
+      "preview": {
+        "title": "生日膠囊"
+      }
     },
 
     "censored": {

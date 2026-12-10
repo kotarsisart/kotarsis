@@ -54,7 +54,10 @@
     },
 
     "birthday": {
-      "description": "Une surprise d'anniversaire personnelle, gardée précieusement jusqu'au bon moment."
+      "description": "Une surprise d'anniversaire personnelle, gardée précieusement jusqu'au bon moment.",
+      "preview": {
+        "title": "Capsule d’anniversaire"
+      }
     },
 
     "censored": {

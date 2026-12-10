@@ -46,7 +46,10 @@
       }
     },
     "birthday": {
-      "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali."
+      "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali.",
+      "preview": {
+        "title": "Kapsula ng Kaarawan"
+      }
     },
     "censored": {
       "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo."

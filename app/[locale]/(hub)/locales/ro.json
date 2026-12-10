@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "O surpriză personală de ziua de naștere, păstrată până la momentul potrivit."
+      "description": "O surpriză personală de ziua de naștere, păstrată până la momentul potrivit.",
+      "preview": {
+        "title": "Capsulă aniversară"
+      }
     },
 
     "censored": {

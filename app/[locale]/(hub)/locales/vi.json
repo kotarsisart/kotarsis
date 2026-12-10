@@ -46,7 +46,10 @@
       }
     },
     "birthday": {
-      "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc."
+      "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc.",
+      "preview": {
+        "title": "Viên nang sinh nhật"
+      }
     },
     "censored": {
       "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán."

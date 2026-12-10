@@ -64,12 +64,15 @@
     --preview-font-weight: 700;
     --preview-line-height: 1.353;
     --preview-color: #F1EEFF;
-    
+
     .project-preview__subtitle {
-      font-size: mx.font-scale(var(--preview-font-size, 8cqw));
+      font-size: mx.font-scale(var(--preview-font-size));
       text-wrap: balance;
 
-      :root[data-script="japanese"] & {
+      :root:is(
+        [data-script="japanese"],
+        [data-script="bengali"]
+      ) & {
         --font-scale: 1.5;
       }
 
@@ -83,10 +86,6 @@
 
       :root[data-script="devanagari"] & {
         --font-scale: 1.25;
-      }
-
-      :root[data-script="bengali"] & {
-        --font-scale: 1.5;
       }
 
       :root[data-script="arabic"] & {
@@ -107,29 +106,24 @@
     --preview-color: #F1EEFF;
 
     .project-preview__subtitle {
-      font-size: mx.font-scale(var(--preview-font-size, 9cqw));
+      font-size: mx.font-scale(var(--preview-font-size));
 
-      :root:lang(mk) &,
-      :root:lang(nl) &,
-      :root:lang(bn) &,
-      :root:lang(tl) &,
-      :root:lang(bg) & {
+      :root:lang(mk, nl, bn, tl, bg) & {
         --font-scale: 0.9;
       }
-      
-      :root[data-script="hangul"] &,
-      :root:lang(hi) & {
+
+      :root:is(
+        [data-script="hangul"],
+        :lang(hi)
+      ) & {
         --font-scale: 0.7;
       }
 
-      :root:lang(uk) &,
-      :root:lang(be) & {
+      :root:lang(uk, be) & {
         --font-scale: 1.05;
       }
 
-      :root:lang(fr) &,
-      :root:lang(pt) &,
-      :root:lang(cs) & {
+      :root:lang(fr, pt, cs) & {
         --font-scale: 1.1;
       }
     }
@@ -154,10 +148,12 @@
       font-size: mx.font-scale(var(--preview-font-size));
       text-align: start;
 
-      :root[data-script="hangul"] &,
-      :root[data-script="japanese"] &,
-      :root[data-script="arabic"] &,
-      :root:lang(zh) & {
+      :root:is(
+        [data-script="hangul"],
+        [data-script="japanese"],
+        [data-script="arabic"],
+        :lang(zh)
+      ) & {
         --font-scale: 1.15;
       }
     }
@@ -166,7 +162,6 @@
   /* === MINIMALISM === */
   &--minimalism {
     isolation: isolate;
-    background: #ffffff;
 
     --preview-text-x: 50%;
     --preview-text-y: 50%;
@@ -193,16 +188,59 @@
       letter-spacing: 0.1em;
       white-space: nowrap;
 
-      :root[data-script="arabic"] &,
-      :root[data-script="devanagari"] &,
-      :root[data-script="bengali"] & {
+      :root:is(
+        [data-script="arabic"],
+        [data-script="devanagari"],
+        [data-script="bengali"]
+      ) & {
         letter-spacing: normal;
         --font-scale: 1.3;
       }
-      :root[data-script="hangul"] &,
-      :root[data-script="japanese"] &,
-      :root:lang(zh) & {
+
+      :root:is(
+        [data-script="hangul"],
+        [data-script="japanese"],
+        :lang(zh)
+      ) & {
         --font-scale: 1.15;
+      }
+    }
+  }
+
+  /* === BIRTHDAY CAPSULE === */
+  &--birthday {
+    --preview-text-x: 50%;
+    --preview-text-y: 80.74%;
+    --preview-text-width: 90%;
+
+    --preview-font: var(--font-birthday);
+    --preview-font-size: 8cqw;
+    --preview-font-weight: 700;
+    --preview-line-height: 1;
+    --preview-color: #419BFA;
+
+    .project-preview__title {
+      font-size: mx.font-scale(var(--preview-font-size));
+      white-space: nowrap;
+
+      :root:lang(uk, be, ru, bg) & {
+        --font-scale: 0.9;
+      }
+
+      :root:is(
+        [data-script="hangul"],
+        [data-script="japanese"],
+        [data-script="arabic"],
+        :lang(zh)
+      ) & {
+        --font-scale: 1.15;
+      }
+
+      :root[data-script="han-simplified"] & {
+        font-weight: 400;
+        font-synthesis: none;
+        letter-spacing: 0.05em;
+        --font-scale: 1.3;
       }
     }
   }

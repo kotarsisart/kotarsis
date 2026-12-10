@@ -109,7 +109,10 @@ export const projects = [
     title: "Birthday Capsule",
     descriptionKey: "projects.birthday.description",
     link: "/birthday",
-    image: "/previews/birthday.jpg",
+    image: "/previews/birthday-bg.jpg",
+    preview: {
+      titleKey: "projects.birthday.preview.title",
+    },
 
     font: "birthday-font",
 

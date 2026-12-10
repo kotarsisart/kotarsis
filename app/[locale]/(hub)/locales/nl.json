@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "Een persoonlijke verjaardagsverrassing, bewaard tot het juiste moment."
+      "description": "Een persoonlijke verjaardagsverrassing, bewaard tot het juiste moment.",
+      "preview": {
+        "title": "Verjaardagscapsule"
+      }
     },
 
     "censored": {

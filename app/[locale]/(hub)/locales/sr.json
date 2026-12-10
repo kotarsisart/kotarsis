@@ -53,7 +53,10 @@
     },
 
     "birthday": {
-      "description": "Lično rođendansko iznenađenje, sačuvano do pravog trenutka."
+      "description": "Lično rođendansko iznenađenje, sačuvano do pravog trenutka.",
+      "preview": {
+        "title": "Rođendanska kapsula"
+      }
     },
 
     "censored": {
