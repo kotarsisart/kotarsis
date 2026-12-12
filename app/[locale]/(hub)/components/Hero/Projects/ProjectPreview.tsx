@@ -39,6 +39,7 @@ export default function ProjectPreview({
     <div
       className={`project-preview project-preview--${id}`}
       data-variant={variant}
+      data-og-preview={variant === "og" ? id : undefined}
     >
       {image && (
         <Image
