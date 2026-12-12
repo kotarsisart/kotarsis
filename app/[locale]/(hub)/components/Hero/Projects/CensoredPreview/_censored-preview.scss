@@ -84,6 +84,11 @@
     line-height: 1.1;
 
     text-align: start;
+
+    :root:lang(ko, ja, zh, hi, bn, ar, fa)
+    .project-preview[data-variant="og"] & {
+      --font-scale: 1.05;
+    }
   }
 
   /* === REPORT HEADER === */

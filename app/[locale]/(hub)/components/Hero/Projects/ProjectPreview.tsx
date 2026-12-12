@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { useI18n } from "@/data/I18nProvider";
 import CensoredPreview from "./CensoredPreview/CensoredPreview";
@@ -14,12 +16,14 @@ interface ProjectPreviewProps {
   title: string;
   priority?: boolean;
   preview?: ProjectPreviewContent;
+  variant?: "hub" | "og";
 }
 
 /**
  * ProjectPreview
  *
- * Displays a project preview with optional localized text.
+ * Displays a localized project preview for the hub
+ * or Open Graph image generation.
  */
 export default function ProjectPreview({
   id,
@@ -27,21 +31,30 @@ export default function ProjectPreview({
   title,
   priority = false,
   preview,
+  variant = "hub",
 }: ProjectPreviewProps) {
   const { t } = useI18n();
 
   return (
-    <div className={`project-preview project-preview--${id}`}>
+    <div
+      className={`project-preview project-preview--${id}`}
+      data-variant={variant}
+    >
       {image && (
         <Image
           src={image}
           className="project-preview__image"
           alt={preview?.titleKey ? "" : title}
           fill
-          sizes="(min-width: 1024px) 420px,
-                (min-width: 390px) 355px,
-                (min-width: 360px) 340px,
-                300px"
+          sizes={
+            variant === "og"
+              ? "1200px"
+              : `(min-width: 1024px) 420px,
+                 (min-width: 390px) 355px,
+                 (min-width: 360px) 340px,
+                 300px`
+          }
+          unoptimized={variant === "og"}
           priority={priority}
         />
       )}

@@ -12,6 +12,10 @@ export const projects = [
     link: "/oraculux",
     image: "/previews/oraculux-bg.jpg",
 
+    og: {
+      image: "/og/backgrounds/oraculux-og.jpg",
+    },
+
     preview: {
       subtitleKey: "projects.oraculux.preview.subtitle",
     },
@@ -33,6 +37,10 @@ export const projects = [
     link: "/concentrator",
     image: "/previews/concentrator-bg.jpg",
 
+    og: {
+      image: "/og/backgrounds/concentrator-og.jpg",
+    },
+
     preview: {
       subtitleKey: "projects.concentrator.preview.subtitle",
     },
@@ -52,6 +60,8 @@ export const projects = [
     title: "Minimalism",
     descriptionKey: "projects.minimalism.description",
     link: "/minimalism",
+
+    og: {},
 
     preview: {
       titleKey: "projects.minimalism.preview.title",
@@ -90,6 +100,10 @@ export const projects = [
     link: "/redheart",
     image: "/previews/redheart-bg.jpg",
 
+    og: {
+      image: "/og/backgrounds/redheart-og.jpg",
+    },
+
     preview: {
       titleKey: "projects.redheart.preview.title",
       subtitleKey: "projects.redheart.preview.subtitle",
@@ -110,6 +124,11 @@ export const projects = [
     descriptionKey: "projects.birthday.description",
     link: "/birthday",
     image: "/previews/birthday-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/birthday-og.jpg",
+    },
+
     preview: {
       titleKey: "projects.birthday.preview.title",
     },
@@ -130,6 +149,10 @@ export const projects = [
     descriptionKey: "projects.censored.description",
     link: "/censored",
     image: "/previews/censored-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/censored-og.jpg",
+    },
 
     font: "censor-font",
 

@@ -127,6 +127,10 @@
         --font-scale: 1.1;
       }
     }
+
+    &[data-variant="og"] {
+      --preview-text-y: 58%;
+    }
   }
 
   /* === CONCENTRATOR === */
@@ -157,6 +161,13 @@
         --font-scale: 1.15;
       }
     }
+
+    &[data-variant="og"] {
+      .project-preview__subtitle {
+        --font-scale: 0.85;
+        line-height: 1.25;
+      }
+    }
   }
 
   /* === MINIMALISM === */
@@ -168,7 +179,7 @@
     --preview-text-width: 95%;
 
     --preview-font: var(--font-minimalism);
-    --preview-font-size: 11.5cqw;
+    --preview-font-size: 10cqw;
     --preview-font-weight: 700;
     --preview-line-height: 1.4;
     --preview-color: #ffffff;
@@ -222,18 +233,19 @@
     .project-preview__title {
       font-size: mx.font-scale(var(--preview-font-size));
       white-space: nowrap;
-
+      
       :root:lang(uk, be, ru, bg) & {
         --font-scale: 0.9;
       }
-
+      
       :root:is(
         [data-script="hangul"],
         [data-script="japanese"],
         [data-script="arabic"],
         :lang(zh)
-      ) & {
-        --font-scale: 1.15;
+        ) & {
+          --font-scale: 1.15;
+          font-synthesis: none;
       }
 
       :root[data-script="han-simplified"] & {
