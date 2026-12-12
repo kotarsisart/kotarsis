@@ -72,7 +72,12 @@
       "author": "Prof. Kostiuk"
     },
     "image": {
-      "alt": "História do Concentrator"
+      "alt": "Ilustração científica em estilo vintage que mostra a origem do Concentrator™",
+      "origin": "Origem do",
+      "field": "Campo oscilante",
+      "laboratory": "Instalação secreta",
+      "scientistLeft": "Cientista excêntrico",
+      "scientistRight": "Cientista menos excêntrico"
     }
   },
   "benefits": {

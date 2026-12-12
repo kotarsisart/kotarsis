@@ -1,9 +1,10 @@
 "use client";
 
 import "./_story.scss";
-import Image from "next/image";
 
 import BlockWrapper from "../../elements/BlockWrapper/BlockWrapper";
+import StoryImage from "./StoryImage/StoryImage";
+
 import { useI18n } from "@/data/I18nProvider";
 
 export default function Story() {
@@ -44,16 +45,8 @@ export default function Story() {
 
         </div>
 
-        <div className="fade-up delay-800">
-
-          <Image
-            src="/projects/concentrator/images/origin.jpg"
-            className="story__img"
-            width={700}
-            height={980}
-            alt={t("story.image.alt")}
-          />
-
+        <div className="story__image fade-up delay-800">
+          <StoryImage />
         </div>
 
       </section>

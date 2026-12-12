@@ -72,7 +72,12 @@
       "author": "Prof. Kostjuk"
     },
     "image": {
-      "alt": "Geschichte von Concentrator"
+      "alt": "Historische wissenschaftliche Illustration zur Entstehung des Concentrator™",
+      "origin": "Entstehung des",
+      "field": "Schwingendes Feld",
+      "laboratory": "Geheime Anlage",
+      "scientistLeft": "Exzentrischer Forscher",
+      "scientistRight": "Weniger exzentrischer Forscher"
     }
   },
   "benefits": {

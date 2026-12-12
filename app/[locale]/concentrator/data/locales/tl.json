@@ -76,8 +76,14 @@
       "author": "Prop. Kostiuk"
     },
     "image": {
-      "alt": "Kasaysayan ng Concentrator"
+      "alt": "Makalumang ilustrasyong pang-agham na nagpapakita ng pinagmulan ng Concentrator™",
+      "origin": "Pinagmulan ng",
+      "field": "Oscillating field",
+      "laboratory": "Lihim na pasilidad",
+      "scientistLeft": "Kakaibang siyentipiko",
+      "scientistRight": "Hindi gaanong kakaibang siyentipiko"
     }
+
   },
 
   "benefits": {

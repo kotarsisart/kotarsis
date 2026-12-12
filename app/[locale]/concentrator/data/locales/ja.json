@@ -76,7 +76,12 @@
       "author": "コスチュク教授"
     },
     "image": {
-      "alt": "Concentratorの誕生秘話"
+      "alt": "Concentrator™の起源を描いたレトロな科学挿絵",
+      "origin": "誕生秘話",
+      "field": "振動場",
+      "laboratory": "機密施設",
+      "scientistLeft": "風変わりな科学者",
+      "scientistRight": "やや風変わりな科学者"
     }
   },
 

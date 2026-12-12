@@ -72,7 +72,12 @@
       "author": "Prof. Kostiuk"
     },
     "image": {
-      "alt": "Istoria Concentrator"
+      "alt": "Ilustrație științifică de epocă ce prezintă originea dispozitivului Concentrator™",
+      "origin": "Originea",
+      "field": "Câmp oscilant",
+      "laboratory": "Obiectiv secret",
+      "scientistLeft": "Cercetător excentric",
+      "scientistRight": "Cercetător mai puțin excentric"
     }
   },
   "benefits": {

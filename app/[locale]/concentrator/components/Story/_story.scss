@@ -32,6 +32,7 @@
     justify-content: start;
     align-items: start;
     gap: s.$space-l;
+    min-width: 0;
 
     @include mx.mq(break-1280) {
       gap: s.$space-xxl;
@@ -51,26 +52,16 @@
     }
   }
 
-  &__img {
-    --shadow-image-default: 0 8px 16px rgba(0, 0, 0, 0.5);
-    border-radius: var(--radius-m);
+  &__image {
     width: 100%;
-    height: auto;
-    box-shadow: var(--shadow-image-default);
-    transition: all ease 0.4s;
-    transform-origin: center;
-    
-    &:hover {
-      --shadow-image-hover: 2px 12px 20px rgba(0, 0, 0, 0.7);
-      transform: scale(1.03);
-      box-shadow: var(--shadow-image-hover);
-    }
+    max-width: 700px;
 
     @include mx.mq(break-1024) {
-      min-width: 420px;
+      flex: 0 0 420px;
     }
+
     @include mx.mq(break-1280) {
-      min-width: 500px;
+      flex-basis: 500px;
     }
   }
 }

@@ -1,0 +1,163 @@
+@use '@/styles/system/mixins' as mx;
+
+.story-image {
+  --story-image-font: "Nunito Variable", var(--font-primary);
+  --story-image-color: #1f201c;
+  --story-image-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+
+  border-radius: var(--radius-m);
+  overflow: hidden;
+
+  box-shadow: var(--story-image-shadow);
+  transform-origin: center;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+
+  &:hover {
+    --story-image-shadow: 2px 12px 20px rgba(0, 0, 0, 0.7);
+
+    transform: scale(1.03);
+  }
+
+  &__background {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__origin,
+  &__brand,
+  &__field,
+  &__laboratory,
+  &__scientist {
+    position: absolute;
+
+    top: var(--text-y);
+    left: var(--text-x);
+
+    transform: translate(-50%, -50%);
+
+    width: var(--text-width);
+
+    font-family: var(--story-image-font);
+    font-size: mx.font-scale(var(--text-size));
+    font-weight: var(--font-weight-extrabold);
+    line-height: 1.2;
+
+    text-align: center;
+    text-transform: uppercase;
+    text-wrap: balance;
+
+    color: var(--story-image-color);
+
+    pointer-events: none;
+    user-select: none;
+  }
+
+  &__origin {
+    --text-x: 50%;
+    --text-y: 3.5%;
+    --text-width: 96%;
+    --text-size: 5.5cqw;
+
+    letter-spacing: 0.29cqw;
+    white-space: nowrap;
+  }
+
+  &__brand {
+    --text-x: 50%;
+    --text-y: 9.5%;
+    --text-width: 96%;
+    --text-size: 8.5cqw;
+
+    direction: ltr;
+    font-size: var(--text-size);
+    letter-spacing: 0.29cqw;
+    white-space: nowrap;
+  }
+
+  &__origin,
+  &__brand {
+    :root:lang(hi, bn, ar, fa) & {
+      letter-spacing: 0;
+    }
+  }
+
+  &__field {
+    --text-x: 18%;
+    --text-y: 46%;
+    --text-width: 33%;
+    --text-size: 3cqw;
+  }
+
+  &__laboratory {
+    --text-x: 84.5%;
+    --text-y: 54.5%;
+    --text-width: 25%;
+    --text-size: 2.5cqw;
+  }
+
+  &__scientist {
+    --text-size: 2.8cqw;
+    
+    &--left {
+      --text-width: 34%;
+      --text-x: 18.5%;
+      --text-y: 83%;
+    }
+    
+    &--right {
+      --text-width: 40%;
+      --text-x: 79.5%;
+      --text-y: 93%;
+    }
+  }
+
+  :root:lang(ja, hi, bn) & {
+    --font-scale: 1.4;
+  }
+  :root:lang(ko, zh) & {
+    --font-scale: 1.5;
+  }
+  :root:lang(ar, fa) & > span:not(.story-image__origin) {
+    --font-scale: 1.35;
+  }
+  :root[data-script="japanese"] & {
+    --story-image-font: "M PLUS Rounded 1c", var(--font-primary);
+  }
+  :root[data-script="hangul"] & {
+    --story-image-font: "Jua", var(--font-primary);
+  }
+  :root[data-script="han-traditional"] & {
+    --story-image-font:
+    "Chiron GoRound TC Variable",
+    "Noto Sans TC Variable",
+    var(--font-primary);
+  }
+  :root[data-script="devanagari"] & {
+    --story-image-font: "Baloo 2 Variable", var(--font-primary);
+    &__origin {
+      --text-y: 4%;
+    }
+  }
+  :root[data-script="bengali"] & {
+    --story-image-font: "Baloo Da 2 Variable", var(--font-primary);
+    
+    &__origin {
+      --text-y: 4.25%;
+    }
+  }
+  :root[data-script="arabic"] & {
+    --story-image-font: "Baloo Bhaijaan 2 Variable", var(--font-primary);
+
+    &__origin {
+      --text-y: 4.1%;
+    }
+  }
+}
