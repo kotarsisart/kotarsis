@@ -31,7 +31,7 @@ export async function generateMetadata({
   const ogLocale = languageConfig[locale].og;
 
   const ogImage = createOGImage(
-    "concentrator",
+    "censored",
     locale,
     meta.imgAlt,
   );
