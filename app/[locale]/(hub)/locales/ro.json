@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — acolo unde gândurile devin transparente",
@@ -21,15 +20,24 @@
     "go": "→ mergi la pagină",
     "comingSoon": "În curând",
     "oraculux": {
-      "description": "Vrei puțină magie? Vrei să-ți afli destinul? Întreabă-l pe Oraculux!"
+      "description": "Vrei puțină magie? Vrei să-ți afli destinul? Întreabă-l pe Oraculux!",
+      "preview": {
+        "subtitle": "Știe lucruri la care nici nu te-ai gândit"
+      }
     },
 
     "concentrator": {
-      "description": "Îți este greu să te concentrezi? Știu soluția problemei tale:"
+      "description": "Îți este greu să te concentrezi? Știu soluția problemei tale:",
+      "preview": {
+        "subtitle": "Un dispozitiv revoluționar care te ajută să te concentrezi. Acum disponibil!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalism"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 de motive să iubești persoanele roșcate, pentru că unul singur nu este niciodată suficient."
+      "description": "1000 de motive să iubești persoanele roșcate, pentru că unul singur nu este niciodată suficient.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "De motive să iubești roșcații"
+      }
     },
 
     "birthday": {
-      "description": "O surpriză personală de ziua de naștere, păstrată până la momentul potrivit."
+      "description": "O surpriză personală de ziua de naștere, păstrată până la momentul potrivit.",
+      "preview": {
+        "title": "Capsulă aniversară"
+      }
     },
 
     "censored": {
-      "description": "Următorul tău\nșef va fi\nun algoritm."
+      "description": "Următorul tău\nșef va fi\nun algoritm.",
+      "preview": {
+        "confidential": "CONFIDENȚIAL",
+        "complianceApproved": "CONFORMITATE VALIDATĂ",
+        "reportId": "ID RAPORT",
+        "status": "STARE: APROBAT",
+        "summary": {
+          "title": "REZUMAT",
+          "description": "Censored a îmbunătățit performanța personalului și a redus imprevizibilitatea umană în toate departamentele"
+        },
+        "results": {
+          "title": "REZULTATE PRINCIPALE",
+          "compliance": "Grad de conformitate",
+          "emotional": "Variabilitate emoțională",
+          "productivity": "Creșterea productivității",
+          "replacement": "Înlocuirea oamenilor"
+        }
+      }
     },
 
     "opinion": {

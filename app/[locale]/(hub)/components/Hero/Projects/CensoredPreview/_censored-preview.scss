@@ -1,0 +1,152 @@
+@use '@/styles/system/mixins' as mx;
+
+.censored-preview {
+  position: absolute;
+  inset: 0;
+
+  font-family: var(--font-censor);
+  font-weight: 500;
+  line-height: 1;
+  color: #19120F;
+
+  pointer-events: none;
+
+  /* === SHARED TYPOGRAPHY === */
+  :where(span, p, ul, li, bdi) {
+    margin: 0;
+    padding: 0;
+
+    font: inherit;
+    color: inherit;
+  }
+
+  /* === CONFIDENTIAL STAMP === */
+  &__confidential {
+    position: absolute;
+
+    top: 12.5%;
+    left: 2.28%;
+
+    width: fit-content;
+    max-width: 45%;
+
+    padding: 0.35cqw;
+
+    border: 0.2cqw solid currentColor;
+    border-radius: 0.45cqw;
+
+    font-size: mx.font-scale(2.6cqw);
+    font-weight: 700;
+    line-height: 1;
+    color: #921F29;
+
+    white-space: nowrap;
+  }
+
+  /* === COMPLIANCE APPROVAL === */
+  &__approval {
+    position: absolute;
+
+    top: 67%;
+    left: 28%;
+
+    width: 43%;
+
+    transform: translate(-50%, -50%) rotate(-15deg);
+
+    font-size: mx.font-scale(2.5cqw);
+    white-space: inherit;
+    font-weight: 500;
+    line-height: 1;
+
+    text-align: center;
+
+    &:dir(rtl) {
+      transform: translate(-50%, -50%) rotate(-15deg);
+    }
+  }
+
+  /* === REPORT === */
+  &__report {
+    position: absolute;
+
+    top: 13.67%;
+    left: 52.86%;
+
+    width: 44.79%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.651cqw;
+
+    font-size: mx.font-scale(2.2cqw);
+    font-weight: 500;
+    line-height: 1.1;
+
+    text-align: start;
+
+    :root:lang(ko, ja, zh, hi, bn, ar, fa)
+    .project-preview[data-variant="og"] & {
+      --font-scale: 1.05;
+    }
+  }
+
+  /* === REPORT HEADER === */
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.651cqw;
+
+    padding-bottom: 2.28cqw;
+
+    border-bottom: 0.195cqw solid currentColor;
+  }
+
+  /* === REPORT BODY === */
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 5.208cqw;
+  }
+
+  /* === REPORT SECTION === */
+  &__section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5625cqw;
+  }
+
+  /* === SECTION HEADING === */
+  &__heading {
+    font-size: mx.font-scale(2.7cqw);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  /* === SUMMARY === */
+  &__description {
+    width: 90%;
+
+    text-align: start;
+    overflow-wrap: anywhere;
+  }
+
+  /* === KEY RESULTS === */
+  &__results {
+    list-style: disc;
+
+    padding-inline-start: 1.4em;
+
+    text-align: start;
+  }
+
+  /* === NUMERIC VALUES === */
+  bdi {
+    white-space: nowrap;
+  }
+
+  :root:lang(ko, ja, zh, hi, bn, ar, fa) & {
+    --font-scale: 1.25;
+  }
+}

@@ -2,11 +2,11 @@ import { messages } from "./data/messages";
 import { languageConfig } from "@/data/locales";
 import { createAlternates } from "@/data/seo/createAlternates";
 import { createFaviconSet } from "@/data/seo/createFaviconSet";
+import { createOGImage } from "@/data/seo/createOGImage";
 
 import ProjectLayout from "@/components/layouts/ProjectLayout";
 
-import { Metadata } from "next";
-import { Viewport } from "next";
+import type { Metadata, Viewport } from "next";
 import { projectLocale } from "@/data/projectLocale";
 
 export const viewport: Viewport = {
@@ -30,6 +30,12 @@ export async function generateMetadata({
 
   const ogLocale = languageConfig[locale].og;
 
+  const ogImage = createOGImage(
+    "concentrator",
+    locale,
+    meta.imgAlt,
+  );
+
   return {
     manifest: "/projects/censored/webmanifest",
 
@@ -51,14 +57,7 @@ export async function generateMetadata({
 
       siteName: meta.siteName,
 
-      images: [
-        {
-          url: "https://kotarsis.com/projects/censored/preview-2.jpg",
-          width: 1200,
-          height: 630,
-          // alt: meta.imgAlt,
-        },
-      ],
+      images: [ogImage],
 
       locale: ogLocale,
       type: "website",
@@ -71,9 +70,7 @@ export async function generateMetadata({
 
       description: meta.description,
 
-      images: [
-        "https://kotarsis.com/projects/censored/preview-2.jpg",
-      ],
+      images: [ogImage],
     },
 
     alternates: createAlternates(

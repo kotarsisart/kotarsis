@@ -76,7 +76,12 @@
       "author": "Prof. Kostyuk"
     },
     "image": {
-      "alt": "Story of Concentrator"
+      "alt": "Vintage scientific illustration depicting the origin of Concentrator™",
+      "origin": "Origin of the",
+      "field": "Oscillating field",
+      "laboratory": "Classified facility",
+      "scientistLeft": "Eccentric scientist",
+      "scientistRight": "Less eccentric scientist"
     }
   },
 

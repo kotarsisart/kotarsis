@@ -20,16 +20,24 @@
     "go": "→ pojdi na stran",
     "comingSoon": "Kmalu",
     "oraculux": {
-      "title": "Oraculux",
-      "description": "Želiš malo magije? Želiš izvedeti svojo usodo? Vprašaj Oraculux!"
+      "description": "Želiš malo magije? Želiš izvedeti svojo usodo? Vprašaj Oraculux!",
+      "preview": {
+        "subtitle": "Ve tudi to, na kar nisi nikoli pomislil"
+      }
     },
 
     "concentrator": {
-      "description": "Manjka ti koncentracije? Poznam rešitev tvojega problema:"
+      "description": "Manjka ti koncentracije? Poznam rešitev tvojega problema:",
+      "preview": {
+        "subtitle": "Revolucionarna naprava, ki ti bo pomagala pri zbranosti. Že na voljo!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalizem"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 razlogov za ljubezen do rdečelasih, ker eden nikoli ni dovolj."
+      "description": "1000 razlogov za ljubezen do rdečelasih, ker eden nikoli ni dovolj.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razlogov za ljubezen do rdečelasih"
+      }
     },
 
     "birthday": {
-      "description": "Osebno rojstnodnevno presenečenje, shranjeno do pravega trenutka."
+      "description": "Osebno rojstnodnevno presenečenje, shranjeno do pravega trenutka.",
+      "preview": {
+        "title": "Rojstnodnevna kapsula"
+      }
     },
 
     "censored": {
-      "description": "Vaš naslednji\nvodja bo\nalgoritem."
+      "description": "Vaš naslednji\nvodja bo\nalgoritem.",
+      "preview": {
+        "confidential": "ZAUPNO",
+        "complianceApproved": "SKLADNOST POTRJENA",
+        "reportId": "ŠTEVILKA POROČILA",
+        "status": "STANJE: ODOBRENO",
+        "summary": {
+          "title": "POVZETEK",
+          "description": "Censored je izboljšal učinkovitost zaposlenih in zmanjšal nepredvidljivost ljudi v vseh oddelkih"
+        },
+        "results": {
+          "title": "KLJUČNI REZULTATI",
+          "compliance": "Stopnja skladnosti",
+          "emotional": "Čustvena spremenljivost",
+          "productivity": "Rast produktivnosti",
+          "replacement": "Nadomeščanje ljudi"
+        }
+      }
     },
     "opinion": {
       "description": "Pa si prepričan, da je to tvoje mnenje?"

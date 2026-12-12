@@ -20,15 +20,24 @@
     "go": "→ zur Seite",
     "comingSoon": "Demnächst",
     "oraculux": {
-      "description": "Lust auf ein wenig Magie? Möchtest du dein Schicksal erfahren? Frag Oraculux!"
+      "description": "Lust auf ein wenig Magie? Möchtest du dein Schicksal erfahren? Frag Oraculux!",
+      "preview": {
+        "subtitle": "Weiß, woran du nie gedacht hast"
+      }
     },
 
     "concentrator": {
-      "description": "Fällt es dir schwer, dich zu konzentrieren? Ich kenne die Lösung für dein Problem:"
+      "description": "Fällt es dir schwer, dich zu konzentrieren? Ich kenne die Lösung für dein Problem:",
+      "preview": {
+        "subtitle": "Ein revolutionäres Gerät, das dir hilft, dich zu konzentrieren. Jetzt erhältlich!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalismus"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 Gründe, Rothaarige zu lieben, denn ein einziger reicht niemals aus."
+      "description": "1000 Gründe, Rothaarige zu lieben, denn ein einziger reicht niemals aus.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Gründe, Rothaarige zu lieben"
+      }
     },
 
     "birthday": {
-      "description": "Eine persönliche Geburtstagsüberraschung, aufbewahrt bis zum richtigen Moment."
+      "description": "Eine persönliche Geburtstagsüberraschung, aufbewahrt bis zum richtigen Moment.",
+      "preview": {
+        "title": "Geburtstagskapsel"
+      }
     },
 
     "censored": {
-      "description": "Dein nächster\nVorgesetzter ist\nein Algorithmus."
+      "description": "Dein nächster\nVorgesetzter ist\nein Algorithmus.",
+      "preview": {
+        "confidential": "VERTRAULICH",
+        "complianceApproved": "KONFORMITÄT BESTÄTIGT",
+        "reportId": "BERICHTS-ID",
+        "status": "STATUS: GENEHMIGT",
+        "summary": {
+          "title": "ZUSAMMENFASSUNG",
+          "description": "Censored hat in allen Abteilungen die Leistung der Belegschaft gesteigert und menschliche Unberechenbarkeit reduziert"
+        },
+        "results": {
+          "title": "KERNERGEBNISSE",
+          "compliance": "Konformitätsgrad",
+          "emotional": "Emotionale Schwankungen",
+          "productivity": "Produktivitätszuwachs",
+          "replacement": "Ersatz von Menschen"
+        }
+      }
     },
 
     "opinion": {

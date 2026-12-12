@@ -20,15 +20,24 @@
     "go": "→ przejdź do strony",
     "comingSoon": "Już wkrótce",
     "oraculux": {
-      "description": "Masz ochotę na odrobinę magii? Chcesz poznać swoje przeznaczenie? Zapytaj Oraculux!"
+      "description": "Masz ochotę na odrobinę magii? Chcesz poznać swoje przeznaczenie? Zapytaj Oraculux!",
+      "preview": {
+        "subtitle": "Wie to, o czym nawet nie pomyślałeś"
+      }
     },
 
     "concentrator": {
-      "description": "Brakuje Ci koncentracji? Znam rozwiązanie Twojego problemu:"
+      "description": "Brakuje Ci koncentracji? Znam rozwiązanie Twojego problemu:",
+      "preview": {
+        "subtitle": "Rewolucyjne urządzenie, które pomoże Ci się skupić. Już dostępne!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalizm"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 powodów, by kochać rudych, bo jeden zawsze to za mało."
+      "description": "1000 powodów, by kochać rudych, bo jeden zawsze to za mało.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Powodów, by kochać rudowłosych"
+      }
     },
 
     "birthday": {
-      "description": "Osobista niespodzianka urodzinowa, zachowana do właściwego momentu."
+      "description": "Osobista niespodzianka urodzinowa, zachowana do właściwego momentu.",
+      "preview": {
+        "title": "Kapsuła urodzinowa"
+      }
     },
 
     "censored": {
-      "description": "Twoim następnym\nprzełożonym będzie\nalgorytm."
+      "description": "Twoim następnym\nprzełożonym będzie\nalgorytm.",
+      "preview": {
+        "confidential": "POUFNE",
+        "complianceApproved": "ZGODNOŚĆ POTWIERDZONA",
+        "reportId": "NR RAPORTU",
+        "status": "STATUS: ZATWIERDZONY",
+        "summary": {
+          "title": "PODSUMOWANIE",
+          "description": "Censored zwiększył wydajność personelu i ograniczył nieprzewidywalność ludzi we wszystkich działach"
+        },
+        "results": {
+          "title": "KLUCZOWE WYNIKI",
+          "compliance": "Wskaźnik zgodności",
+          "emotional": "Zmienność emocjonalna",
+          "productivity": "Wzrost wydajności",
+          "replacement": "Zastąpienie ludzi"
+        }
+      }
     },
     "opinion": {
       "description": "A jesteś pewien, że to twoja opinia?"

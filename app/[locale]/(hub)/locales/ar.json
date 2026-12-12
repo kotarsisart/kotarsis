@@ -20,15 +20,24 @@
     "go": "← الانتقال إلى الصفحة",
     "comingSoon": "قريبًا",
     "oraculux": {
-      "description": "أتريد قليلًا من السحر؟ أتريد معرفة مصيرك؟ اسأل Oraculux!"
+      "description": "أتريد قليلًا من السحر؟ أتريد معرفة مصيرك؟ اسأل Oraculux!",
+      "preview": {
+        "subtitle": "يعرف ما لم يخطر ببالك قط"
+      }
     },
 
     "concentrator": {
-      "description": "تفتقر إلى التركيز؟ أعرف حل مشكلتك:"
+      "description": "تفتقر إلى التركيز؟ أعرف حل مشكلتك:",
+      "preview": {
+        "subtitle": "جهاز ثوري يساعدك على التركيز. متوفر الآن!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "التقليلية"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 سبب لحب أصحاب الشعر الأحمر، لأن سببًا واحدًا لا يكفي أبدًا."
+      "description": "1000 سبب لحب أصحاب الشعر الأحمر، لأن سببًا واحدًا لا يكفي أبدًا.",
+      "preview": {
+        "title": "١٠٠٠",
+        "subtitle": "سبب لحب أصحاب الشعر الأحمر"
+      }
     },
 
     "birthday": {
-      "description": "مفاجأة شخصية لعيد الميلاد، محفوظة حتى يحين الوقت المناسب."
+      "description": "مفاجأة شخصية لعيد الميلاد، محفوظة حتى يحين الوقت المناسب.",
+      "preview": {
+        "title": "كبسولة عيد الميلاد"
+      }
     },
 
     "censored": {
-      "description": "مديرك القادم\nسيكون —\nخوارزمية."
+      "description": "مديرك القادم\nسيكون —\nخوارزمية.",
+      "preview": {
+        "confidential": "سري",
+        "complianceApproved": "تم تأكيد الامتثال",
+        "reportId": "رقم التقرير",
+        "status": "الحالة: معتمد",
+        "summary": {
+          "title": "الملخص",
+          "description": "نجح نظام Censored في تحسين أداء العاملين والحد من صعوبة التنبؤ بالسلوك البشري في جميع الأقسام"
+        },
+        "results": {
+          "title": "النتائج الرئيسية",
+          "compliance": "درجة الامتثال",
+          "emotional": "التقلب العاطفي",
+          "productivity": "زيادة الإنتاجية",
+          "replacement": "استبدال البشر"
+        }
+      }
     },
     "opinion": {
       "description": "هل أنت متأكد من أن هذا رأيك حقًا؟"

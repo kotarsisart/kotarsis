@@ -10,7 +10,15 @@ export const projects = [
     title: "Oraculux",
     descriptionKey: "projects.oraculux.description",
     link: "/oraculux",
-    image: "/previews/oraculux.jpg",
+    image: "/previews/oraculux-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/oraculux-og.jpg",
+    },
+
+    preview: {
+      subtitleKey: "projects.oraculux.preview.subtitle",
+    },
 
     font: "oraculux-font",
 
@@ -27,7 +35,15 @@ export const projects = [
     title: "Concentrator™",
     descriptionKey: "projects.concentrator.description",
     link: "/concentrator",
-    image: "/previews/concentrator.jpg",
+    image: "/previews/concentrator-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/concentrator-og.jpg",
+    },
+
+    preview: {
+      subtitleKey: "projects.concentrator.preview.subtitle",
+    },
 
     font: "concentrator-font",
 
@@ -44,7 +60,12 @@ export const projects = [
     title: "Minimalism",
     descriptionKey: "projects.minimalism.description",
     link: "/minimalism",
-    image: "/previews/minimalism.jpg",
+
+    og: {},
+
+    preview: {
+      titleKey: "projects.minimalism.preview.title",
+    },
 
     font: "minimalism-font",
 
@@ -77,7 +98,16 @@ export const projects = [
     title: "Redheart",
     descriptionKey: "projects.redheart.description",
     link: "/redheart",
-    image: "/previews/redheart.jpg",
+    image: "/previews/redheart-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/redheart-og.jpg",
+    },
+
+    preview: {
+      titleKey: "projects.redheart.preview.title",
+      subtitleKey: "projects.redheart.preview.subtitle",
+    },
 
     font: "redheart-font",
 
@@ -93,7 +123,15 @@ export const projects = [
     title: "Birthday Capsule",
     descriptionKey: "projects.birthday.description",
     link: "/birthday",
-    image: "/previews/birthday.jpg",
+    image: "/previews/birthday-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/birthday-og.jpg",
+    },
+
+    preview: {
+      titleKey: "projects.birthday.preview.title",
+    },
 
     font: "birthday-font",
 
@@ -110,7 +148,11 @@ export const projects = [
     title: "CENSORED",
     descriptionKey: "projects.censored.description",
     link: "/censored",
-    image: "/previews/censored.jpg",
+    image: "/previews/censored-bg.jpg",
+
+    og: {
+      image: "/og/backgrounds/censored-og.jpg",
+    },
 
     font: "censor-font",
 

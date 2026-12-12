@@ -20,15 +20,24 @@
     "go": "→ 페이지로 이동",
     "comingSoon": "곧 공개",
     "oraculux": {
-      "description": "마법을 조금 경험해 보고 싶나요? 자신의 운명이 궁금한가요? Oraculux에게 물어보세요!"
+      "description": "마법을 조금 경험해 보고 싶나요? 자신의 운명이 궁금한가요? Oraculux에게 물어보세요!",
+      "preview": {
+        "subtitle": "당신이 생각조차 못한 것을 알고 있다"
+      }
     },
 
     "concentrator": {
-      "description": "집중하기 어려운가요? 그 문제를 해결할 방법을 알고 있어요:"
+      "description": "집중하기 어려운가요? 그 문제를 해결할 방법을 알고 있어요:",
+      "preview": {
+        "subtitle": "집중을 도와주는 혁신적인 기기. 드디어 출시!"
+      }
     },
 
     "minimalism": {
-      "description": "검정, 하양\n그리고\n그 사이의 여백"
+      "description": "검정, 하양\n그리고\n그 사이의 여백",
+      "preview": {
+        "title": "미니멀리즘"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "빨간 머리를 사랑해야 할 1000가지 이유. 단 하나의 이유로는 언제나 부족하니까요."
+      "description": "빨간 머리를 사랑해야 할 1000가지 이유. 단 하나의 이유로는 언제나 부족하니까요.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "빨간 머리 사람들을 사랑하는 이유"
+      }
     },
 
     "birthday": {
-      "description": "특별한 순간이 올 때까지 간직해 둔, 오직 당신을 위한 생일 서프라이즈."
+      "description": "특별한 순간이 올 때까지 간직해 둔, 오직 당신을 위한 생일 서프라이즈.",
+      "preview": {
+        "title": "생일 캡슐"
+      }
     },
 
     "censored": {
-      "description": "당신의 다음\n상사는\n알고리즘입니다."
+      "description": "당신의 다음\n상사는\n알고리즘입니다.",
+      "preview": {
+        "confidential": "기밀",
+        "complianceApproved": "규정 준수 확인",
+        "reportId": "보고서 ID",
+        "status": "상태: 승인 완료",
+        "summary": {
+          "title": "요약",
+          "description": "Censored는 모든 부서에서 직원의 업무 성과를 높이고 인간 행동의 예측 불가능성을 줄였다"
+        },
+        "results": {
+          "title": "주요 결과",
+          "compliance": "규정 준수율",
+          "emotional": "감정 변동성",
+          "productivity": "생산성 향상",
+          "replacement": "인력 대체율"
+        }
+      }
     },
 
     "opinion": {

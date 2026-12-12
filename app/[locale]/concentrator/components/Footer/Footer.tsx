@@ -75,7 +75,7 @@ export default function Footer() {
           coffeeIcon="/projects/concentrator/images/section-icons/footer/coffee.svg"
           coffeeWidth={32}
           coffeeHeight={32}
-          coffeeAlt={t("footer.coffeeAlt")}
+          coffeeAlt=""
         />
 
         <div

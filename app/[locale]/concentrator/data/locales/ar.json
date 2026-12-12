@@ -28,7 +28,6 @@
 
   "hero": {
     "slogan": "ركّز دون عناء",
-    "title": "\u2066Concentrator™\u2069",
     "outro": "تقنية التركيز من الجيل الجديد",
     "button": {
       "default": "تفعيل التركيز",
@@ -75,7 +74,12 @@
       "author": "البروفيسور كوستيوك"
     },
     "image": {
-      "alt": "تاريخ Concentrator"
+      "alt": "رسم علمي بطابع قديم يصوّر نشأة جهاز Concentrator™",
+      "origin": "نشأة جهاز",
+      "field": "مجال متذبذب",
+      "laboratory": "منشأة سرية",
+      "scientistLeft": "عالِم غريب الأطوار",
+      "scientistRight": "عالِم أقل غرابة في أطواره"
     }
   },
 

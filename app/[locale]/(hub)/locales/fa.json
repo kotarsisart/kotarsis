@@ -20,15 +20,24 @@
     "go": "← رفتن به صفحه",
     "comingSoon": "به‌زودی",
     "oraculux": {
-      "description": "کمی جادو می‌خواهی؟ می‌خواهی سرنوشتت را بدانی؟ از Oraculux بپرس!"
+      "description": "کمی جادو می‌خواهی؟ می‌خواهی سرنوشتت را بدانی؟ از Oraculux بپرس!",
+      "preview": {
+        "subtitle": "يعرف ما لم يخطر ببالك قط"
+      }
     },
 
     "concentrator": {
-      "description": "تمرکز کافی نداری؟ راه‌حل مشکلت را می‌دانم:"
+      "description": "تمرکز کافی نداری؟ راه‌حل مشکلت را می‌دانم:",
+      "preview": {
+        "subtitle": "دستگاهی انقلابی که به تمرکزت کمک می‌کند. اکنون در دسترس است!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "مینیمالیسم"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "۱۰۰۰ دلیل برای دوست داشتن مو‌قرمزها، چون یک دلیل هرگز کافی نیست."
+      "description": "۱۰۰۰ دلیل برای دوست داشتن مو‌قرمزها، چون یک دلیل هرگز کافی نیست.",
+      "preview": {
+        "title": "۱۰۰۰",
+        "subtitle": "دلیل برای دوست داشتن مو قرمزها"
+      }
     },
 
     "birthday": {
-      "description": "یک غافلگیری شخصی برای تولد، محفوظ تا رسیدن لحظه مناسب."
+      "description": "یک غافلگیری شخصی برای تولد، محفوظ تا رسیدن لحظه مناسب.",
+      "preview": {
+        "title": "کپسول تولد"
+      }
     },
 
     "censored": {
-      "description": "مدیر بعدی شما\nیک الگوریتم\nخواهد بود."
+      "description": "مدیر بعدی شما\nیک الگوریتم\nخواهد بود.",
+      "preview": {
+        "confidential": "محرمانه",
+        "complianceApproved": "انطباق تأیید شد",
+        "reportId": "شناسه گزارش",
+        "status": "وضعیت: تأیید شده",
+        "summary": {
+          "title": "خلاصه",
+          "description": "سامانهٔ Censored عملکرد کارکنان را در همهٔ بخش‌ها بهبود بخشید و پیش‌بینی‌ناپذیری رفتار انسان را کاهش داد"
+        },
+        "results": {
+          "title": "نتایج کلیدی",
+          "compliance": "امتیاز انطباق",
+          "emotional": "نوسان عاطفی",
+          "productivity": "افزایش بهره‌وری",
+          "replacement": "جایگزینی انسان‌ها"
+        }
+      }
     },
     "opinion": {
       "description": "مطمئنی که این نظر خودت است؟"

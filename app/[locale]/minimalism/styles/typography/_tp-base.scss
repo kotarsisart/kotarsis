@@ -9,8 +9,8 @@
   --font-primary-script: var(--font-primary-base);
 
   --font-primary:
-    var(--font-primary-script),
     var(--font-primary-base),
+    var(--font-primary-script),
     sans-serif;
 
   /* === FONT WEIGHTS === */
@@ -42,8 +42,11 @@ h1, h2, h3, h4, h5, h6 {
   --font-primary-script: "Gowun Dodum";
 }
 
-:root:lang(zh) {
-  --font-primary-script: "LXGW WenKai";
+:root[data-script="han-simplified"] {
+  --font-primary-script: "LXGW 975 Yuan SC";
+}
+:root[data-script="han-traditional"] {
+  --font-primary-script: "Chiron GoRound TC Variable";
 }
 
 :root[data-script="devanagari"] {
@@ -55,7 +58,5 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 :root[data-script="arabic"] {
-  --font-primary-script:
-    "M PLUS Rounded 1c",
-    "Vazirmatn Variable";
+  --font-primary-script: "Baloo Bhaijaan 2 Variable";
 }

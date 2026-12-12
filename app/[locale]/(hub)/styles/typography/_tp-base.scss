@@ -8,18 +8,27 @@
   --font-primary-script: var(--font-primary-base);
 
   --font-primary:
-    var(--font-primary-script),
     var(--font-primary-base),
+    var(--font-primary-script),
     sans-serif;
 
   /* === FOR PROJECTS === */
-  --font-oraculux: "Cinzel Variable", serif;
+  --font-oraculux:
+    "Cinzel Cyrillic",
+    "Cinzel Variable",
+    "Playfair Display SC";
   --font-concentrator: "Exo 2 Variable", sans-serif;
   --font-minimalism: "Comfortaa Variable", sans-serif;
   --font-redacted: "JetBrains Mono Variable", sans-serif;
   --font-redheart: "Great Vibes", sans-serif;
-  --font-birthday: "Balsamiq Sans", sans-serif;
-  --font-censor: "Roboto Slab", sans-serif;
+  --font-birthday:
+    "Jua",
+    "Balsamiq Sans",
+    "Comfortaa Variable",
+    "Manrope Variable",
+    "Inter Variable",
+    sans-serif;
+  --font-censor: "Roboto Slab Variable", sans-serif;
   --font-opin: "Inter", sans-serif;
 
   /* === FONT WEIGHTS === */
@@ -45,22 +54,101 @@ body {
 /* === SCRIPT FALLBACKS === */
 :root[data-script="hangul"] {
   --font-primary-script: "Gowun Dodum";
+
+  --font-oraculux: "Cinzel Variable", "Gowun Batang", serif;
+  --font-redheart: "Gowun Dodum", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Noto Sans KR Variable", sans-serif;
+  --font-minimalism: "Gowun Dodum", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Balsamiq Sans", "Jua", "Gowun Dodum", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans KR Variable", sans-serif;
+}
+
+:root[data-script="japanese"] {
+  --font-oraculux: "Cinzel Variable", "Shippori Mincho", serif;
+  --font-redheart: "M PLUS Rounded 1c", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Noto Sans JP Variable", sans-serif;
+  --font-minimalism: "M PLUS Rounded 1c", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans JP Variable", sans-serif;
 }
 
 :root:lang(zh) {
-  --font-primary-script: "LXGW WenKai";
+  --font-oraculux: "Cinzel Variable", "Noto Serif SC Variable", serif;
+}
+
+:root[data-script="han-simplified"] {
+  --font-primary-script: "LXGW 975 Yuan SC";
+  
+  --font-concentrator: "Exo 2 Variable", "Noto Sans SC Variable", sans-serif;
+  --font-minimalism: "LXGW 975 Yuan SC", sans-serif;
+  --font-redheart: "LXGW 975 Yuan SC", sans-serif;
+  --font-birthday: "LXGW 975 Yuan SC", sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans SC Variable", sans-serif;
+}
+
+:root[data-script="han-traditional"] {
+  --font-primary-script: "Chiron GoRound TC Variable";
+  
+  --font-concentrator: "Exo 2 Variable", "Noto Sans TC Variable", sans-serif;
+  --font-minimalism: "Chiron GoRound TC Variable", sans-serif;
+  --font-redheart: "Chiron GoRound TC Variable", sans-serif;
+  --font-birthday:
+    "Chiron GoRound TC Variable",
+    "Noto Sans TC Variable",
+    sans-serif;
+  --font-censor: "Roboto Slab", "Noto Sans TC Variable", sans-serif;
 }
 
 :root[data-script="devanagari"] {
   --font-primary-script: "Baloo 2 Variable";
+
+  --font-oraculux: "Cinzel Variable", "Amita", serif;
+  --font-redheart: "Kalam", "Baloo 2 Variable", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Rajdhani", sans-serif;
+  --font-minimalism: "Baloo 2 Variable", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Baloo 2 Variable", sans-serif;
+  --font-censor:
+    "Roboto Slab",
+    "Noto Sans Devanagari Variable",
+    sans-serif;
 }
 
 :root[data-script="bengali"] {
   --font-primary-script: "Baloo Da 2 Variable";
+
+  --font-oraculux: "Cinzel Variable", "Tiro Bangla", serif;
+  --font-redheart: "Galada", "Baloo Da 2 Variable", sans-serif;
+  --font-concentrator: "Exo 2 Variable", "Anek Bangla Variable", sans-serif;
+  --font-minimalism: "Baloo Da 2 Variable", "Comfortaa Variable", sans-serif;
+  --font-birthday: "Baloo Da 2 Variable", sans-serif;
+  --font-censor:
+    "Roboto Slab",
+    "Noto Sans Bengali Variable",
+    sans-serif;
 }
 
 :root[data-script="arabic"] {
-  --font-primary-script: 
+  --font-primary-script:
     "M PLUS Rounded 1c",
     "Vazirmatn Variable";
+
+  --font-oraculux: "Cinzel Variable", "Aref Ruqaa", serif;
+  --font-redheart: "Aref Ruqaa", "Vazirmatn Variable", sans-serif;
+
+  --font-concentrator:
+    "Exo 2 Variable",
+    "Changa Variable",
+    "Vazirmatn Variable",
+    sans-serif;
+
+  --font-minimalism:
+    "M PLUS Rounded 1c",
+    "Vazirmatn Variable",
+    sans-serif;
+  --font-birthday: "Baloo Bhaijaan 2 Variable", sans-serif;
+
+  --font-censor:
+    "Roboto Slab",
+    "IBM Plex Sans Arabic",
+    sans-serif;
 }

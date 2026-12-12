@@ -72,7 +72,12 @@
       "author": "Prof. Kostjuk"
     },
     "image": {
-      "alt": "Historien om Concentrator"
+      "alt": "Vetenskaplig illustration i äldre stil som visar hur Concentrator™ kom till",
+      "origin": "Ursprunget till",
+      "field": "Svängande fält",
+      "laboratory": "Hemlig anläggning",
+      "scientistLeft": "Excentrisk forskare",
+      "scientistRight": "Mindre excentrisk forskare"
     }
   },
   "benefits": {

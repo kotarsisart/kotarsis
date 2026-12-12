@@ -20,15 +20,24 @@
     "go": "→ prejsť na stránku",
     "comingSoon": "Už čoskoro",
     "oraculux": {
-      "description": "Chceš trochu mágie? Chceš poznať svoj osud? Spýtaj sa Oraculux!"
+      "description": "Chceš trochu mágie? Chceš poznať svoj osud? Spýtaj sa Oraculux!",
+      "preview": {
+        "subtitle": "Vie aj to, čo ti nikdy nenapadlo"
+      }
     },
 
     "concentrator": {
-      "description": "Chýba ti sústredenie? Poznám riešenie tvojho problému:"
+      "description": "Chýba ti sústredenie? Poznám riešenie tvojho problému:",
+      "preview": {
+        "subtitle": "Revolučné zariadenie, ktoré ti pomôže sústrediť sa. Už v predaji!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalizmus"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 dôvodov milovať ryšavých, pretože jeden nikdy nestačí."
+      "description": "1000 dôvodov milovať ryšavých, pretože jeden nikdy nestačí.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Dôvodov milovať ryšavých"
+      }
     },
 
     "birthday": {
-      "description": "Osobné narodeninové prekvapenie, uchované až do tej správnej chvíle."
+      "description": "Osobné narodeninové prekvapenie, uchované až do tej správnej chvíle.",
+      "preview": {
+        "title": "Narodeninová kapsula"
+      }
     },
 
     "censored": {
-      "description": "Vaším ďalším\nnadriadeným bude\nalgoritmus."
+      "description": "Vaším ďalším\nnadriadeným bude\nalgoritmus.",
+      "preview": {
+        "confidential": "DÔVERNÉ",
+        "complianceApproved": "ZHODA POTVRDENÁ",
+        "reportId": "ID SPRÁVY",
+        "status": "STAV: SCHVÁLENÉ",
+        "summary": {
+          "title": "ZHRNUTIE",
+          "description": "Censored zvýšil výkonnosť zamestnancov a znížil nepredvídateľnosť ľudí vo všetkých oddeleniach"
+        },
+        "results": {
+          "title": "HLAVNÉ VÝSLEDKY",
+          "compliance": "Miera zhody",
+          "emotional": "Emočná premenlivosť",
+          "productivity": "Rast produktivity",
+          "replacement": "Nahradenie ľudí"
+        }
+      }
     },
     "opinion": {
       "description": "A si si istý, že je to tvoj názor?"

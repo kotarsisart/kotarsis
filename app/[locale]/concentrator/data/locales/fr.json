@@ -72,7 +72,12 @@
       "author": "Pr Kostyuk"
     },
     "image": {
-      "alt": "Histoire de Concentrator"
+      "alt": "Illustration scientifique ancienne retraçant les origines du Concentrator™",
+      "origin": "Aux origines du",
+      "field": "Champ oscillant",
+      "laboratory": "Site secret",
+      "scientistLeft": "Chercheur excentrique",
+      "scientistRight": "Chercheur moins excentrique"
     }
   },
   "benefits": {

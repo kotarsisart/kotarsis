@@ -18,25 +18,58 @@
     "go": "→ đến trang dự án",
     "comingSoon": "Sắp ra mắt",
     "oraculux": {
-      "description": "Muốn một chút phép màu? Muốn biết số phận của mình? Hãy hỏi Oraculux!"
+      "description": "Muốn một chút phép màu? Muốn biết số phận của mình? Hãy hỏi Oraculux!",
+      "preview": {
+        "subtitle": "Biết cả những điều bạn chưa từng nghĩ đến"
+      }
     },
     "concentrator": {
-      "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:"
+      "description": "Khó tập trung ư? Tôi biết cách giải quyết vấn đề của bạn:",
+      "preview": {
+        "subtitle": "Thiết bị mang tính cách mạng giúp bạn tập trung. Đã có mặt!"
+      }
     },
     "minimalism": {
-      "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa"
+      "description": "Đen, Trắng \nvà\n Khoảng Không Ở Giữa",
+      "preview": {
+        "title": "Tối giản"
+      }
     },
     "redacted": {
       "description": "Lỗi đã được chấp nhận. \nQuyền kiểm soát bị từ chối. \nKhông thể sửa chữa lỗi này."
     },
     "redheart": {
-      "description": "1000 lý do để yêu những người tóc đỏ, bởi một lý do thôi chẳng bao giờ là đủ."
+      "description": "1000 lý do để yêu những người tóc đỏ, bởi một lý do thôi chẳng bao giờ là đủ.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Lý do để yêu những người tóc đỏ"
+      }
     },
     "birthday": {
-      "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc."
+      "description": "Một bất ngờ sinh nhật dành riêng cho bạn, được cất giữ đến đúng thời khắc.",
+      "preview": {
+        "title": "Viên nang sinh nhật"
+      }
     },
     "censored": {
-      "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán."
+      "description": "Người quản lý tiếp theo\ncủa bạn là\nmột thuật toán.",
+      "preview": {
+        "confidential": "BẢO MẬT",
+        "complianceApproved": "ĐÃ XÁC NHẬN TUÂN THỦ",
+        "reportId": "MÃ BÁO CÁO",
+        "status": "TRẠNG THÁI: ĐÃ DUYỆT",
+        "summary": {
+          "title": "TÓM TẮT",
+          "description": "Censored đã nâng cao hiệu suất làm việc của nhân viên và giảm tính khó đoán của con người ở tất cả các phòng ban"
+        },
+        "results": {
+          "title": "KẾT QUẢ CHÍNH",
+          "compliance": "Mức độ tuân thủ",
+          "emotional": "Biến động cảm xúc",
+          "productivity": "Tăng năng suất",
+          "replacement": "Tỷ lệ thay thế con người"
+        }
+      }
     },
     "opinion": {
       "description": "Bạn có chắc đó thực sự là ý kiến của mình?"

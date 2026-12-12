@@ -76,7 +76,12 @@
       "author": "Prof. Kostjuk"
     },
     "image": {
-      "alt": "Příběh Concentratoru"
+      "alt": "Dobová vědecká ilustrace zachycující vznik přístroje Concentrator™",
+      "origin": "Vznik přístroje",
+      "field": "Kmitavé pole",
+      "laboratory": "Tajný objekt",
+      "scientistLeft": "Výstřední vědec",
+      "scientistRight": "Méně výstřední vědec"
     }
   },
 
@@ -290,7 +295,6 @@
       "title": "Objednat fokus",
       "placeholders": {
         "name": "Vaše jméno",
-        "email": "Example@gmail.com",
         "comment": "Komentář nebo dotaz"
       },
       "labels": {

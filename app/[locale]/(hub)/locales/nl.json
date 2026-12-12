@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — waar gedachten transparant worden",
@@ -21,15 +20,24 @@
     "go": "→ naar de pagina",
     "comingSoon": "Binnenkort",
     "oraculux": {
-      "description": "Zin in een beetje magie? Wil je je lot ontdekken? Vraag het aan Oraculux!"
+      "description": "Zin in een beetje magie? Wil je je lot ontdekken? Vraag het aan Oraculux!",
+      "preview": {
+        "subtitle": "Weet waar je nooit aan hebt gedacht"
+      }
     },
 
     "concentrator": {
-      "description": "Kun je je moeilijk concentreren? Ik weet de oplossing voor jouw probleem:"
+      "description": "Kun je je moeilijk concentreren? Ik weet de oplossing voor jouw probleem:",
+      "preview": {
+        "subtitle": "Een revolutionair apparaat dat je helpt focussen. Nu verkrijgbaar!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalisme"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 redenen om van roodharigen te houden, want één reden is nooit genoeg."
+      "description": "1000 redenen om van roodharigen te houden, want één reden is nooit genoeg.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Redenen om van roodharigen te houden"
+      }
     },
 
     "birthday": {
-      "description": "Een persoonlijke verjaardagsverrassing, bewaard tot het juiste moment."
+      "description": "Een persoonlijke verjaardagsverrassing, bewaard tot het juiste moment.",
+      "preview": {
+        "title": "Verjaardagscapsule"
+      }
     },
 
     "censored": {
-      "description": "Je volgende\nleidinggevende is\neen algoritme."
+      "description": "Je volgende\nleidinggevende is\neen algoritme.",
+      "preview": {
+        "confidential": "VERTROUWELIJK",
+        "complianceApproved": "NALEVING BEVESTIGD",
+        "reportId": "RAPPORT-ID",
+        "status": "STATUS: GOEDGEKEURD",
+        "summary": {
+          "title": "SAMENVATTING",
+          "description": "Censored heeft op alle afdelingen de prestaties van het personeel verbeterd en de menselijke onvoorspelbaarheid verminderd"
+        },
+        "results": {
+          "title": "KERNRESULTATEN",
+          "compliance": "Nalevingsscore",
+          "emotional": "Emotionele variatie",
+          "productivity": "Productiviteitsgroei",
+          "replacement": "Vervanging van mensen"
+        }
+      }
     },
 
     "opinion": {

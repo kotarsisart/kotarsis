@@ -20,15 +20,24 @@
     "go": "→ idi na stranicu",
     "comingSoon": "Uskoro",
     "oraculux": {
-      "description": "Želiš malo magije? Želiš otkriti svoju sudbinu? Pitaj Oraculux!"
+      "description": "Želiš malo magije? Želiš otkriti svoju sudbinu? Pitaj Oraculux!",
+      "preview": {
+        "subtitle": "Zna i ono o čemu nikada nisi razmišljao"
+      }
     },
 
     "concentrator": {
-      "description": "Nedostaje ti koncentracije? Znam rješenje tvog problema:"
+      "description": "Nedostaje ti koncentracije? Znam rješenje tvog problema:",
+      "preview": {
+        "subtitle": "Revolucionarni uređaj koji će ti pomoći da se usredotočiš. Sada u prodaji!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalizam"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 razloga voljeti riđokose, jer jedan nikada nije dovoljan."
+      "description": "1000 razloga voljeti riđokose, jer jedan nikada nije dovoljan.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Razloga za voljeti crvenokose"
+      }
     },
 
     "birthday": {
-      "description": "Osobno rođendansko iznenađenje, sačuvano do pravog trenutka."
+      "description": "Osobno rođendansko iznenađenje, sačuvano do pravog trenutka.",
+      "preview": {
+        "title": "Rođendanska kapsula"
+      }
     },
 
     "censored": {
-      "description": "Vaš sljedeći\nnadređeni je\nalgoritam."
+      "description": "Vaš sljedeći\nnadređeni je\nalgoritam.",
+      "preview": {
+        "confidential": "POVJERLJIVO",
+        "complianceApproved": "USKLAĐENOST POTVRĐENA",
+        "reportId": "BROJ IZVJEŠĆA",
+        "status": "STATUS: ODOBRENO",
+        "summary": {
+          "title": "SAŽETAK",
+          "description": "Censored je poboljšao učinak zaposlenika i smanjio nepredvidivost ljudi u svim odjelima"
+        },
+        "results": {
+          "title": "KLJUČNI REZULTATI",
+          "compliance": "Stupanj usklađenosti",
+          "emotional": "Emocionalna promjenjivost",
+          "productivity": "Rast produktivnosti",
+          "replacement": "Zamjena ljudi"
+        }
+      }
     },
     "opinion": {
       "description": "A jesi li siguran da je to tvoje mišljenje?"

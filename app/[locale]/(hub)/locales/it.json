@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — dove i pensieri diventano trasparenti",
@@ -21,15 +20,24 @@
     "go": "→ vai alla pagina",
     "comingSoon": "Prossimamente",
     "oraculux": {
-      "description": "Vuoi un po' di magia? Vuoi conoscere il tuo destino? Chiedi a Oraculux!"
+      "description": "Vuoi un po' di magia? Vuoi conoscere il tuo destino? Chiedi a Oraculux!",
+      "preview": {
+        "subtitle": "Sa ciò a cui non hai mai pensato"
+      }
     },
 
     "concentrator": {
-      "description": "Fai fatica a concentrarti? Conosco la soluzione al tuo problema:"
+      "description": "Fai fatica a concentrarti? Conosco la soluzione al tuo problema:",
+      "preview": {
+        "subtitle": "Un dispositivo rivoluzionario che ti aiuterà a concentrarti. Ora disponibile!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalismo"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 ragioni per amare le persone dai capelli rossi, perché una sola non basta mai."
+      "description": "1000 ragioni per amare le persone dai capelli rossi, perché una sola non basta mai.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Motivi per amare i rossi di capelli"
+      }
     },
 
     "birthday": {
-      "description": "Una sorpresa di compleanno personale, custodita fino al momento giusto."
+      "description": "Una sorpresa di compleanno personale, custodita fino al momento giusto.",
+      "preview": {
+        "title": "Capsula di compleanno"
+      }
     },
 
     "censored": {
-      "description": "Il tuo prossimo\nsuperiore sarà\nun algoritmo."
+      "description": "Il tuo prossimo\nsuperiore sarà\nun algoritmo.",
+      "preview": {
+        "confidential": "RISERVATO",
+        "complianceApproved": "CONFORMITÀ VERIFICATA",
+        "reportId": "ID RAPPORTO",
+        "status": "STATO: APPROVATO",
+        "summary": {
+          "title": "SINTESI",
+          "description": "Censored ha migliorato le prestazioni del personale e ridotto l’imprevedibilità umana in tutti i reparti"
+        },
+        "results": {
+          "title": "RISULTATI CHIAVE",
+          "compliance": "Indice di conformità",
+          "emotional": "Variabilità emotiva",
+          "productivity": "Aumento della produttività",
+          "replacement": "Sostituzione degli esseri umani"
+        }
+      }
     },
 
     "opinion": {

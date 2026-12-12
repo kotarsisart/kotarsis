@@ -18,25 +18,58 @@
     "go": "→ ページへ移動",
     "comingSoon": "近日公開",
     "oraculux": {
-      "description": "少し魔法に触れてみたい？ 自分の運命を知りたい？ Oraculuxに聞いてみよう！"
+      "description": "少し魔法に触れてみたい？ 自分の運命を知りたい？ Oraculuxに聞いてみよう！",
+      "preview": {
+        "subtitle": "思いもよらぬことを知る"
+      }
     },
     "concentrator": {
-      "description": "集中できなくて困ってる？ その悩みを解決する方法があるよ："
+      "description": "集中できなくて困ってる？ その悩みを解決する方法があるよ：",
+      "preview": {
+        "subtitle": "集中力を高める革新的なデバイス。ついに発売！"
+      }
     },
     "minimalism": {
-      "description": "黒、白\nそして\nその間の余白"
+      "description": "黒、白\nそして\nその間の余白",
+      "preview": {
+        "title": "ミニマリズム"
+      }
     },
     "redacted": {
       "description": "エラーは受理された。\n制御は拒否された。\nこのエラーは修正できない。"
     },
     "redheart": {
-      "description": "赤毛の人を愛する1000の理由。ひとつだけでは、いつだって足りないから。"
+      "description": "赤毛の人を愛する1000の理由。ひとつだけでは、いつだって足りないから。",
+      "preview": {
+        "title": "1000",
+        "subtitle": "赤毛の人を愛する理由"
+      }
     },
     "birthday": {
-      "description": "その時が来るまで大切にしまっておく、誕生日のための特別なサプライズ。"
+      "description": "その時が来るまで大切にしまっておく、誕生日のための特別なサプライズ。",
+      "preview": {
+        "title": "誕生日カプセル"
+      }
     },
     "censored": {
-      "description": "あなたの次の\n上司は、\nアルゴリズム。"
+      "description": "あなたの次の\n上司は、\nアルゴリズム。",
+      "preview": {
+        "confidential": "機密",
+        "complianceApproved": "適合確認済み",
+        "reportId": "報告書ID",
+        "status": "ステータス：承認済み",
+        "summary": {
+          "title": "概要",
+          "description": "Censoredは全部門で従業員の業務効率を向上させ、人間の行動の予測困難性を低減した"
+        },
+        "results": {
+          "title": "主な成果",
+          "compliance": "適合率",
+          "emotional": "感情の変動",
+          "productivity": "生産性の向上",
+          "replacement": "人員代替率"
+        }
+      }
     },
     "opinion": {
       "description": "それは本当に、あなた自身の意見？"

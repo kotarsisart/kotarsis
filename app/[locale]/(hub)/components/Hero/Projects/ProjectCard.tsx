@@ -1,11 +1,14 @@
 import "./_project-card.scss";
 import { useI18n } from "@/data/I18nProvider";
 import { usePathname } from "next/navigation";
-import Image from "next/image";
+import ProjectPreview, {
+  type ProjectPreviewContent,
+} from "./ProjectPreview";
 
 interface ProjectCardProps {
   id: string;
-  image: string;
+  image?: string;
+  preview?: ProjectPreviewContent;
   priority?: boolean;
   title: string;
   descriptionKey: string;
@@ -29,7 +32,9 @@ interface ProjectCardProps {
  * – Back: description + optional link
  */
 export default function ProjectCard({
+  id,
   image,
+  preview,
   priority = false,
   title,
   descriptionKey,
@@ -60,13 +65,12 @@ export default function ProjectCard({
         <div className="project-card__inner">
           {/* FRONT */}
           <div className="project-card__front">
-            <Image
-              src={image}
-              className="project-card__image"
-              alt={title}
-              width={300}
-              height={200}
+            <ProjectPreview
+              id={id}
+              image={image}
+              title={title}
               priority={priority}
+              preview={preview}
             />
           </div>
 

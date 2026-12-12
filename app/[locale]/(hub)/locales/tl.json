@@ -18,25 +18,58 @@
     "go": "→ pumunta sa pahina",
     "comingSoon": "Malapit na",
     "oraculux": {
-      "description": "Gusto mo ba ng kaunting mahika? Nais mo bang malaman ang iyong kapalaran? Tanungin ang Oraculux!"
+      "description": "Gusto mo ba ng kaunting mahika? Nais mo bang malaman ang iyong kapalaran? Tanungin ang Oraculux!",
+      "preview": {
+        "subtitle": "Alam kahit ang hindi mo kailanman naisip"
+      }
     },
     "concentrator": {
-      "description": "Nahihirapan ka bang magpokus? Alam ko ang solusyon sa problema mo:"
+      "description": "Nahihirapan ka bang magpokus? Alam ko ang solusyon sa problema mo:",
+      "preview": {
+        "subtitle": "Rebolusyonaryong aparato na tutulong sa iyong magpokus. Mabibili na!"
+      }
     },
     "minimalism": {
-      "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan"
+      "description": "Itim, Puti \nat\n Ang Espasyo sa Pagitan",
+      "preview": {
+        "title": "Minimalismo"
+      }
     },
     "redacted": {
       "description": "Tinanggap ang pagkakamali. \nTinanggihan ang kontrol. \nHindi na maaaring itama ang pagkakamaling ito."
     },
     "redheart": {
-      "description": "1000 dahilan para mahalin ang mga taong may pulang buhok, dahil hindi kailanman sapat ang isa lamang."
+      "description": "1000 dahilan para mahalin ang mga taong may pulang buhok, dahil hindi kailanman sapat ang isa lamang.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Dahilan para mahalin ang mga redhead"
+      }
     },
     "birthday": {
-      "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali."
+      "description": "Isang personal na sorpresa sa kaarawan, itinago hanggang sa tamang sandali.",
+      "preview": {
+        "title": "Kapsula ng Kaarawan"
+      }
     },
     "censored": {
-      "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo."
+      "description": "Ang susunod mong\nsuperbisor ay\nisang algoritmo.",
+      "preview": {
+        "confidential": "KUMPIDENSIYAL",
+        "complianceApproved": "NAKUMPIRMA ANG PAGSUNOD",
+        "reportId": "ID NG ULAT",
+        "status": "KATAYUAN: APRUBADO",
+        "summary": {
+          "title": "BUOD",
+          "description": "Pinahusay ng Censored ang pagganap ng mga kawani at binawasan ang di-mahulaang kilos ng tao sa lahat ng departamento"
+        },
+        "results": {
+          "title": "PANGUNAHING RESULTA",
+          "compliance": "Antas ng pagsunod",
+          "emotional": "Pagbabago ng emosyon",
+          "productivity": "Pagtaas ng produktibidad",
+          "replacement": "Pagpapalit sa mga tao"
+        }
+      }
     },
     "opinion": {
       "description": "Sigurado ka bang sarili mo talaga ang opinyong iyan?"

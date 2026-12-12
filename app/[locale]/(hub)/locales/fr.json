@@ -21,15 +21,24 @@
     "go": "→ accéder à la page",
     "comingSoon": "Bientôt",
     "oraculux": {
-      "description": "Envie d'un peu de magie ? Tu veux connaître ton destin ? Demande à Oraculux !"
+      "description": "Envie d'un peu de magie ? Tu veux connaître ton destin ? Demande à Oraculux !",
+      "preview": {
+        "subtitle": "Sait ce à quoi tu n’as jamais pensé"
+      }
     },
 
     "concentrator": {
-      "description": "Tu as du mal à te concentrer ? Je connais la solution à ton problème :"
+      "description": "Tu as du mal à te concentrer ? Je connais la solution à ton problème :",
+      "preview": {
+        "subtitle": "Un appareil révolutionnaire pour t’aider à te concentrer. Déjà disponible !"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalisme"
+      }
     },
 
     "redacted": {
@@ -37,15 +46,39 @@
     },
 
     "redheart": {
-      "description": "1000 raisons d'aimer les roux et les rousses, parce qu'une seule ne suffit jamais."
+      "description": "1000 raisons d'aimer les roux et les rousses, parce qu'une seule ne suffit jamais.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "raisons d’aimer les roux"
+      }
     },
 
     "birthday": {
-      "description": "Une surprise d'anniversaire personnelle, gardée précieusement jusqu'au bon moment."
+      "description": "Une surprise d'anniversaire personnelle, gardée précieusement jusqu'au bon moment.",
+      "preview": {
+        "title": "Capsule d’anniversaire"
+      }
     },
 
     "censored": {
-      "description": "Ton prochain\nsupérieur sera\nun algorithme."
+      "description": "Ton prochain\nsupérieur sera\nun algorithme.",
+      "preview": {
+        "confidential": "CONFIDENTIEL",
+        "complianceApproved": "CONFORMITÉ VALIDÉE",
+        "reportId": "N° DU RAPPORT",
+        "status": "STATUT : APPROUVÉ",
+        "summary": {
+          "title": "SYNTHÈSE",
+          "description": "Censored a amélioré les performances du personnel et réduit l’imprévisibilité humaine dans tous les services"
+        },
+        "results": {
+          "title": "RÉSULTATS CLÉS",
+          "compliance": "Taux de conformité",
+          "emotional": "Variabilité émotionnelle",
+          "productivity": "Gain de productivité",
+          "replacement": "Remplacement des humains"
+        }
+      }
     },
 
     "opinion": {

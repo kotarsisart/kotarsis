@@ -20,15 +20,24 @@
     "go": "→ go to the page",
     "comingSoon": "Coming Soon",
     "oraculux": {
-      "description": "How about some magic? Do you want to know your fate? Ask Oraculux!"
+      "description": "How about some magic? Do you want to know your fate? Ask Oraculux!",
+      "preview": {
+        "subtitle": "Knows what you never thought about"
+      }
     },
 
     "concentrator": {
-      "description": "Are you lacking concentration? I know the solution to your problem:"
+      "description": "Are you lacking concentration? I know the solution to your problem:",
+      "preview": {
+        "subtitle": "A revolutionary device that will help you focus. Now available!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalism"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 reasons to love redheads, because one is never enough."
+      "description": "1000 reasons to love redheads, because one is never enough.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Reasons to Love Redheads"
+      }
     },
 
     "birthday": {
-      "description": "A personal birthday surprise, waiting for the right moment."
+      "description": "A personal birthday surprise, waiting for the right moment.",
+      "preview": {
+        "title": "Birthday Capsule"
+      }
     },
     
     "censored": {
-      "description": "Your next\nmanager is\nan algorithm."
+      "description": "Your next\nmanager is\nan algorithm.",
+      "preview": {
+        "confidential": "CONFIDENTIAL",
+        "complianceApproved": "COMPLIANCE APPROVED",
+        "reportId": "REPORT ID",
+        "status": "STATUS: APPROVED",
+        "summary": {
+          "title": "SUMMARY",
+          "description": "Censored has successfully improved workforce performance and reduced human unpredictability across all departments"
+        },
+        "results": {
+          "title": "KEY RESULTS",
+          "compliance": "Compliance Score",
+          "emotional": "Emotional Variability",
+          "productivity": "Productivity Increase",
+          "replacement": "Human Replacement"
+        }
+      }
     },
     "opinion": {
       "description": "Are you sure that's your own opinion?"

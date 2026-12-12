@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — onde os pensamentos se tornam transparentes",
@@ -21,15 +20,24 @@
     "go": "→ acessar a página",
     "comingSoon": "Em breve",
     "oraculux": {
-      "description": "Quer um pouco de magia? Quer descobrir seu destino? Pergunte ao Oraculux!"
+      "description": "Quer um pouco de magia? Quer descobrir seu destino? Pergunte ao Oraculux!",
+      "preview": {
+        "subtitle": "Sabe aquilo em que você nunca pensou"
+      }
     },
 
     "concentrator": {
-      "description": "Está com dificuldade para se concentrar? Eu conheço a solução para o seu problema:"
+      "description": "Está com dificuldade para se concentrar? Eu conheço a solução para o seu problema:",
+      "preview": {
+        "subtitle": "Um dispositivo revolucionário que ajuda você a se concentrar. Já disponível!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalismo"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 razões para amar pessoas ruivas, porque uma só nunca é suficiente."
+      "description": "1000 razões para amar pessoas ruivas, porque uma só nunca é suficiente.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Motivos para amar os ruivos"
+      }
     },
 
     "birthday": {
-      "description": "Uma surpresa pessoal de aniversário, guardada até o momento certo."
+      "description": "Uma surpresa pessoal de aniversário, guardada até o momento certo.",
+      "preview": {
+        "title": "Cápsula de aniversário"
+      }
     },
 
     "censored": {
-      "description": "Seu próximo\nchefe será\num algoritmo."
+      "description": "Seu próximo\nchefe será\num algoritmo.",
+      "preview": {
+        "confidential": "CONFIDENCIAL",
+        "complianceApproved": "CONFORMIDADE VALIDADA",
+        "reportId": "ID DO RELATÓRIO",
+        "status": "STATUS: APROVADO",
+        "summary": {
+          "title": "RESUMO",
+          "description": "O Censored melhorou o desempenho da equipe e reduziu a imprevisibilidade humana em todos os departamentos"
+        },
+        "results": {
+          "title": "PRINCIPAIS RESULTADOS",
+          "compliance": "Índice de conformidade",
+          "emotional": "Variabilidade emocional",
+          "productivity": "Ganho de produtividade",
+          "replacement": "Substituição de pessoas"
+        }
+      }
     },
 
     "opinion": {

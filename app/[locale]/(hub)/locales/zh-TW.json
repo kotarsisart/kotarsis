@@ -20,15 +20,24 @@
     "go": "→ 前往頁面",
     "comingSoon": "即將推出",
     "oraculux": {
-      "description": "想體驗一點魔法嗎？想知道自己的命運嗎？問問 Oraculux 吧！"
+      "description": "想體驗一點魔法嗎？想知道自己的命運嗎？問問 Oraculux 吧！",
+      "preview": {
+        "subtitle": "知曉你從未想過的事"
+      }
     },
 
     "concentrator": {
-      "description": "總是無法集中注意力嗎？我知道該怎麼解決你的問題："
+      "description": "總是無法集中注意力嗎？我知道該怎麼解決你的問題：",
+      "preview": {
+        "subtitle": "幫助你專注的革命性裝置。現已上市！"
+      }
     },
 
     "minimalism": {
-      "description": "黑、白\n以及\n兩者之間的留白"
+      "description": "黑、白\n以及\n兩者之間的留白",
+      "preview": {
+        "title": "極簡主義"
+      }
     },
 
     "redacted": {
@@ -36,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "愛上紅髮之人的 1000 個理由，因為只有一個理由，永遠都不夠。"
+      "description": "愛上紅髮之人的 1000 個理由，因為只有一個理由，永遠都不夠。",
+      "preview": {
+        "title": "1000",
+        "subtitle": "愛上紅髮人士的理由"
+      }
     },
 
     "birthday": {
-      "description": "一份專屬的生日驚喜，珍藏至那個特別的時刻。"
+      "description": "一份專屬的生日驚喜，珍藏至那個特別的時刻。",
+      "preview": {
+        "title": "生日膠囊"
+      }
     },
 
     "censored": {
-      "description": "你的下一位\n主管，\n將是演算法。"
+      "description": "你的下一位\n主管，\n將是演算法。",
+      "preview": {
+        "confidential": "機密",
+        "complianceApproved": "合規審核通過",
+        "reportId": "報告編號",
+        "status": "狀態：已核准",
+        "summary": {
+          "title": "摘要",
+          "description": "Censored 成功提升了各部門員工的工作績效，降低了人類行為的不可預測性"
+        },
+        "results": {
+          "title": "主要成果",
+          "compliance": "合規評分",
+          "emotional": "情緒波動",
+          "productivity": "生產力提升",
+          "replacement": "人類替代率"
+        }
+      }
     },
 
     "opinion": {

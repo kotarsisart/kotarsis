@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "kotarsis — der tanker blir gjennomsiktige",
@@ -21,15 +20,24 @@
     "go": "→ gå til siden",
     "comingSoon": "Kommer snart",
     "oraculux": {
-      "description": "Har du lyst på litt magi? Vil du kjenne skjebnen din? Spør Oraculux!"
+      "description": "Har du lyst på litt magi? Vil du kjenne skjebnen din? Spør Oraculux!",
+      "preview": {
+        "subtitle": "Vet det du aldri har tenkt på"
+      }
     },
 
     "concentrator": {
-      "description": "Sliter du med å konsentrere deg? Jeg vet løsningen på problemet ditt:"
+      "description": "Sliter du med å konsentrere deg? Jeg vet løsningen på problemet ditt:",
+      "preview": {
+        "subtitle": "En revolusjonerende enhet som hjelper deg å fokusere. Nå tilgjengelig!"
+      }
     },
 
     "minimalism": {
-      "description": "Black, White \nand\n Space Between"
+      "description": "Black, White \nand\n Space Between",
+      "preview": {
+        "title": "Minimalisme"
+      }
     },
 
     "redacted": {
@@ -37,15 +45,39 @@
     },
 
     "redheart": {
-      "description": "1000 grunner til å elske rødhårede, fordi én aldri er nok."
+      "description": "1000 grunner til å elske rødhårede, fordi én aldri er nok.",
+      "preview": {
+        "title": "1000",
+        "subtitle": "Grunner til å elske rødhårede"
+      }
     },
 
     "birthday": {
-      "description": "En personlig bursdagsoverraskelse, bevart til det rette øyeblikket."
+      "description": "En personlig bursdagsoverraskelse, bevart til det rette øyeblikket.",
+      "preview": {
+        "title": "Bursdagskapsel"
+      }
     },
 
     "censored": {
-      "description": "Din neste\nleder er\nen algoritme."
+      "description": "Din neste\nleder er\nen algoritme.",
+      "preview": {
+        "confidential": "KONFIDENSIELT",
+        "complianceApproved": "SAMSVAR BEKREFTET",
+        "reportId": "RAPPORT-ID",
+        "status": "STATUS: GODKJENT",
+        "summary": {
+          "title": "SAMMENDRAG",
+          "description": "Censored har forbedret de ansattes prestasjoner og redusert menneskelig uforutsigbarhet i alle avdelinger"
+        },
+        "results": {
+          "title": "HOVEDRESULTATER",
+          "compliance": "Samsvarsgrad",
+          "emotional": "Følelsesmessige svingninger",
+          "productivity": "Produktivitetsvekst",
+          "replacement": "Erstatning av mennesker"
+        }
+      }
     },
 
     "opinion": {
