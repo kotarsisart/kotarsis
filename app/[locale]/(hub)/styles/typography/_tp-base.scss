@@ -8,8 +8,8 @@
   --font-primary-script: var(--font-primary-base);
 
   --font-primary:
-    var(--font-primary-script),
     var(--font-primary-base),
+    var(--font-primary-script),
     sans-serif;
 
   /* === FOR PROJECTS === */
@@ -73,21 +73,25 @@ body {
 }
 
 :root:lang(zh) {
-  --font-primary-script: "LXGW WenKai";
-
   --font-oraculux: "Cinzel Variable", "Noto Serif SC Variable", serif;
-  --font-redheart: "LXGW WenKai", sans-serif;
-  --font-minimalism: "LXGW WenKai", "Comfortaa Variable", sans-serif;
 }
 
 :root[data-script="han-simplified"] {
+  --font-primary-script: "LXGW 975 Yuan SC";
+  
   --font-concentrator: "Exo 2 Variable", "Noto Sans SC Variable", sans-serif;
-  --font-birthday: "ZCOOL KuaiLe", "LXGW WenKai", sans-serif;
+  --font-minimalism: "LXGW 975 Yuan SC", sans-serif;
+  --font-redheart: "LXGW 975 Yuan SC", sans-serif;
+  --font-birthday: "LXGW 975 Yuan SC", sans-serif;
   --font-censor: "Roboto Slab", "Noto Sans SC Variable", sans-serif;
 }
 
 :root[data-script="han-traditional"] {
+  --font-primary-script: "Chiron GoRound TC Variable";
+  
   --font-concentrator: "Exo 2 Variable", "Noto Sans TC Variable", sans-serif;
+  --font-minimalism: "Chiron GoRound TC Variable", sans-serif;
+  --font-redheart: "Chiron GoRound TC Variable", sans-serif;
   --font-birthday:
     "Chiron GoRound TC Variable",
     "Noto Sans TC Variable",
