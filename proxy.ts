@@ -1,93 +1,79 @@
 import { NextRequest, NextResponse } from "next/server";
-import { locales, type Locale } from "@/data/locales";
 
-const projects = [
-  "oraculux",
-  "minimalism",
-  "redheart",
-  "redacted",
-  "concentrator",
-  "birthday",
-  "censored",
-  "opinion",
-] as const;
+import { isLocale } from "@/data/locales";
+import { getPreferredLocale } from "@/data/getPreferredLocale";
+import { projectRoutes, isKnownRoute } from "@/data/routes";
 
-const localeSet = new Set<string>(locales);
-
-function isLocale(value: string): value is Locale {
-  return localeSet.has(value);
-}
-
-function getPreferredLocale(request: NextRequest): Locale {
-  const cookieLocale = request.cookies.get("lang")?.value;
-
-  if (cookieLocale && isLocale(cookieLocale)) {
-    return cookieLocale;
-  }
-
-  const browserLanguages = request.headers
-    .get("accept-language")
-    ?.split(",") ?? [];
-
-  for (const language of browserLanguages) {
-    const tag = language.split(";")[0].trim().toLowerCase();
-    const code = tag.split("-")[0];
-
-    const normalized =
-      code === "no" ? "nb" :
-      code === "fil" ? "tl" :
-      code;
-
-    if (isLocale(normalized)) {
-      return normalized;
-    }
-  }
-
-  return "en";
-}
+const projectSegments = new Set(
+  projectRoutes.map((route) => route.slice(1)),
+);
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-
-  if (
-    pathname.startsWith("/_next/") ||
-    pathname.startsWith("/favicon") ||
-    pathname === "/robots.txt" ||
-    pathname === "/sitemap.xml" ||
-    pathname.includes(".")
-  ) {
-    return NextResponse.next();
-  }
 
   const segments = pathname.split("/").filter(Boolean);
   const firstSegment = segments[0];
 
   if (firstSegment && isLocale(firstSegment)) {
-    return NextResponse.next();
+    const localizedPath = segments.length > 1
+      ? `/${segments.slice(1).join("/")}`
+      : "";
+
+    if (isKnownRoute(localizedPath)) {
+      return NextResponse.next();
+    }
+
+    const url = request.nextUrl.clone();
+
+    url.pathname = `/${firstSegment}/404`;
+
+    return NextResponse.rewrite(url, {
+      status: 404,
+    });
   }
 
-  const locale = getPreferredLocale(request);
+  const locale = getPreferredLocale(
+    request.cookies.get("lang")?.value,
+    request.headers.get("accept-language"),
+  );
 
-  if (pathname === "/") {
-    return NextResponse.redirect(
-      new URL(`/${locale}`, request.url),
-    );
-  }
+  const url = request.nextUrl.clone();
 
   if (
-    segments.length === 1 &&
-    projects.includes(
-      firstSegment as (typeof projects)[number],
-    )
+    pathname === "/" ||
+    projectSegments.has(firstSegment)
   ) {
-    return NextResponse.redirect(
-      new URL(`/${locale}/${firstSegment}`, request.url),
+    url.pathname =
+      pathname === "/"
+        ? `/${locale}`
+        : `/${locale}${pathname}`;
+
+    const response = NextResponse.redirect(url);
+
+    response.headers.set(
+      "Cache-Control",
+      "private, no-store",
     );
+
+    return response;
   }
 
-  return NextResponse.next();
+  url.pathname = `/${locale}/404`;
+
+  const response = NextResponse.rewrite(url, {
+    status: 404,
+  });
+
+  response.headers.set(
+    "Cache-Control",
+    "private, no-store",
+  );
+
+  return response;
 }
 
 export const config = {
-  matcher: ["/:path*"],
+  matcher: [
+    "/((?!_next/|favicon|robots\\.txt|sitemap\\.xml|.*\\.).*)",
+  ],
 };

@@ -1,14 +1,23 @@
 "use client";
 
-import { useState } from "react";
+import { useSyncExternalStore } from "react";
 
 import CubePage from "./cube/engine/CubePage";
 import MainPage from "./main/MainPage";
 
-type Screen = "intro" | "cube" | "outro";
+import {
+  getScreen,
+  getServerScreen,
+  setScreen,
+  subscribe,
+} from "../data/screenStore";
 
 export default function OpinionPage() {
-  const [screen, setScreen] = useState<Screen>("intro");
+  const screen = useSyncExternalStore(
+    subscribe,
+    getScreen,
+    getServerScreen
+  );
 
   if (screen === "cube") {
     return (

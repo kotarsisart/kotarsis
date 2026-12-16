@@ -26,10 +26,6 @@ body.no-scroll {
   height: 100vh;
 }
 
-.not-found-font {
-  font-family: "Comfortaa Variable", sans-serif;
-}
-
 /* === DEBUG MODE === */
 /* * {
   outline: 1px solid red !important;

@@ -1,54 +1,38 @@
-import { MetadataRoute } from "next";
-
-const baseUrl = "https://kotarsis.com";
+import type { MetadataRoute } from "next";
 
 import { locales } from "@/data/locales";
+import { indexableRoutes } from "@/data/routes";
 
-const projects = [
-  "",
-  "oraculux",
-  "concentrator",
-  "minimalism",
-  "redheart",
-  "redacted",
-  "birthday",
-  "censored",
-  "opinion",
-];
+const baseUrl = "https://kotarsis.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const today = new Date("2026-12-2");
 
   return locales.flatMap((locale) =>
-    projects.map((project) => {
-      const path = project ? `/${locale}/${project}` : `/${locale}`;
-
+    indexableRoutes.map((route) => {
       const languages = Object.fromEntries(
         locales.map((lang) => [
           lang,
-          project
-            ? `${baseUrl}/${lang}/${project}`
-            : `${baseUrl}/${lang}`,
-        ])
+          `${baseUrl}/${lang}${route}`,
+        ]),
       );
 
-      languages["x-default"] = project
-        ? `${baseUrl}/en/${project}`
-        : `${baseUrl}/en`;
+      languages["x-default"] =
+        `${baseUrl}/en${route}`;
 
       return {
-        url: `${baseUrl}${path}`,
+        url: `${baseUrl}/${locale}${route}`,
 
         lastModified: today,
 
-        changeFrequency: project ? "monthly" : "weekly",
+        changeFrequency: route ? "monthly" : "weekly",
 
-        priority: project ? 0.8 : 1.0,
+        priority: route ? 0.8 : 1.0,
 
         alternates: {
           languages,
         },
       };
-    })
+    }),
   );
 }

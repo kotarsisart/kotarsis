@@ -1,12 +1,11 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 
-import { messages, type Locale } from "../../messages";
-
-const supportedLocales = Object.keys(messages) as Locale[];
+import { messages } from "../../messages";
+import type { Locale } from "@/data/locales";
+import './_not-found.scss';
 
 const projectNames = [
   "Oraculux",
@@ -19,17 +18,13 @@ const projectNames = [
   "OPINION",
 ] as const;
 
-export default function NotFound() {
-  const pathname = usePathname();
+interface NotFoundProps {
+  locale: Locale;
+}
 
-  const localeFromUrl = pathname.split("/")[1];
-
-  const locale: Locale = supportedLocales.includes(
-    localeFromUrl as Locale,
-  )
-    ? (localeFromUrl as Locale)
-    : "en";
-
+export default function NotFound({
+  locale,
+}: NotFoundProps) {
   const t = messages[locale];
 
   const [showOrigin, setShowOrigin] = useState(false);
