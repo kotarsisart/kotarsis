@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import ProjectPreview from "@/app/[locale]/(hub)/components/Hero/Projects/ProjectPreview";
-import { projects } from "@/app/[locale]/(hub)/components/Hero/Projects/projects";
+import { projects } from "@/data/projects";
 
 import OGPreviewControls from "./OGPreviewControls";
 import OGProjectSwitcher from "./OGProjectSwitcher";

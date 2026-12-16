@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { projects } from "@/app/[locale]/(hub)/components/Hero/Projects/projects";
+import { projects } from "@/data/projects";
 
 interface OGProjectSwitcherProps {
   locale: string;

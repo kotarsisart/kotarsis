@@ -6,7 +6,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 
 import { locales } from "@/data/locales";
-import { projects } from "@/app/[locale]/(hub)/components/Hero/Projects/projects";
+import { projects } from "@/data/projects";
 
 /* ============================================================
    CONFIGURATION

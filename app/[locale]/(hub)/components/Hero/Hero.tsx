@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import "./_hero.scss";
-import { projects } from "./Projects/projects";
+import { projects } from "@/data/projects";
 import ProjectCard from "./Projects/ProjectCard";
 import { useI18n } from "@/data/I18nProvider";
 
