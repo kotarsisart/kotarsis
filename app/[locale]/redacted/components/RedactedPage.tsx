@@ -1,17 +1,23 @@
 "use client";
 
-import { useState } from "react";
+import { useSyncExternalStore } from "react";
 
 import CrashFlow from "../components/crash/CrashFlow";
 import HomePage from "../components/home/HomePage";
 
-type Screen = "crash" | "home";
+import {
+  getScreen,
+  getServerScreen,
+  setScreen,
+  subscribe,
+} from "../data/screenStore";
 
 export default function RedactedPage() {
-  const [screen, setScreen] = useState<Screen>("crash");
-
-  // for develop
-  // const [screen, setScreen] = useState<Screen>("home");
+  const screen = useSyncExternalStore(
+    subscribe,
+    getScreen,
+    getServerScreen
+  );
 
   if (screen === "home") {
     return (
