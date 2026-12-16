@@ -294,15 +294,23 @@ export const locales = Object.keys(
   languageConfig,
 ) as Locale[];
 
+export const DEFAULT_LOCALE: Locale = "en";
+
+export function isLocale(
+  value: string,
+): value is Locale {
+  return Object.hasOwn(languageConfig, value);
+}
+
 export function getLocaleDirection(
   locale: string,
 ): "ltr" | "rtl" {
-  if (!Object.hasOwn(languageConfig, locale)) {
+  if (!isLocale(locale)) {
     return "ltr";
   }
 
   const config: LanguageConfig =
-    languageConfig[locale as Locale];
+    languageConfig[locale];
 
   return config.dir ?? "ltr";
 }
@@ -310,9 +318,9 @@ export function getLocaleDirection(
 export function getLocaleScript(
   locale: string,
 ): WritingScript {
-  if (!Object.hasOwn(languageConfig, locale)) {
+  if (!isLocale(locale)) {
     return "latin";
   }
 
-  return languageConfig[locale as Locale].script;
+  return languageConfig[locale].script;
 }

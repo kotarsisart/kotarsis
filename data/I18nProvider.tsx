@@ -3,7 +3,6 @@
 import {
   createContext,
   useContext,
-  useEffect,
   type ReactNode,
 } from "react";
 
@@ -33,15 +32,6 @@ export function I18nProvider({
   initialLocale,
   messages,
 }: I18nProviderProps) {
-  // The URL determines the active locale.
-  // The cookie remembers it for future visits.
-  useEffect(() => {
-    document.documentElement.lang = initialLocale;
-
-    document.cookie =
-      `lang=${initialLocale}; Path=/; Max-Age=31536000; SameSite=Lax`;
-  }, [initialLocale]);
-
   function t<T = string>(path: string): T {
     const segments = path.split(".");
 
