@@ -74,6 +74,6 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!_next/|favicon|robots\\.txt|sitemap\\.xml|.*\\.).*)",
+    "/((?!_next/|projects/|previews/|og/|favicon|robots\\.txt|sitemap\\.xml|.*\\.).*)",
   ],
 };
